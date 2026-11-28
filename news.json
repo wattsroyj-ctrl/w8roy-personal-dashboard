@@ -1,13 +1,7 @@
 {
-  "updated": "2026-11-28T17:45:56.512643+00:00",
+  "updated": "2026-11-28T23:29:53.458736+00:00",
   "feeds": {
     "world": [
-      {
-        "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
-        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
-        "source": "NBC News",
-        "pubDate": "Sat, 28 Nov 2026 08:05:01 GMT"
-      },
       {
         "title": "Iran War is One ‘TACO’ Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pYmdDNHlwVE5HeWF0T2FkRDQ0SmhVeUxwVDZ6YXd2bGxXZldGYTR2aEN2bVY3d3Rad1NaYXFQYzJGNzJTVl9HNDhtd21ENmMxelBpSHY2M3cxbjRHUGZ6dzVyZVRaalV6WDZKSXVyNWd1TEFncWlN?oc=5",
@@ -15,22 +9,28 @@
         "pubDate": "Sat, 28 Nov 2026 12:39:58 GMT"
       },
       {
-        "title": "US Black Friday Online Spend Rises 11% to a New High of $13.1 Billion - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZS1kVGtmZjhmcm1Ca3RNdGFySk1RVW1oNGMyYkgySThVam0teWNUbWxaREUwczhPRGlKbEZBZDBONUVLX01KTjh2MXNmLTNmbU9KRDEyU2xwQnBxZ2c2ZjhGQVh1TEtxWi1FNVpEZFRwX085cXBCZ1VPOUdEUnhYaVpBTWtyNHFsZFFlLUpDVWlMZWpESENVZ3VzcERiMDdLNTAwUmVwYkhUTW9HcG01VWNaWS1ySm1tNTJFU3BxQzd2YUJuUjI1RXNjdllDUVdDWVBESXBqQTk?oc=5",
+        "title": "Adrian Morejon Agrees to a $115M, 5-Year Deal With Blue Jays, AP Source Says, Record for Reliever - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSjdGMVU5Z1VWN2kwQUxVNFlCWFUyN3NxbFZUMENjaGtpNTdLbnJ3VWlHMHdVZjRLcF9ERHh0X294V0dJU3BNYVdXZVRfNXM5Z2wwb0VhMFJ4QWt0eE1EMk0tY3UwdVNuZmVSdkYyeWU4RjlxYmF0WG1RWDNLdVJBM3pBWlV4TGp3c3g0RUZpZ0d6SlNhMUU4Wk5hWC1Ld1pPcjlNUVM2R01ZLWFiTm5NanNQTWZKYXQyLXpNcGxla1JXdXQ3VHZVVWNwbGxETldTOUQ3LUxOdUpNX1dudkZJSWNB?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sat, 28 Nov 2026 16:51:08 GMT"
+        "pubDate": "Sat, 28 Nov 2026 23:09:00 GMT"
       },
       {
-        "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdDNBMzI0Ym5IX0ZGWHEzS3l0Y3ljNDJORHpfUWFXaUMxOXhEUG13VEkzaW1oS1FKUnZUSC1sVnFlTGtoRGNCWlhET1lmLS02V2t4YnNETHZRVGZlSkIyMWdVTncxSnlPMWVNcFB1VXcyNjFMenZIM0lKcHZzV095cVdKUHBvMXNEMXczclVJNlFiZw?oc=5",
+        "title": "Magnitude 5 earthquake hits Los Angeles area - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EV0JXYWlvTFRyT05wbV9pYWVjZzI5Q0s5VzNVdGo0bEdQbzV0cDFiZFhhU0tOTklMRUhVVWZZWmNPaVFpSjlQdjkyaFMwRFY2VEpqbXJuNmlQbVAtQ1ZVWkl2UkJ2Z0hLNF82aHVZdTRwWXJGdGdYT09n?oc=5",
         "source": "The Guardian",
-        "pubDate": "Sat, 28 Nov 2026 12:02:00 GMT"
+        "pubDate": "Sat, 28 Nov 2026 19:50:00 GMT"
       },
       {
-        "title": "New college rankings factor in Israel-Hamas war fallout and ideological climate on campuses - Fox News",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTNBemI0a2FvdWlhcVFLbzVpaXBEOUNneU1KcksxODMwWVRaRzJPZ3RnUG5vWVRXdTJKMWtuaXZpcEpHWjNhSS1reTFaM21ra08yMmZHZ2FNbG50UzNDeEVSeWhScXoxU3Z5Z25JbmRFS0N3WW1MY1dnMEhUTFFyaWtMSWRURzdfakRWTG53anZnaVBjeTBud0w3NWo4a3pTR1plN05YUldrci1fSFQw0gG0AUFVX3lxTE5BMjhfX3JoMU1feExBcDBlcmlGbjZwWmliQmhyYlJCM3pOc0dIWF94ME5yTXc4bjc5QUN1bFBWbkNSdlNlUllzZ2FzZHFKTnZ5Qm11ZTVqbUdlZUxpSkdTT0syV0lva2s4V1MwQVh6VVphazZtZHZMZ3ZncGJGOVRwUFM5UXEtSHVzSmJ3V0N3b2I4MTF4S2FneHdHaVUydE9nTHd5RG9Qak1VQ2x6bnpfbllOaQ?oc=5",
-        "source": "Fox News",
-        "pubDate": "Sat, 28 Nov 2026 14:30:24 GMT"
+        "title": "Multiple aftershocks follow 5-magnitude earthquake near L.A. - NBC News",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3M2M2dqUjVPSHQxLURQSHJPZHFpUC1MQjR5VFRpMGhTb2JDeGVaQnZvUlhyODRlQlU3Z3JublNQQ0R1RENudmttSy11MWg0bWhHSXoxQzRLMEhibU1IZ05vZUw3RTRKSU9sWF96T3hLTVRWa3BDc21RUzEtc1lldzFQS0lVaGU3UFotYnUyLUgxSUp5cXB4Q0E4MkpBVnQtOHhndXVpRnRfQnUtcG94eTJHNkcwZEw0?oc=5",
+        "source": "NBC News",
+        "pubDate": "Sat, 28 Nov 2026 20:37:22 GMT"
+      },
+      {
+        "title": "No. 21 Liberty Beats Missouri State 52-29 to Clinch Its Second Outright Conference USA Championship - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTEc4TXAxdmZMVkdyMU1MMDM4anJ0WW9ZVEJaMlpMTWxzZWFHNG9fSG1uRDEyVnZpTnNzcS13WWI0dnN3SnI1RnkyVERmaG1XcThPZUk0SnNYWkNMbUg3QlhGRzFtWUNFNThadTV2Um94RG40a1BBSmRjSm1ybmtaVnJYcFVvb09pNmloc1VDQWpRbnJ4amlDQ24ySmY4Z0VxYTZtRkpLVDBqMW1tMHpKS0tyYkp6VDViMUFpbmNyOFBsZklaUUtRY0pTT0dHdGx0cVVyOVF4MjlUSlRXYkNQSFg3Y2lrOEhP?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Sat, 28 Nov 2026 22:33:00 GMT"
       },
       {
         "title": "US Gasoline Prices Tumble for Sixth Straight Week - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
@@ -39,66 +39,66 @@
         "pubDate": "Sat, 28 Nov 2026 12:31:55 GMT"
       },
       {
-        "title": "Miami's Malachi Toney in Uniform, Warms up Ahead of Game Against Boston College - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0FCRmFqWFY1WVFWdGZYblhtdmMtSU1NT2VPU2RmS0NNV0ZhZDg3UWt1YUhralNNTS1fbndJMUx5R1NXTmpaNExHVzVSaGFFZHdKc0dMOE5QT2NwdHlobGRpTWQ1b0d1ZnBBd3ZHWTJpcXljX3pSS2RELWhvV3JxbzBGbGFyMjF5RGhSVklnVXBiVXN4QVFzNnhVM0hJQTRYZVJnOElGNjdlQkwyVGdBZDVCTHhfc0Vic05iRXB2YVl0WDFCd3UzdGNLbGk?oc=5",
+        "title": "Matvei Michkov Returns to Flyers' Lineup Against Islanders After Being Benched for Internal Matter - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc1lER2tVbHFyMjRLTG9DMHFHcFh1Q1R6MmFxcFBvVG42WldGNEd1bFRNOU5OT0Z2bE1HYTJ6WmNnd19PNVMwb0Mzc3BNdVhIRFVTVzFSTlJWU0ltY3BNSGpQNDQ2RUVjVE80NWlkR3FUUmwzRS1abER0OHBacFcxamtldENXeE5TZ0FyT0w4WEtnQXlYSG9TQzFHdWs4WVB6bzdSVVRWemxtaFd0NmhTRkxnT0c5WFdhMUhLR2M3UWtSa3Z0RXZTZ21SZXZ4ZnlFTldDRGVIQ2lVajhhSm5jU1hhenBXMGc?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sat, 28 Nov 2026 16:44:00 GMT"
+        "pubDate": "Sat, 28 Nov 2026 22:54:00 GMT"
       },
       {
-        "title": "Ex-NFL player Chris Kluwe took on California Maga leaders in handcuffs – then beat one at the ballot box - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORHdsN0JuM2lhcklkYWV2OTRUMlVsaDN0WmNudlhxNEkzMGZGWFdYTE9lQ3dDMS04bFE2WkFIb0YweWFnV3FvaVhLN3djSEFuN1JKTS1nZUtDaG9nSENXQXVyN19JaDVNZ1pCc29FYzVPWi1wcVlELTVyeWN0LXlKUzVRUThyR2x2YmU4c0ZLSUJ5ZW84b05oVzV2REw?oc=5",
-        "source": "The Guardian",
-        "pubDate": "Sat, 28 Nov 2026 15:29:00 GMT"
+        "title": "No. 25 Ohio State Routs Michigan 45-0 as Jeremiah Smith Sets Big Ten Touchdown Record - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdkZtTkRLT21EQm53YUxkN3l1MldkcGRBeVktUDZNWVljNEt3MTNtcHpnYUo5Z1J2dXlVTlRFQUs2Q0Q2VlE0STNPSHNmWlYzVFZGVFJsWnp4TGtkMW53MGtVdGQ3OEJLdjRUTkFBZmdWY2lIRXlWVE5SQUZpZFYtX3prWWxQbTZhWnozbUdBSU84WWR4dTNkd2JDVUtER2gtQlpHMk1RS3dZSjNSZGRoZ0gzZnJtRVdQRVVGRGwtTUhGMWNKTm1NVExGRU91bnpIa3pZOEZ3?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Sat, 28 Nov 2026 21:43:43 GMT"
       }
     ],
     "local": [
       {
-        "title": "TWENTYMAN: Breaking down the Lions' remaining games - Detroit Lions",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlB6SmFtOEFISlBGQkhxRUpncDAyRlRkZEQ2bTRBa1F6V2pxWU5BMjNrZTA3OWtpUDI3c09sdFpla0EyeGJtZzJoT0NtVjJqQWw3SExIUXdpSjExSnpVNkZ1MF9oZEQ0UVVtWFFBREJwVWg2UTB3VXNKM3VfRnhvX1VqVVV1akkwTml3Q3lBNjl1dlE?oc=5",
-        "source": "Detroit Lions",
-        "pubDate": "Sat, 28 Nov 2026 12:05:38 GMT"
+        "title": "Postgame Notes: #25 Ohio State 45, Michigan 0 - University of Michigan Athletics",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN1V6bFR4V0U5aDNka0ptRFNDcVB3V3BuNmZzUU15QXZUY3VBdWpTS0pPLTJWblpPNC1WUDdkRFVPU0xwWXNWTFNHVG5Wek1xNHVDYjVMYzVKZ0l6UTBlVkJXbUtURXpkNllZMUc1OTdLdG5pS0p1aERyMmVTNUxFWXRiRlNrQi1GcGc?oc=5",
+        "source": "University of Michigan Athletics",
+        "pubDate": "Sat, 28 Nov 2026 21:07:31 GMT"
       },
       {
-        "title": "Michigan and Ohio State football players have pregame shoving match - Detroit Free Press",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTHFUcTIxLTkwM2tmYXBPb1pMcG9pTnJtOFJWSzFQTllRSVQwT1dmclhwVkJjYmdyZUNJTGEwNTc3T25DMmphMFV6T1hEM3NtZmZvaXMxZ3IxdXZfb0VZZkFIVE8xMHI4R0ItUm9RWnF4SEh6VUJWdEhiYlVZc3VRMVJlSHJ0RGFmUGF4UjlXT19XakRTMFhrVVU1c0M0ZFlUVHA1OXV3MTVLcEZTX3hiTm9MSjc3U3hYRU5QYllXWl9KUTAzR0V3S0x6UGVzNU1neVNLU3d1RkE5c1VkVkE?oc=5",
-        "source": "Detroit Free Press",
-        "pubDate": "Sat, 28 Nov 2026 16:32:00 GMT"
+        "title": "Ohio State crushes Michigan football 45-0, setting record for largest shutout win in ‘The Game’ - ClickOnDetroit | WDIV Local 4",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc29WWEJTUHYxVk1RR3h3MU5PVERCS21KZFFPZ1d3UlJNQ2h2LW1ZZC1fUUdPaDBsN0k5ZVF2cC1fc1NCT0l3ZzlsSWhGZUNCN3BBSURwNE5veFpndHdYVTJXWjdUVGQyVThlSnhJeS1sSFZpZjQzYVpaNEpJUWF2bWNGUnZCNFBMN2UwTTBVOTJTRTZXS2VQMTNYaTlnU0gtN0gtU0hmR3FaTUc2YnRTTjZudU43OUJOVU9QekdVellIek9XZmJHY3JMU1R0RnN2VTllb2xKWTQ5QkpCeUdReUQ4b1gwZFR3dVQ4?oc=5",
+        "source": "ClickOnDetroit | WDIV Local 4",
+        "pubDate": "Sat, 28 Nov 2026 20:30:28 GMT"
       },
       {
-        "title": "Red Wings recall Jacob Bryson from Grand Rapids - NHL.com",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWkNHdG1zX0gxbmZRLUU2RHhjTEFHbXo0Q0RsRGN4eDg3d2VnV3h2UnF3VU9ON0dvcjkwMXF6cWJCSVFZdHM0dHJzNzZaaVN1ZEl4UE5MalhfOUIzbjcwemVFYk93WDBITE8yOHJCWXN6VWMzS3JVc205MGJTNE0wVndTWTR0QVU5?oc=5",
-        "source": "NHL.com",
-        "pubDate": "Sat, 28 Nov 2026 15:22:37 GMT"
-      },
-      {
-        "title": "4 Risers, 3 Fallers After Detroit Lions Loss to Bears - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalVHbnJCcHY2Xy0yWmRMWGl4a2dBbzg4ak1aQmRjbzdMeGZkRGgwWDZUbk5vZlpOTHVhTEpDWDMxZUtVV1FJb084Vnh1dkFualhySlZYVkZ4dEQzcElrbTg0dENsaEs2QWk4eTF3RmEtUEJxSEY1UjlHMUNXSUhjY01nUlRfbk1kcTBuVU9MUWJ5ck5I?oc=5",
-        "source": "Sports Illustrated",
-        "pubDate": "Sat, 28 Nov 2026 17:00:01 GMT"
+        "title": "Ohio State’s 45-0 ass-kicking of Michigan was pure, unadulterated catharsis - Land-Grant Holy Land",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnlKQ21DOXltMUFIV2xaV2dBQTFEUEFhSWd3MlJBcXRHOWY1ZTNMWGE4RmlmaW1qbDI3Rzg0OUJadzU1bENuekZuWkJJalNkQnJESHZCRGY4NS1xUUlXc0kwNEZSSERsM090MUxTZWdxS1VDZldqVzh5S0VZZzk5ZmlqSEtfdTB2eVI1R3RjMkY5bEcxM2I4N3pqWVgyd3o5NV9z?oc=5",
+        "source": "Land-Grant Holy Land",
+        "pubDate": "Sat, 28 Nov 2026 21:03:53 GMT"
       },
       {
         "title": "Watch Michigan vs Ohio State Live Today: Streaming, TV Channel & Start Time - Nov 28, 2026 | CFB Week 13 - FOX One",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVFIWm8yLUVLUlE3RWNSY1c4UF9MbGM1eFhGdUJmQ2dBb3NmM2Z2Q1VWVFlfdmFCMWdMbUM3dXFLZVROQ2ZnMG4zbk5tVjYtOGNfSEIzTWhsdlBtazBLZWxWaFBmVlpKY3lrSmxlaDF5MlYyV21VMDRUbHRwMmllaXQzTkdnU2lWQ0VFOG9ESmF4VkU5WmMtZkdzSi1EUXpNNEd3SGs5MFlhNU1uVkJYT1lDaw?oc=5",
         "source": "FOX One",
-        "pubDate": "Sat, 28 Nov 2026 15:15:22 GMT"
+        "pubDate": "Sat, 28 Nov 2026 21:14:27 GMT"
       },
       {
-        "title": "Michigan and Ohio State Get Into Heated Pregame Altercation - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1JoeDE1eVI4RVo4XzFTeEE3ZGY4LTdYZVJ0S1I0eDJWS3F5REpobjJ4MExybVJ5UzRvWGtXMnB5QlhBcldnY3p6ZXZUai1URncyNTNQQ0RhRm5icFEwQ0FLM3pDZmx0NVF3RkdIWmhiYlVjMm02WjNHSDdQSWNQMWFMT1RYUllUUkh4QXRTOGNsSXc0enVLdEZ6bkFreWtWNUE?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Sat, 28 Nov 2026 16:15:40 GMT"
+        "title": "Michigan football postgame meal goes up in flames after Ohio State loss - Detroit Free Press",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaDA5aGFhUlZ5S0xBZG5hTzJkZ0dqS0xvWlBaWVJpaGxJLVlLVFhmVl9UNVl6U1R6ZUo4aXBFQ0FXYkRnSFZfdW1LeHp4Wk9KT2t2VW5LczJGSklTZU4wTEpsY3d2VzdHdmtpdUd4UHpLMEFEeW9UVTJGRnlFNkRiSEd6eFJHNXhJbWN5SkxpQVl3WGFNRG9nZzFfaXk1Q1I4YXMxZDBGaTEtclV0azdBWWRNNllUT2JKZGRSdENHTzFITzVUclJvVTNVR0NuUmJPWDA2dGs5WFZjMGhfSzVB?oc=5",
+        "source": "Detroit Free Press",
+        "pubDate": "Sat, 28 Nov 2026 22:07:00 GMT"
       },
       {
-        "title": "Michigan & Ohio State get into scuffle on opening kickoff - FOX Sports",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DUmhVbXlRNk5EQjZSSGFPaU1rQmVQNkh4OWJCNUFVR0FmVTM0M051VF9mbEN2WHBZZzUtVUJnWVZFSjRlSDJyQ3lXQWVpM3lQMVFGajRIYk01YU5fejYzUUhB?oc=5",
+        "title": "Ohio State finds hope by humiliating Michigan. Will rivalry shutout doom Kyle Whittingham? - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPemhCcXVqM2stZklIZFkwdFpLcTZkdVdvT08yaGNWUGU2T19xT0xXdm01M3F1aXFld1Q0bGUxWTV5RGNsbTZFQ3Q2c0FXa2ZuM2F5SFBWUHpJSlpVNnk3WVg1Zkg4WnNfd1VQbDZqNDNtUlFqX1dNS0NUSFhuSklUS19lMzk4REp0R1M1TUlDVVNMM1BQamZxdg?oc=5",
+        "source": "The New York Times",
+        "pubDate": "Sat, 28 Nov 2026 23:16:53 GMT"
+      },
+      {
+        "title": "Charles Woodson Makes Case For Michigan To Bring Back Warde Manuel - FOX Sports",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkdSbkdwNURBRUZEX1VGSVVDLURpN01ScnFhMVhlZlZoZVRYTUZNSmM0ZUViZF9EWk1qREZQOTJFNUdGRHhDSXFib0JUMmdWVmZlek5SdGxtdHFVOVpERUlnVkQta1pRWFVFTENsYVlVbzhMSmZGbHE1VDhjQTZpU2g2eURESWRadXlweGxmRVZrdUthcmR6Vl9seWh3NHZXYmk40gGjAUFVX3lxTFBPVTNDN1oyUGw5YXFuRDY2ck4wcllNZ3Q0YkFGUXg0NEVQSURMb1RHM1pTanRLVlRXS1ZwbERtS1Q3VTFRYVJ0NXV0cnlDNGg4S0R0TmRFY082eE9UbHlwaFZkd3VwZjNtNDdXTnRVak5HSk9OOWt4cVRNR3ZwQUZFTk5yQlNFc0JQUzZUb3I4VmtVOGlGUC1FRWNMYWZwOHdJX0U?oc=5",
         "source": "FOX Sports",
-        "pubDate": "Sat, 28 Nov 2026 17:24:37 GMT"
+        "pubDate": "Sat, 28 Nov 2026 22:44:55 GMT"
       },
       {
-        "title": "Michigan football vs. Ohio State: Full game-day injury reports - Wolverines Wire",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZXU0emVSS3kzNXdJdFlMTGNxb0JSV29iRDJNNEpnbmRoZ0QwTHNiRXp1c01yWGkzdjhDWkZROTRKTncwNjFsRi1keG95QXcyU1hJaTM0WnhkUUhzamFHRHJJdWNjd1gwX3oxald3ek5RVVo0eW52VkpRejZXbW9Rd3FNUWdzQjJIUkQ1bkFSYWQxdFhZeVVzaFN1QkJQZnlkN0RvNGs1U2V4ZnpHZnkzWGw2UXdVY0dnM2hGM2gwRDc3VVVkSzBmQ01QTThpRFl5X0JXbUNYbW9CQWVaV3JYd1VYU1ZTY05XWGFIRTEwNmN0WFdyb2c?oc=5",
-        "source": "Wolverines Wire",
-        "pubDate": "Sat, 28 Nov 2026 15:09:00 GMT"
+        "title": "Questions around Michigan get even bigger after No. 21 Ohio State hands the Wolverines a historic blowout loss - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQam5WcEZqWXpoRXhobDBqVkVhXzR0UXg5anlZUmQ0U0JORmkySWZ2eWJMRnhhcWI2YUhzd1gtMkhZNG1LSHAzdnNIY2NjeURXT1M3QjZuWlFPc01abjlfM3o1MVNCV2JhNUFfdXRiUzl4OWZFX0gxU3RPOHZkeW5reEZmSG4yY0RHeGQwbzFfYnlWb3dfckRzS284WTdhZ2Q4RUtlNTJ1RTEtNFlXcC04V2NwMkh1UzR5QmVDdkNydmk1NTZOMmJxR0ZUUkY5ZW5xTUJiOERpUmN1NmZ1c0g2ZEZUa1RmZGxRVDV3N0lpUHR5Sk85Mlp3NjhXaXNmalJIZTN2RVYzZmpMdGVISmIzVzRmUU1sN2c?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Sat, 28 Nov 2026 20:29:29 GMT"
       }
     ]
   }
