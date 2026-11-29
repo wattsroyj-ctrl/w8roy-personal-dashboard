@@ -1,7 +1,13 @@
 {
-  "updated": "2026-11-29T13:06:36.905107+00:00",
+  "updated": "2026-11-29T21:19:37.262121+00:00",
   "feeds": {
     "world": [
+      {
+        "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
+        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+        "source": "NBC News",
+        "pubDate": "Sun, 29 Nov 2026 14:15:57 GMT"
+      },
       {
         "title": "How Does Bryant University Rank Among America's Best Colleges? - U.S. News & World Report",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ITEM5aklNbkhxZV9jT2Q1MGFCS3g1dkk4OXljSFh6d0g0SXpPYmtQaVFrQnRjcjR6alJsQzlmZTlib3J6MDBtNHJxbkpWLVgteUs4cW16Rm9KdkNoRHZOUlhxRFFyTWlXbjBj?oc=5",
@@ -9,96 +15,90 @@
         "pubDate": "Sun, 29 Nov 2026 09:02:28 GMT"
       },
       {
-        "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
-        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
-        "source": "NBC News",
-        "pubDate": "Sun, 29 Nov 2026 04:56:54 GMT"
-      },
-      {
-        "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGVmbGR1QkV3TDFqN3g2Ylp0REFkWWRldXFwZkszRkVIb2Zqb0duaXk0VWJEa0xXbHZUbV9nNUxIdWFLTldWNjZFWUxfWm8zWUMtTmRBRDJtWllCRzFBZExWUlkzeS1pTmxFc3lZdlFPdnpBSDBNZTBJdEJOcW9Kc0c5Ti1XNl95eGQ4SkJZSmFLeTBBSkNQUA?oc=5",
+        "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVU8tem10SnMxTHU3QWw4c3l2RTdhWkM2NEgtSGplcVdZbDU4TmQyWjZzNi1TcTFGUEtqY1hsZ184blIwUV9kdkJ4c0tqcUw4RndyY3NWV1BlT21FRjNUamtDLUUwVTFkcFdtN0ZjeERZN1VxWGJGdjA3Q1FXcC1zdQ?oc=5",
         "source": "The Guardian",
-        "pubDate": "Sun, 29 Nov 2026 11:00:00 GMT"
+        "pubDate": "Sun, 29 Nov 2026 15:52:00 GMT"
       },
       {
-        "title": "Iran's Supreme Leader Orders Intelligence Ministry Overhaul - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSll5eEYwYnlHX1NRMk5OOHNCMU1yTkpmaktUR0p1Mjl1cTNRYjBaT1J2ZlNkdlZEWjRmWnZLY2NUc3JIVTlaU3EtUk54NmxaOThZX2JNOUdIX05Rd055bHNKSnJEa25SRm03VDZHOGtVNklramg5WjJ2LW4yLThRemdrMDhJYzRIS25iNWx4VVFPdjRaSFdIR3pPbElUQlUtd3ExdXdVSlJNSXM4SU1ybDRR?oc=5",
+        "title": "White House Downplays Security Risk of Jensen Huang's Affair as the Nvidia CEO Heads to Capitol Hill - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM180bDQ5aWxjSTVqVXJDdGRiQnhqRWlMZC1uSzU1Q29IekgtdDBaVEE4NXBzOVo0ZmZhOWtqZjh4bURMclo3UTNpak1JQU1UTTNBMU1lZ0l6d25uVHZxWEN6OTdvNWVTbDNPRDBfMDNHQ2F0b3BuVkFtTGVLUzlyRXh4cXVESng5bW9sWS05UjBLWTVMLWs0cVJXaUh4NWx6d19Cb1ExSHlBWlZ4R3MzTDBOZzM4WHkxLXJCaHQ3eG9rWk1Uc3FaaFZUeVZIWTJkUG5kZDM5bnd5QTRDVGt6QWQ1eWVfWjlyODZRUA?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sun, 29 Nov 2026 12:22:00 GMT"
+        "pubDate": "Sun, 29 Nov 2026 20:58:00 GMT"
       },
       {
-        "title": "Iran reels from ‘silent war’ as Trump’s blockade hits hard - NBC News",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFlJa09MQzUzcTZWbEZQb0NZWXFSTlUyUk85cWpyNGlSSDdDQU1DdkpoRDNtSndjY0hMc3JEMUItM0hFbHpUSV9fU05TQ1RrMXFtUG1NYzBMN2hkdHBmaWFFbUFFUkRXbC0wVk44c3FpclBfV1RZamEwYzhjN2V4U0l2YW5IT1BhMzE4NnZqcXJKQzlqVzlDYQ?oc=5",
-        "source": "NBC News",
-        "pubDate": "Sun, 29 Nov 2026 10:00:42 GMT"
-      },
-      {
-        "title": "Mamdani makes strides on criminal justice efforts – after criticism from the left - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQWhUWDlIYmJBZmYydlNEOEhxcEJmbEI0Q3Q2RDc4OHBpQ01iRW9hc1N1aTV3TmFvZFQySmFXVms2QXJHdEE0Z2pPWGNRa01KYzFHajYyd21OdVZ1N0hMOGdkZDB2V1lMSHJvQkZ0c0F6d01lN3FoZlRacXlHcTQ4d29xeHZHcTN0ZENuOGs1ZTNrUQ?oc=5",
+        "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDU3cmh4dnl1M0ZNWFJXYnJSeEo5UXhjVjZxUlBHUjJKX2lKVHVIZHYwZHZCOHRPdTdLM19XUnJwV05mM0dXdjJrcFV0Wmp5bGdMelJLMmZqY0g5RVpHVFQyTlllR01pNWhSc1hIVVM5UkhQRG51X3dkc2czU3czYkRJNFZYT3Nid0JybkFEQQ?oc=5",
         "source": "The Guardian",
-        "pubDate": "Sun, 29 Nov 2026 13:00:00 GMT"
+        "pubDate": "Sun, 29 Nov 2026 18:35:00 GMT"
       },
       {
-        "title": "Spaniards Vote in an Election Dominated by Housing Issues and Potential Far-Right Gains - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOUJWbFFPOGFBb19JSFh6eDdPaFhtTm5fbTY1VjRkX3pWNDZTMzVjZXVwUk0wekoxZDhHUW1hYmVmR1ZDWW1kTlQtOXBzVWk1Snd6VS1PaXhGdTNFbkZMUkRQeU9fb3hRSDJtZGFUQUhYVktEWm1RX3lyeWxuTG54b2VEdGZ4dVl4ODlkNWEtOTlPU1N6S3M5MFdOU0hUb25Rc0I4cE05UWUxZVZNSHBXZ0p1UUtSMjJQelhkWFJCY2trWVRJdG95RE1sMVR4c0hTT3dtdVBuVEg?oc=5",
+        "title": "Vance Joins Trump for a Rare Round of Golf in Florida Ahead of a Week Focused on Nvidia - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTEstTEdDWnYxZUt6bnN6NXpDZ1F0QjYtdGNfR0NzRkQtWEdkTjJ1eFBoZFdtaFhIQUtCWGhoSEdDeE9TSnk2UExwSndaLUYwYkJXME52a3V5M2M2T2tONG9UcURWUENueFR0VFF0YlpmWW5tNFMzenVCcTNCaWNkUjladDQtS2JvSVl4MzdaSUc0UE5EZW9oeFFOLXBlUU4wdkpORzVUUUdtYWZvem1HUzE5RHNIdU1iV0FqNVZWM1R1V1EtVDk3SFFrMXdldWVlTEZVanZ3SXpuYjNm?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sun, 29 Nov 2026 11:48:45 GMT"
+        "pubDate": "Sun, 29 Nov 2026 18:49:00 GMT"
       },
       {
-        "title": "Virginia school district will reopen following abrupt closure over child abuse screening - NBC News",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY2JKWWVwUmxsV0Z5Q1FiX0ZGTnp6Z1RRNy05YUdOODVsQll4bVNJSEtBOElCQ3JicEZmVS1ST2tFS0MwdWlfQkdxYVJKUVpXUFpWRWlIaXFJcDBIYXY0elJYTGdRZ0lpMzJUd3Q3UGZHRXdyNkZGbnlFYmRZeldqN25fdWNhcF8wMENSSm1ZQTZmeng1TFNJb3ltZUgwMWZwcGN0cHFoNTRvcVNKckJNdmF5dHlXNU1iUUE?oc=5",
-        "source": "NBC News",
-        "pubDate": "Sun, 29 Nov 2026 12:03:00 GMT"
+        "title": "Moldova's Pro-Russian Gagauzia Region Elects New Leader - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHFHTUNmRldSUUtIMzNYZmQwMkJ3NGpQNDViU285VnpDYi1VMFZjZjJTdTA0Ykl4Y1NZOVc4NlJuUHFUeU9CWnhNRTRobW42S1AwTzZSUXhINXhXekVuRnNoZDMwRHR4dXFCdDFHSGtQWHlUTl9Kc3pSTnZMRnlRamt2QkRHUVlKZkZqY0pRZmZqSHc5bXNJQzVPMldHdVNtaTh0VDU2WEVzaEdu?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Sun, 29 Nov 2026 18:54:01 GMT"
+      },
+      {
+        "title": "Spanish Voter Turnout at 68% at 6 P.m. - Higher Than in 2023 Election - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQld6VlpqLUFjRUg5Q3FVRFItVzk2NlpJZnAzQVpQZlpBWHFDQWNPcXlBZHhMX0J2QXZlLU5RY1U0aTJHV0RVeUpqc3U0S2dDU0tibEdCS1BBYURYdnAtZUpBZUN0MkMxaExncVdHcHpJOEFDVVo5N1pmREk1VVdrZndaSWlFZFNpRWlWcThvMjliZGF6Y3lyajFFVVhoV1BtRWZIOXBRRWtES1ZTU2hSa3ZBNnZ2WlNVTXdr?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Sun, 29 Nov 2026 17:30:22 GMT"
       }
     ],
     "local": [
       {
+        "title": "Woman killed, 2 injured in Detroit hookah lounge shooting - ClickOnDetroit | WDIV Local 4",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOXhTNEQ0YktyYU5rRDdOTnZ4cVdwaXFoaXMtNW0tQ2RiRlBzZkt1MnN4dDRsRnFFdFNQZzAxSHhuTjkycV9CNmg5TnZfXzE2QW9DS1BIaWRFaExXaHdYS2VtUGE3Tl9rNUNHb1FISVIxeVBiSmVMZjBnNW5odjJlenNWYy1wWXhGN08xeDRaVkVOdlJwaFhoSFg3dXJOd1pRY1prdGxOTEpYdkJkcVhF?oc=5",
+        "source": "ClickOnDetroit | WDIV Local 4",
+        "pubDate": "Sun, 29 Nov 2026 16:23:14 GMT"
+      },
+      {
         "title": "In a year of herky-jerky, inconsistent and unpredictable performances, Michigan football finally played a complete game. A complete disaster. See link below ⬇️ 📸 Adam Cairns/Columbus Dispatch, USA TODAY Network via Reuters Co - Facebook",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS0E1eHUtRGdQbXNNMzFvWmhBWlFVTmpCRklaUTJhTkcwTk5CWmhTTWhEdE4zT0xYRHlGVXpoMElzZmRWS0lTb0V1R1NwRldWcjh5WmtlNmlidldPTnl6NF9jMGdoZVBORmFpVE1YLWFHQk1EV0JUUGppMVp6QlZ4T3JiaU1nOUxKNTZ5cl84cEtWdzg2d2JVeC1SUnZEc3hPcVYtamh6SnVVaGJVTDJ5NllJR0V2VXRuWlJFYTU5T2Zmemo3c3RueFZZVXhKTmpvWTBZSTg0LVJ5TFVQekdJ?oc=5",
         "source": "Facebook",
-        "pubDate": "Sun, 29 Nov 2026 11:44:04 GMT"
+        "pubDate": "Sun, 29 Nov 2026 16:00:36 GMT"
       },
       {
-        "title": "Michigan HC Kyle Whittingham makes his stance clear on possible bowl game after 45-0 loss - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzhtOHRLbUctaGxPT1Itb3F6OVBlaDBLMURUZFEwOXNyTGt6cmMwenU4WjJ2TnNDbEJmNUtJcXZzX0NBZzZVU3hWcTkwWDZPRFFDeC10SWc3ZmpsQ1diN1V4bXZOaGp3bVFsWXQ0V0d3ZmRTZkt0c0NIX0ZhSmt5ZnJfSmUzai1qaVI3TWF6ODZuWnFaeHFYWVIycW1PRl9aM1E?oc=5",
+        "title": "Woman killed, 2 others injured in shooting at Detroit hookah lounge - FOX 2 Detroit",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0EwUGhEc1FTWU5Zc2JVNUtnNkVFZ24yYTNLVWo5MEc3UjdIcTRtTGl0VnFvWkxOSGZmb1dzVDVXZG52ZDlNbExGeW1DSy1XR0VmbTBCSEV3MzRLSVJoUUxRLWRMcHRjLWhseG1OTmZ1N05FbkNkaDJpejBZOHlUcktLR1JLQUN6YWdJWG45bGdQM0k2dEp5OE9VWFdBNkFMSlRr?oc=5",
+        "source": "FOX 2 Detroit",
+        "pubDate": "Sun, 29 Nov 2026 15:47:42 GMT"
+      },
+      {
+        "title": "Report Card: Michigan Football Fails in Spectacular Fashion to Ohio State - Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3dmVXRhdFFubnZJTXVHYTN3QnNlcXpOZE5uZkJWVDF1YUM2c1dkbDdfaERQY3pIcmJjME5FenE5NUVpY2dMVk9sYlRZVFYwMGx0UDhab09uUWN2Mm9TcXkySlY5OU5XdC11dGxwNFNQYUNjX2R2bzR3YXVVNzhCQ2hocGdUc0NVNVRqVGxnM2t1YUZkSlN6V0NCZGVjM0NKWlBpWGNn?oc=5",
+        "source": "Sports Illustrated",
+        "pubDate": "Sun, 29 Nov 2026 18:30:00 GMT"
+      },
+      {
+        "title": "Grace Wright: Whittingham isn’t a good fit for Michigan, and he never wanted to be - The Michigan Daily",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQXljUlZWZ0lJaHlleGg3UkpIdTRYUXc4ekQ3Q2pPYU9xc1NiNy1aSlNWSk1kREFtTEJ1RDFNMkFuYkxtbmw2d2hyWkNQZE9KTjdFWVVGTDJRNGFlc3d3Zi1LZEhXbTQ0ZmhvZU1VSWZRX1RzanF6UWVGaXlOV3J2a1hUc09vZHF2U29JY05BcmdIUDlPem5RdkJvcGtHeTM3R0NfWDkyUTUwanhRR0R4clVvd2FoTXdiNF9jLXpyUGJDc2dm?oc=5",
+        "source": "The Michigan Daily",
+        "pubDate": "Sun, 29 Nov 2026 17:07:45 GMT"
+      },
+      {
+        "title": "Michigan Bryce Underwood Transfer Update Surfaced Before Ohio State - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2tFLU53SHV3bHJQdUJGcjNRbWJ6M1hPYS12WXNIWGRKYVZ0aEpxM3Rad2diaC1USmxyUWYzWWt5YTNMaWdLc0tESFh5dTlpU0JXZ0x5UUViVkdfbXpTd0xGSzcwV2FKNXh0TWZ3OWNlQzg4Mks2cUJZMTY2NHg2WFZCWkExOGdMcmtrOU5WZFpXYjNxazdsU2xwMlFfR0NET3FQbzBEUjJKSUVs?oc=5",
         "source": "Yahoo Sports",
-        "pubDate": "Sun, 29 Nov 2026 11:54:52 GMT"
-      },
-      {
-        "title": "Game winning field goal lifts #11 Huskies over #20 GVSU for second time - michigantechhuskies.com",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWnJXemRIOHpTSW1XQTJnaXpUN0UteXJvSlJvWFpwQVVFUi1mMVY1cFRhRm5UakdPQkhjaUVVNnViZTdYUGtSVzdXZUg2enFBVllfVUE5MGgwLTc4LVFWdHEwNDFnNnNOR0lyZmdrQjFyRENXN1ZfMWtvanVQMGFwRUJBZU4tYlFKdTJVRVBjNUhmMGpDekpZa3RaVEwwSTRCTEFyZVBldWJYamFDSU56c0xKQ1ZRNDZVMk9GNzExbHhLNEtwUTBKU1A5aw?oc=5",
-        "source": "michigantechhuskies.com",
-        "pubDate": "Sun, 29 Nov 2026 02:55:10 GMT"
-      },
-      {
-        "title": "Michigan’s Chick-fil-A sandwiches go up in smoke after record loss to Ohio State - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1RKMi1KSHNBVTBzYjZiZURvXzd1N0NXTEJBaEFQcFI5NEF6ZjhPQm13RThuVFh2QklGbVlEWWU3RjdkWW9iQVRWZDJ2c3djZnFyQzlWYVZDenNkZHJHLWlOckNhTnJaWi1heU1zcXFvNlBXWlZhaUs0dDBrSjR1M0VwZlVmUHR4MDc2dVUxamtHc0ZlUFkwMWdxRTluQ3FudEJGOXppcw?oc=5",
-        "source": "The Guardian",
-        "pubDate": "Sun, 29 Nov 2026 02:22:00 GMT"
-      },
-      {
-        "title": "Michigan Shut Out in 122nd Playing of 'The Game' - University of Michigan Athletics",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN3dOemh0MVZqS2ItSzlaVkJ3dnhSRmVLY0F3R3diTXV6RVl0NWJKdGRXZjlzNHhKMHB5NGMxSFBWcjNEd3RpS0pENlFUSHpCaURZVTVRMWhUQi1RNkF0M2NCbFdiSkN2cGpLOTF2aFJsWTJZd2tBaFFMZjMyUndyWUNZbVVtT1JaUEVGeWhxMVVFX192Q2c?oc=5",
-        "source": "University of Michigan Athletics",
-        "pubDate": "Sat, 28 Nov 2026 21:25:26 GMT"
+        "pubDate": "Sun, 29 Nov 2026 18:03:25 GMT"
       },
       {
         "title": "Mitch Albom: Michigan football disaster vs OSU might only be the beginning - Detroit Free Press",
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORkcyTnNGZF9GNFBkU0Y5N1RoVXg1UVc0UXVuaFpyQ1dJbHI1RGJjT1VMc18wZXhqX1hrRElraHhhR0lfNllNOUdCMGxJYVdjRXE1ODhia1hoZHNnTzRzSF9GbV9jNlBNaTZUcnpEQUk5aWd0ci1sb1MtTGxUZHR2OVdoNmtNODNLbzNEeXZudzEtUmI2TXFDVDc5WFZMQmhRckFGUVR1aEhMWTNiX3RINTcyQmhDeTVjQ2lKYllBLTg1TEVLQWRlMTlwYzNRaHhqTnRNYnJyQVc?oc=5",
         "source": "Detroit Free Press",
-        "pubDate": "Sun, 29 Nov 2026 05:02:00 GMT"
+        "pubDate": "Sun, 29 Nov 2026 14:03:00 GMT"
       },
       {
-        "title": "Wolverine Thoughts: Not Even Michigan's AD Debacle Can Save Kyle Whittingham After OSU Loss - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPREhnbzNYWjU2X0I1bHpuSFNMa2thRzczSl81Z3FzRERZVVdHYUk1MDNHTVliMG9pUkp2dndQYUl1QkFpOVhILXJ4dzRwX0JGbVpUdWFQTDl1RnNtWms4ZHM4Zzg4djl0LUp3WnVEMnNlYzEzUWE5VXZRYkN2QVVNVVQybmRzb2hQU0NDT21tWFpYRndxcndweE44N19nT3RGWHhQZDhwY0RJb3MwQVl0Z3IzMFBTbEIxeUZIbG1aZ2RnWlJ1ZEdkanBFUW4yQQ?oc=5",
-        "source": "Sports Illustrated",
-        "pubDate": "Sun, 29 Nov 2026 11:45:00 GMT"
-      },
-      {
-        "title": "TWENTYMAN: Breaking down the Lions' remaining games - Detroit Lions",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlB6SmFtOEFISlBGQkhxRUpncDAyRlRkZEQ2bTRBa1F6V2pxWU5BMjNrZTA3OWtpUDI3c09sdFpla0EyeGJtZzJoT0NtVjJqQWw3SExIUXdpSjExSnpVNkZ1MF9oZEQ0UVVtWFFBREJwVWg2UTB3VXNKM3VfRnhvX1VqVVV1akkwTml3Q3lBNjl1dlE?oc=5",
-        "source": "Detroit Lions",
-        "pubDate": "Sat, 28 Nov 2026 21:36:06 GMT"
+        "title": "Calls to fire Kyle Whittingham mount after Michigan's 45-0 loss - Wolverines Wire",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRjBpaUtaOUdWMWNSRXF6V0dsQVQxcWpRdE9uenFSNFVQVm1FQlhuY3E1OWhqVFFubW8tWDBUR2RrSXJyeGNwTjc4eWZoSWlhX3JsWmtwcnFXZzRjV3lOYXV1V0g3N0hXcG1UVFQwMVlrTW1IYU5JRmp5azVLb0haek5RWDQ4czg0TVBCX1MyS0hFMUJwLXRIX1dDdUhjS0dGM0tCWTRMY1lObVR5VzE3LV9yY3ZlYktNNG51VlRFc1B4OFlEdjF6bGo2a1J0VFF1WXpyNXNqaUxQaUdtUkhIdHBoZWhQamlQUkdXYUlSTHhZcUY5WFd1X09HSGdoVUE?oc=5",
+        "source": "Wolverines Wire",
+        "pubDate": "Sun, 29 Nov 2026 15:26:00 GMT"
       }
     ]
   }
