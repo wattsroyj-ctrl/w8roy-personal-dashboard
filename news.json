@@ -1,62 +1,86 @@
 {
-  "updated": "2026-12-05T01:39:58.748941+00:00",
+  "updated": "2026-12-05T09:49:22.545734+00:00",
   "feeds": {
     "world": [
       {
-        "title": "High Prices, Low Trust and Free Money: The Week in Review | U.S. News Decision Points | U.S. News - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSkxBYUVxYnJKMDljbGIwSWhVLTVZX1JPTFp6Q2I5cURRZ21rUHoxb3hDQTB2SE1mWFhPZXBqTkFlY3VzRFEyRm41bTVLc29rNXRKZHFWQ1dQNmZRbUNmUlFyVzZNbGwtUHlTa09IdUZRSFpEQWl2OVpkMFVoajJWUWU0U2d6RGZnY2x2cVRBVjBadzVJckV0OHA1TVF6VnpfOUM5ZnEzdTc3S3BqcUJsaGZOb25MbFVnQW1WT1VXc2pvYzVJLUNn?oc=5",
+        "title": "US Army Prepares to Execute Fort Hood Shooter Nidal Hasan - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVk1GWmxjNjQ3UEEyVHFPQTJVZ2Q3Um55b1pKUWJtREZ1Z2lieFJSY3Y2UXZ5Q09aZlJUMTBpREZOTFdXbG1IdXJpcWl1UUtuUzcyRU1fQWhoX0ROMnYtOFhUeVA0VWNSa1lDV3lqTGZscWtXLUo2d3VjMWdwekdMQkJlTUFuZDhSVXZmbVdNV2tXWldka2RCUTRraXg1RGdNeVpKTnhJcnE0cTRyREpGZA?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Fri, 04 Dec 2026 21:02:11 GMT"
+        "pubDate": "Sat, 05 Dec 2026 06:48:43 GMT"
       },
       {
-        "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’ - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXVCc1VUZEw2eWJabDhxaXMySmRhckExVTBvYm5SZ0MyR2FMcl9wdHJTeWRySVI5LTFOOUp4R3BlSExhdnNFbWxmem02bHJUUlpxWG1FUF9TVGlMOHpBd04wTU1YNTdGSGc5YkxwaXJOWHhyMkR1cnpjMFdGMGFQWE9vX2ZLV1E2eThHTFpkb1NxYVF0cDVuTzZlMmxHel84RmM2TGRzMA?oc=5",
+        "title": "Trump strongly defends war with Iran even after midterms drubbing - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tdjlYOEJ1Q2RQd3lSNzBfakk1TnJ0eUpxQnd0WXJuREFwNEEyQmlCbTlSY2EteDRocHpYUWlLc2kwUDF6WEx6S1N3Q09SWWMwdU5vTmVGMTEzdDRWSzJkczJnNnlBZDhZbnpLTllOVnJLS1pCM0dHWUlB?oc=5",
         "source": "The Guardian",
-        "pubDate": "Fri, 04 Dec 2026 16:52:00 GMT"
+        "pubDate": "Sat, 05 Dec 2026 02:38:00 GMT"
       },
       {
-        "title": "Local 10 World News @6:30 PM - WPLG Local 10",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFdMUDJVdkNzR01VYWZvUkFTSEhYdEFMSE9FOEIxT1lnNnVnaGdaYWtFVHlMVDhxaGlMeGRRaTh1bmRsTzVVZVFaVFFOdlN6OEhkVXd6YTloMzNpMS12V3lnZHcyUnJsSE92TDZHeEljc0RacFdQQVlHbDZWcjBtbTFpUEp1Zw?oc=5",
-        "source": "WPLG Local 10",
-        "pubDate": "Sat, 05 Dec 2026 00:17:12 GMT"
+        "title": "US Gasoline Prices Tumble for Sixth Straight Week - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWXl2cVQ3MXFsOXJ5Sjhac0hCMHBFSE8zYVdTWTkyTHd5MlhTdE1WaFpuS3VyREdkSW51OUNwaFhPZ3B6cEZrTUhIRW4tSjBpY2VoeXhfMjlSZFBKVWszdDhfYlJFTDE1ZmpfVjJQc2lZNnVWZjQySXZyeS1GcmlPMF9QanRqRkU?oc=5",
+        "source": "EnergyNow.com",
+        "pubDate": "Fri, 04 Dec 2026 23:17:29 GMT"
       },
       {
-        "title": "Trump Says He Doesn't Expect Putin to Attend Florida G20 Summit but Russia Will Send a Top Official - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT2hOX2NOb0hGWm1XRUhuV3NzeTZTUVEtcGRYZGI5NE1JSURDQWRsZ0xzeThKS3JGVGl1UGxjZGhmWERlYWZoOHJWTnl6cmhRSlVaa09vd3N5VHdWY3YwLW5vQUt2RVA1U3RYOUN1SnhFdnp3djR3V1lLUzZia05sR3R0azZ0TFJoQkkxQVpwbFRGSlQ3VGppdU5FSUtaclpUMkhOc1RhRkxwSGhSU2hpbjBRYjR3OUVfU3dIYXRNZE9WUWRqYmhEMUZsOG9zRlpGQmhfYmNQdE5Mc2J0cUdsWDdHWkVIbUxITDBr?oc=5",
+        "title": "2026 U.S. Senate Election Results - AP News",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5",
+        "source": "AP News",
+        "pubDate": "Sat, 05 Dec 2026 06:27:45 GMT"
+      },
+      {
+        "title": "How Many Measles Cases Are in the U.S.? A 35-Year High Costs the Nation Its Elimination Status - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaGdtejlVNzBVQ3VILW9pM2hjWWdOVWR4SlYwU1VGOHYxMVNzNEZieHhXUV9fZ1JEMS1LWEtYV0Z4RmFORF9yQUtEd1FIOUhqQTZ3Y2tTdVotZDBWRi1wUkNTYXFLOGJEZHFrY2VIeTJVWkIwZWNGUl9GQWxmdzhHLVlmQk1SQ181MHRsaXNCVS1wZw?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Fri, 04 Dec 2026 13:39:00 GMT"
+        "pubDate": "Fri, 04 Dec 2026 19:21:00 GMT"
       },
       {
-        "title": "Trump Awards Posthumous Pardon to Celebrated Singer Billie Holiday for a Federal Drug Conviction - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNzlPV3VhNVRHVURqb2RoRzZVZ2xyQUhPV2NjWHJvVFdwQjR5bUhVZjRJREVPMW9IS19TcHM4SF9LcXZTbEtIV3hZSjA2eEZHQ0lYSnk4UTFnOXc4NEVTNkx1RjRFOXFWWVZFTWNIVGwzTXR3YnltZ05xem9MOFE2MG5wMncxOXJReEZQT2F3cnREWEZDZGFTMWJISE1za2JwTXc1R0wwNVljUWNfRU1RZ3V6YWpZbktza0pvb2Q5WFFUZk82bU1sT3cyQVlqLWowU1ZUd25NQlRJLVIyc3RCNQ?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Fri, 04 Dec 2026 20:52:00 GMT"
+        "title": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat - NBC News",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkZ0WG50eHdlYkJtbE02WUllanpZaGg1VTgyTXJUeVRqMThGRDI1VDEyTlFYSldleUV1UnRKUWhxU2RqRVN6VHpLZVRNNnRaZzcteUNTSUt1YjU2QUF3dXB6blFUU1JVVEg4QUtzOEdheGJWeThtM290TXpaeE5UdmdUX0NaaXJOZkhZOW5ZajJIMDYzVlZXbEU3dU1YQXYx?oc=5",
+        "source": "NBC News",
+        "pubDate": "Fri, 04 Dec 2026 23:28:00 GMT"
       },
       {
-        "title": "President Trump Renames California National Forest After John Wayne - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUtaSTZKSW1KaDFFN08tVndvWTJXUnNNZW9FaWktLWdEeEdHblJsUUV1d2haRTQ5YlN3UVVTNTQ0TXVEY29wT1hnOUJPWm50SHF4d2hTVkRjSFNrTWdsalBILWlWSFRoMmMtT3MtZThHUFdYeEMzc1lUTmIxUEZyc0c0cGNQVzVmajVxTFhZZFVIUU9WeHBaVjdXYVJVQlphZzBSX1JvLVlUNWZ3WTlQbnVwdnVUZm1iTnc?oc=5",
+        "title": "Germany's AfD in Push to Appoint First-Ever State Premier in Saxony-Anhalt - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGgtME5FZ0N6eXZmXzRvT1BBUEdfWUE5OW1hTHl5QjJzeUdQSUpYYXZ6Y1JpZ2UyME5yNkxZbzdqV0ZfM2ZlMlhZWjF1cU1XM0g2STZLTVVZeGg1NXBleUdvZV9nMUtwWmxoc3dpYVlvWFcxSjVvWlA4NmpfYWpwWHBWNW04RUpKcXYxQlpldE5zRFhpeEtYbXdZaFBmUDEzSml3S0hFTkRIT2NDWG1kZDdQRFM0RDNvX2k5VkFCNmYzMkM1d2c?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sat, 05 Dec 2026 01:15:00 GMT"
+        "pubDate": "Sat, 05 Dec 2026 08:08:00 GMT"
       },
       {
-        "title": "US Lawmakers Say Nvidia CEO Could Not Recall Answers to Key Questions - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejhOTzBrdjNVV2VtTE0ycjlWX2NJSFlKSmtTOFgyWlBqV3BWcWszcTNqMDFyU0NtcDJGQ0pWZElDS1k2d2ZrOXZhTUI5MF9ZQmdSYm5nc25VUXpULXVab1FhNEY0MVE3NzBUVUJ5TUlUeHFxaEdsQm5rT3liLTRSc3NmTkgwXzVJb2Q5VEh5c3p0U3M1dWMyNk5zcG8wSzJKUE9iSmctWEN0ZmRmVFpFYzBCbUJSZVVLT21YT3FPMFctNVVLM2c?oc=5",
+        "title": "Monet Died 100 Years Ago. His ‘Water Lilies’ Still Challenge the Eye - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTDZPQk1KcjQxbkZiU0Y0djdmZWRfY0dPVll3cUk1MEFFSllTMnVGVHlNRVJWU3d5d3Q1eVFPUjNtUWYwMlZ1VVNNN2IwT2tqQVM1NzN4eTRWZDFZX2hwSVhBUnpLcTh0MTVONDBXT29ndFktcXU4TmctV2lYSEdtdTU1dnh5T2YxTEdYWEJhQXZfaU5YNzRTTXpWTXdYZkZRVGRGdGwxOG5FXy1kQTRqcDBuUFV4THBrazBF?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sat, 05 Dec 2026 01:30:00 GMT"
-      },
-      {
-        "title": "Nvidia CEO Huang Said He Did Not Know or Could Not Recall More Than 200 Times in Private Interview - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdXh4bVl6dDc0SERnanR6T2VBYmJDVHZPb3FUdUN6UE43dkdrNFIyYlNUNElsTnQxVWZqLWhVVDhPUXNPTWtUNFFLSU5JTXhsWS0zSWVhWFdrNFJVUENxQ2VDV2xPLVlvSlA0Ql84UU50TlluQm9vcnFlb1VhTFNMc293TU5SbDRPaVQ5TVF5WEdERllRWUp0OFBCWGdfWTVJdlUtby1INUFycGJaY3ZsWWhSLUQxeG1ldDVlM1psVGNLQzBpeUVDT180bkMyc0JRZGlKUTVRazQ0RjMxWmozVV9pSi0wNHBfSzRB?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Sat, 05 Dec 2026 00:21:00 GMT"
+        "pubDate": "Sat, 05 Dec 2026 06:04:37 GMT"
       }
     ],
     "local": [
       {
+        "title": "Red Wings recall Nate Danielson from Grand Rapids under emergency conditions - NHL.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTDQ1cnBIaU1ZWTRwWm5LOEZuMzhyQnRuVmNyejVnT1pqRGF6djh2X1A0Ul95RndZN3k4VV9lcUlHejRNVW95UWx0aEJJNFYwREJnRUxScFJEMDF5ejRjVkNpc1JwZFp2OGJMQ2xZUjRCbDR3Q1pFS19HRDQ1UHVNdURGcVZDM2xKaWFmYXRoRVJzeWoyM05qa3RNZUtQZ05CZFpsUGpLX3lFUWxWUG9n?oc=5",
+        "source": "NHL.com",
+        "pubDate": "Sat, 05 Dec 2026 04:01:17 GMT"
+      },
+      {
         "title": "Follow Live: #1 Pitt Volleyball vs. #8 Michigan State - PittsburghPanthers.com",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONWJYeVJvdjNkM25wUjFySGc0YjF4M3pJOEYyRnRKYVQ3Z3ZXS0FWbUYwU2VRMzhBYWpzQWlYTHEwczUxTlBZelhPTnZWN3psWUJsZUpSci02RUpUNS1wRWk2OUlKU3ZfckxLWmZsaVIwaVVLY29rbGNFRHpOZXZJdm9MaUVmMXNnbTJyLVBMOHVlSzVHNWh4cjRESQ?oc=5",
         "source": "PittsburghPanthers.com",
-        "pubDate": "Fri, 04 Dec 2026 22:08:39 GMT"
+        "pubDate": "Sat, 05 Dec 2026 01:58:44 GMT"
+      },
+      {
+        "title": "No. 1 Wisconsin takes down No. 2 Michigan - Wisconsin Badgers",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ0VnWnVfcGFMQlpwbUpNaVN6TjBadmRRRW9lTng0RHFzcmhRWGE2RkpwMzdzU0V3dVlaOEQ3ektHd1RFUUxJVGFzVUFiRENybzJHY3pTa3FhSWNuTm5lcHh2SmptVDRqLWtiOURrbEZhZ1Q0ZDkwMUVLRWJmYzRBNDBIZDVWVl9zcHZHem55Si04dw?oc=5",
+        "source": "Wisconsin Badgers",
+        "pubDate": "Sat, 05 Dec 2026 06:11:21 GMT"
+      },
+      {
+        "title": "Michigan Set to Lose Another Wide Receiver - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGpjOVhwaENZdmFVa05WeTk1S1VKVkR1d2ZjQnNBSmJLVVFYM3haOXhzUVFLdFBJY3pyUTlkandnWV83aG41RWpmaHNxU25KRDFPRU5meUFQNmotUi1XWTU2TnZ3Vmt0dUp4U0xKMUVKTzNYU2dFLVBCVl91WmZKUzZwU0RvSUJ1ajJfWWF2dzhnRHFaekZhRkpQVkM?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Sat, 05 Dec 2026 00:55:00 GMT"
+      },
+      {
+        "title": "#12 Huskies get shootout win at NMU Friday - michigantechhuskies.com",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR1JmUWlyYVI3Q1FrUE5FTlFTR0ZEZ2trYV9wSzJDMUNqWFlwY0ktTnJIa056eFgtVVZjYUpmRzlZaE5GbzhDeC1QYzVCLXZPcDYxWDlJZXU4NHlrRkFPMGtEY2V0My1nTVRRUXBuaWtRY0lQVUVxLVZhTDRYU3lFa2ZnMGp3aFMwYTFITzE5VGJxdkNDNjJhdWd3OFlFSDlZYjI3Y2NuSDl3MkRQbHc?oc=5",
+        "source": "michigantechhuskies.com",
+        "pubDate": "Sat, 05 Dec 2026 03:38:44 GMT"
       },
       {
         "title": "Derek Kerr Named Michigan's Interim Athletic Director - University of Michigan Athletics",
@@ -65,40 +89,16 @@
         "pubDate": "Fri, 04 Dec 2026 13:51:31 GMT"
       },
       {
-        "title": "Michigan Football Lands Major Recruiting Win Amid Coaching Uncertainty - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWxXZUNaazF0d0l3MmN4c1pRbkJxS0o4cE9lbTlwNE00eVN0SVhIa2lFNlRTLTI3N3Z6blk0aHd1X3I4eDRxQUNGTGZMZElnM0VFNVRLR3FkMlNYVDktR3o4T0p2LWQyMC1jbVFrSjhNMHp6c2FUdjZhdGRVQTNMUkRpMzd1T0pZVHFNVVdfZFVnNkNIZEtnNGt3Nm5TN29UOFV5YUNGUk91UQ?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Fri, 04 Dec 2026 22:48:28 GMT"
+        "title": "Michigan Tech vs. Northern Michigan (Dec 4, 2026) Video Highlights - ESPN",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMTUZUdW55NVRnUklmbHBTYTRqTXZ4U09ydWN0cHZydk54NjR3Tk9FV1RDalpDR3JzWG13MTNTdWZNLVlvcU5yWk4wTFhPVEp1QjcwUmNUaE82REd4STVtRDR1eWQwbURCeFVUd0FncDNYT2s?oc=5",
+        "source": "ESPN",
+        "pubDate": "Sat, 05 Dec 2026 01:57:52 GMT"
       },
       {
-        "title": "DTMB - Michigan Leads on Hydrogen - State of Michigan (.gov)",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWRocnpRdHBKVEVnOXFYVGwyRlJPOXNSeldpQmdldVNBZHNWNnhuX3NDX0dRbW5OUVhWdjU2SWxkX0RRRE9LTnE4eVFuQlQ0bG9mNS04U3B1RlNhUm5CSWZ2d1h0M2d4TVNXMTh3Z2FxUjd2OGhYaUhIWmV0Ry1vcUtLVFlCS1lKeEZNdWdpVlFPVVJhNWF5MHpDZ2J4NVpURE5QUk00NkFELXM?oc=5",
-        "source": "State of Michigan (.gov)",
-        "pubDate": "Fri, 04 Dec 2026 23:26:52 GMT"
-      },
-      {
-        "title": "The University of Michigan's deal with Trev Alberts lacked a hiring contingency included in Kyle Whittingham's agreement, raising legal questions. See link below ⬇️ 📸 Vasha Hunt, IMAGN IMAGES via Reuters Connect - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZERvRzJXOFdEYXNmREJncFF0dFJ6TUlqUnFVaklsbnpqMTBUZElmTkdTNk1tWjFjakpKeUpmZzczTDJxU1dFTEg0R1U1NjJGSXhqX2hWZ1JpbDA4RFJnTWZDR2N5NnJFMzFxN3BLUWVWQ0U5WUxWR25kZXZlNUppY0xPRzgwck1CWlB5ZDl0dnI4SFEydGZTNXFMZURCU3Q4cGNoaVJjNEtVVl90R3htZ1VxVFJKLTZvajhHUlgyYTNNeTVkRklBVHJpZ3JHaUpCcEtIeDdTXzNRRklEalI0?oc=5",
-        "source": "Facebook",
-        "pubDate": "Fri, 04 Dec 2026 21:38:28 GMT"
-      },
-      {
-        "title": "Michigan coach Kyle Whittingham tells staff he expects to be fired 'soon' - USA Today",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSjFFQk5lSzgtQ01GWUpxeUNEcEpXd2Q5ODlBUUI0dnFnaUJJTG9Ya2p5M0RsMzNtZ1Z5SHowWVJTS3VMUkJlVmQ0RVZrazFiQ3NMUWk3RXZ5M2ZfS1ZVY09YUjJudEhXTk9vbEU1d3g3Uzl4c0VCYVJMNlVMbVg5N05md0lFWDlCS0FQRUwwdnNYZ0NwanRUVE10eVUxWGtwUFN4eGx5Z0hFWVBpc21QNnE3Uzd5a0ZKWXZOTTFfZUt2aGhhZXpoSVlR?oc=5",
-        "source": "USA Today",
-        "pubDate": "Fri, 04 Dec 2026 16:07:00 GMT"
-      },
-      {
-        "title": "How to watch No. 7 Louisville vs. Michigan: TV, live stream info, storylines for Saturday’s game - NBC Sports",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNHd2bDJDSnUtYzY1Ujh1QkpqTEJ6X2N3UGNvWnl0dE5IU1ZUWlIwb2RueW5Lb0RKVGhlMFZFN05RRXVYMjlQNWs3eUc1QjdVOEdIZEZrUzllZXlDcUNzQlBTTFVJbjlQU1NiLWNTOUZKQVhaVEFBTVo2SHY1bFdRYWlfUXJnUVI3cmphSlVzbUZpeGU4MHEtejFBeGU4TDNrT1V0Q2F1Z0tQRnFBbkV6QW50eEhEdFpwMk1DRmJqX19nSEdPOUt0UjB2aGliaXJoRW1yTkQzY1BaVGZRYVE?oc=5",
-        "source": "NBC Sports",
-        "pubDate": "Fri, 04 Dec 2026 22:48:16 GMT"
-      },
-      {
-        "title": "Michigan’s First Bird City Campus Is Here. The Story Began Over 100 Years Ago. - Ford From the Road",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQjQ4YjRZWmRtU0l5NDBHVkxrZUNRcW9xaGp1cmpoempyTHMxMXUwQjJnWllvTkhfRkczaGNYTVFPTE9DY2k1a0xMaVIyVWJkRWpfT0pPTktxUmRlbTZKM1E5bXBQSnVxeEwyS0lnYmRaYzRubVVrV2FUT1J5NEdmRHhrTTNZS3hRX2I2MEstdkNkREl2alppM29UVU8tZS1S?oc=5",
-        "source": "Ford From the Road",
-        "pubDate": "Fri, 04 Dec 2026 21:56:15 GMT"
+        "title": "Nate Danielson Recalled by Detroit - Grand Rapids Griffins",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xQzJzOGtXeVNaWWNnaFc2dXA1eHkwUUNhUW5obmV6S1pQSS1ISnUwRW9jd1F4dDRua21yUkhEVERiWEJ3UzFSSU1aZTZUbll6QWpnRWtFUkpTQmxVQXNnYXlvb0w0b3hZb004dkdEM2pKWEJj?oc=5",
+        "source": "Grand Rapids Griffins",
+        "pubDate": "Sat, 05 Dec 2026 03:19:54 GMT"
       }
     ]
   }
