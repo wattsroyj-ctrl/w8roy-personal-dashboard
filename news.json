@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-06T00:36:33.840741+00:00",
+  "updated": "2026-12-06T08:15:19.173373+00:00",
   "feeds": {
     "world": [
+      {
+        "title": "The Execution of Nidal Hasan: a Reuters Eyewitness Account - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdE02YnpYRWtSb0NXcTdwMVlIai1CMnVNdng5ekdVZnBsaGpoWEdMQnNnN3RRdGRvWi1HcTdEZmhDUVZqVVVCQTI1Tlh0c1BoV1ZCM3NmZEZLZWpvcDFuUVc1UHFrNFV5YmtnTFRrRUVZLXdpTGFCbGoyLW0xajdmLWoyaEQ5Q2xaSmg4N1BiWTB5MVhrUjdudDJGRW5mQnFBcTZHaUFzd185R1BEWGZxXw?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Sun, 06 Dec 2026 04:48:14 GMT"
+      },
       {
         "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert - UN News",
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9acmp0dTBlanFGblNXOVBwT0lHLVJSTmVBSUZnVFM2VWh2NXNzbk9lVzVWSjJJVzRadUNMcl9FdjdGUUZLM0tFQ21xYk5hWFhBdEc3OFF4dw?oc=5",
@@ -15,90 +21,84 @@
         "pubDate": "Sat, 05 Dec 2026 23:15:00 GMT"
       },
       {
-        "title": "US Gasoline Prices Tumble for Sixth Straight Week - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWXl2cVQ3MXFsOXJ5Sjhac0hCMHBFSE8zYVdTWTkyTHd5MlhTdE1WaFpuS3VyREdkSW51OUNwaFhPZ3B6cEZrTUhIRW4tSjBpY2VoeXhfMjlSZFBKVWszdDhfYlJFTDE1ZmpfVjJQc2lZNnVWZjQySXZyeS1GcmlPMF9QanRqRkU?oc=5",
-        "source": "EnergyNow.com",
-        "pubDate": "Sat, 05 Dec 2026 17:37:03 GMT"
-      },
-      {
-        "title": "Scheffler and Burns Share the World Challenge Lead With Stars Lined up Behind Them and Woods in Last - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOWdZc2tRSjU2LTRHQlZDcEtWTnBXc2RSTEpMZ0QtdUlqX1g3b21JWmxXbTdiSGN5b3VmcURiT1ZqRlhIaWI4NmY0OTgxNzlLRkJocGxucW5zMTNQQXIyYzI0bWFiTHY3eF9HdmFVTEhIa2hoX0RPcS1xaEVhS2JFUE16eElfdkc1TjNoN04tcUw5cDdWVm1xNUp2REcxNFZQaUZCUUJudUVLVjJWZ1haWjJTNHpOWDFLalBuamRoRG1LU1JIQVFncDc3NkZoTERHWFROTmtSdVhvSTJnTnFZTDFKbWFTWHA2YWFV?oc=5",
+        "title": "Meta Says Australia Social Media Ban Hit 1.5 Million Teen Accounts in First Year - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFdlRzJuZW5yX1dIV1NTTl96UnRYbmhjZEE1YTY3TEdONncxeXBpaVhGX1NPejBrdTJhanlFU3hCcE03QnZIZ213NVc1dnF4Nm9SSU91UVhOVDB3Y3k3cS15eDhpdExtQURuQmFUdzg0Z1kzS3lKdVgxSXQzZnhDemdzSjdCR2Vvc1c3cVFHTUY1a3pwY1Ntc2haZ2ZTc3lDRHE4a3dReGtaQ3Z5UHVEdmZaV2tGMXFjVk04TEpvUTB6aDUxYnE3LXZlMDNodjg?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sat, 05 Dec 2026 23:13:00 GMT"
+        "pubDate": "Sun, 06 Dec 2026 06:08:00 GMT"
       },
       {
-        "title": "Local 10 World News @6:30 PM - WPLG Local 10",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRmZ0bVg0MDMyRHc3LThXbHhwOXVWUllVZEF0SFhFUjhCR01za2N1N2N0WlBTVFVKZV90U1NYbTVIYVRaU2NwVFZmSnJtMU1IUmNtOEFCOUJtSGZSN0FsYWNSRm1aTk9ZRHBoQ2x1bUpTVkdXdHJoRWw3US1hdkV6cmktZXVqQQ?oc=5",
-        "source": "WPLG Local 10",
-        "pubDate": "Sun, 06 Dec 2026 00:16:43 GMT"
-      },
-      {
-        "title": "Arch Manning Battered by Georgia’s Defense in First Half of SEC Title Game - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemk3ZHBGNVFZMFVfY3VtaEdjTkhlaEl1aVNRRWdYMENVVHdJSnZ0Q2JxeW16czMwUG1ac2c1ZWxXdXVKTFI0VmoxWkhkcmVnQ2pEcFpKNm5WajJZQmV5Ry1oenBEZlNINmNNUWEtRnZzdHcwMWNNa2FMTjNPMWlQMnh5eFBReHB1ZGJObk5GVnZaMU9VdjZNMjZXSVV2Qzk4dWhtZGM0Q0c0UTJUeVVkbWQ0bkxRUFZpeE5jaVlwUDVjNEpYNlZj?oc=5",
+        "title": "Israel's Eisenkot Faces Deadline in Bid to End Netanyahu Era - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1pId0F4R2VUZGtBRnhjV3lMOElmOWNpQnV1cGZ6VGVSNWJVRmV5dEtvOTZfWElTR1duYXJ4R0FhZVBQSjJuVm1YdC1ibm1GZnJfS2diTWs5eTlEQ2V5X2hycW5wcFRwY3VVYmpyLVpqelhLT0dKbnZQeE0zSGJjUUVLb3N4Y0dIV0hFUlFkbHVKWGpreTRPazQzRkxTa3hhVVBnSTM5YU5IS2JnSWFXV1I1NA?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sat, 05 Dec 2026 23:29:00 GMT"
+        "pubDate": "Sun, 06 Dec 2026 05:02:00 GMT"
       },
       {
-        "title": "Miami's Fake Field Goal Backfires in ACC Title Game Loss to Wake Forest - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1BLdFp5QnhIMU5JSHNJWG1FazVETzJYSTBScklXblFlSHhMMG4tVkxveWVFZ0lwc1FhRTM2QlFfODM2SngtQzJGYmpRQVp0S1F3d0MzaWI2WFJCSExyQjlSR0xZdDhGOVFzTXQ3SEIxSnB4ZC0xMTlfVGJmOUFtZlpraXJQelZnUGZycENzRW9QbzN3czd5OUlfeHhlUmRJZkdDQjAyV01tcnZTb2ZSZ1lWbHNuWGxLdU5Za0FULS1RYms?oc=5",
+        "title": "Search for Missing MH370 Plane Resumes, Families Say - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVS1TaV9fMkFSRG5KV0tWUXc4V0ZNV2RKZHBGUmh0ZkxXWDZGaUt4eGpvZlhHbmRaRXZvRXV0aWRXSVBQak4wczJRc2xpSkFSYVpiUWFXMEoxYjdHRFFBOXZqdkZlcUlLUmF4V2hxWktBV01Yc1o2djk0LThnZHVqdEo4bE0xNHpuRmtFZlMwbXR1Z3lwR2NPNEpMRFhobS1zWmJ3Nl9lNnE?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sat, 05 Dec 2026 23:20:00 GMT"
+        "pubDate": "Sun, 06 Dec 2026 06:38:48 GMT"
       },
       {
-        "title": "Anniversary of Bondi Beach Attack 'Very Difficult' for Jewish Australians, PM Says - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNER1VFRuWU9QVU12V1BBR1NaOWdvZnIzb0xVLVZXRlZiZ25Hdkt6eXJSMHc3N3VQZEJ0eUZtNVU5YU9EVUJDVWsxVWxCdXBGdDljOWlFOTZFS0s5NXYxNTNwZzFMWmZfVW5YdzJHS2FWQUZnbFQxM2RreEpqbVQxRjk1YXgxRVRqZk9CeFBhZGgzUVhjTzVibktLOEZ3YjNIcVN2M0hSc3ZZWGIxWGU0NmhublpQNkgwTXJuNUFLbVZNLXFxWVBjNC1nRVYwZw?oc=5",
+        "title": "Niemann Wins Australian Open After Tense Playoff With Hisatsune; McIlroy Fades - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMU5xOHhjUDF5alc1RDlja29oN2tzOWFzWEE3UWZXTU1VdVNYVVFIaDJfTmlITF9ieEtjQ0FibWJBUkNPZlpYWVFiYmcwZlJOeFFMS0M1YzBtMUVBb1BNZ0tuaWJmUWNVWGpaNkpRWFg1cUxOeVM2aXJVcHpHeVRYT0o5WDBwTDVUc25GMTc5SzRzSVZHVENyZHVNbWw5NDVxdmR4Y3Y4NEtxSVFiSDNNOGZRa1JJS0JlUUdKenEzWTdMMUFkMkg2OUhBbUg?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sun, 06 Dec 2026 00:30:17 GMT"
+        "pubDate": "Sun, 06 Dec 2026 07:25:37 GMT"
+      },
+      {
+        "title": "Curt Cignetti Makes His Case for Hosting a Playoff Game After No. 10 Indiana Wins Big Ten - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRWdYS2ttVW1fXzN0ZVY2cWwwOEJTUVQzaVNBaTlFN2V0eHV6Ri1XelBtY0FvM1Izc3RfMkIxcU1ZazBKMnpVaGNnX0hyUkxCUjRNZUhmMElpWU8zbjJHTHlkV2RNMjk3MFdsSkgwMjFvNk5kMFZWSHY3MUJtU09nU3NvQkNyU0RmbUROM3BDbzJvek5HZVdYclNDeERnVE5tZTRnVG1ETi1WOV9QRkQ4eFN1UW5ndjlNZDFxekEyS0d1bUxRemxmVnlXQnVyM1BmX3JOamNSR2Nwa2c?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Sun, 06 Dec 2026 06:43:00 GMT"
       }
     ],
     "local": [
       {
-        "title": "Boston Celtics vs Detroit Pistons Dec 5, 2026 Game Summary - NBA.com",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzT3NscEdIWUl4NFFCU3JqRnJ6VlFTTUlvRkRJVjU1Tmd0ZHZWX3dHT3Q0WGFjcE5tSXJLSmRQeVU5MS1PbGlHNUZHSzhzNXdsVDZhamlyWlZXdw?oc=5",
-        "source": "NBA.com",
-        "pubDate": "Sat, 05 Dec 2026 22:12:55 GMT"
+        "title": "Boston Celtics 117 - Detroit Pistons 103: Final score, results, recap, box score, stats - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sQllYNXYzSUozdk9JUk5ZMWtGWXpyRWNEM1g4RjRmeEpfYWpKa3lXMXpOZTZzUFV4amhFdE0wS2xIZ29RUThZUlN2TDRDLTRPeENwR1lHX1gyc3FrdTR1WXJId1ZPRWh0cS03VVlNamgxNWR6OXNUWk00bw?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Sun, 06 Dec 2026 06:32:29 GMT"
       },
       {
-        "title": "Three takeaways from Michigan State basketball's win over Drake - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWJpcmpEVWpkM1dURFJDSnlLblJ6RGR6elZ6V0JlTy0tWElqaVc4NmNja2lzX0lYeHZvQmFHR2pSSUp6elV4WjhCUGpjVHBDdjNTZEpVdHhuVExaNDVUelNQcFdZUGtlZk5xYnJJMHlVM0RiMURQS1lnY2V4UWZIQ3RJaUF2NVpuZmJCTDRHaXJSOXlKaGhlM3Q3RnRuYmYzRXAwQkVPNUVDQUp3MUVUb0FwYkxBdw?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Sat, 05 Dec 2026 21:53:57 GMT"
+        "title": "No. 1 Wisconsin sweeps No. 2 Michigan with 5-4 OT win - Wisconsin Badgers",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb3RmcGxVM29ZeW9pZ3ktOTFmVE1LUG00WkpCbFB4dlJId2VHVjlNZXJiQnQ2OGtzVWxZcmZIbG1VcjZoN0NmUTczVUxqU3BpWUhFN0N6TjZCemg0Y3FuTmVCNmhKVmItTHZRM1VDbzgtTTdyVndIbHZBUDdvbXRUZnJGMzZmVU5yNHowQkVsYmVZSVg2dndmeHBDSWlIT2VjT0E?oc=5",
+        "source": "Wisconsin Badgers",
+        "pubDate": "Sun, 06 Dec 2026 03:58:17 GMT"
+      },
+      {
+        "title": "Michigan Suffers OT Heartbreak Against No. 1 Wisconsin - University of Michigan Athletics",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbGtFWm9CZDR1dmRVSEkxVmN6WGVBSF9CYzFiX3Z2bk9IeGh3SVB5c3RLZ25wek9ETGFCdkdaWmpPblU0bXFKYjFyYW9iOW1odDVPbk56V2tzellIRjI4QTZhUFFoalFlOHFwMnluT1lXalJSZjRuS0pneVQ0X2dhdDEtTGc2YUVscXNENmFaMnlPMlhvYWpLRkxxcnBZRWZS?oc=5",
+        "source": "University of Michigan Athletics",
+        "pubDate": "Sun, 06 Dec 2026 04:26:03 GMT"
+      },
+      {
+        "title": "Louisville basketball falls flat again in blowout loss to Michigan - The Courier-Journal",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS0tudFhBbDNSMDdzV05iRDRfdGZsV2lZRWtwR0dLLVJMVVFoVzZPNWNhNmNZZlZwcU10cUFSRGZVQmVOcy1SMS02eVFJS0FLU1ZKWlRYYmw4SnlUeGY1SFRueXlxRkQwT0JZZHFRZkUtMlM0ZE9adXJCYm5BdC1RNk50T0VLWHVIaUF6QjFuWmxVWGM2UXVZZ3c2OXZfNjduMFlLOW5xWDNrLTNBTDl2V05wOTlGSUgwTmxLdHBJVGNZSEhPeFk0Z3VDajB6ZFJJcXlyanJJMnllNm1BVzk5Qm9R?oc=5",
+        "source": "The Courier-Journal",
+        "pubDate": "Sun, 06 Dec 2026 01:53:00 GMT"
+      },
+      {
+        "title": "Rain and gusty winds move into Metro Detroit to start the week - ClickOnDetroit | WDIV Local 4",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVzI5N3dVSWNvMHZsOGNvZjgxa09jclZaMXc3M3FNcXY5ZUZOUHBlOHcxeDNNek9MOHI3SXhjWUlTcXBmbHNMZWE5VlkzaTVUQjFGVkd4ZU9sbG1kY2M4aVRFZjhYMHBxX3ZfZ01tb2gwSzZUdjJFVVJfN051TnBzU05FbzJScTk0TWl1WWdlSlBBQnlITHVtdEN2aUc5ekkzYUJJMGgwUDd4dG95YWVTZEVORQ?oc=5",
+        "source": "ClickOnDetroit | WDIV Local 4",
+        "pubDate": "Sun, 06 Dec 2026 00:44:32 GMT"
+      },
+      {
+        "title": "No. 8 Michigan State Uses Late Run in 77-67 Win Over Drake as Fears Records First Career Triple-Double - Michigan State University Athletics",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTW51dGpnVHRmQ0JHczA3dGNSNHppdC02RThNNHR6TnRFOWNUenFJbzQxLVotdTM2WW1pb1RXVE5faDRMdUJGN053YTZrZGtoU1IyMjJKdXNtNFlRSkVhMzFoNHV6VXdjUGU2dmJlb0RVX3ZUekg4VEpHa3hjWk5VSmN6dVJwODlvR0d5X3dORU9reU5BZkVCS0p3TXBfbG5SNWNDcFhqay1lc3hVQzEyX2prZ0dJLUVDSWpRU1hvdkt1cUQ0T2VaeElGRDFiazNGOGt3aHZDSVlobVdCWV9NdW5iOUdvU1FNU29aTw?oc=5",
+        "source": "Michigan State University Athletics",
+        "pubDate": "Sun, 06 Dec 2026 02:11:35 GMT"
+      },
+      {
+        "title": "#12 Huskies beat NMU Saturday at the Mac - michigantechhuskies.com",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREY4czdtT3NHNUQ4TVE1U2hkaGRvRUJMVFpfdmtjWXdaMkN6M3pWT2lkVHJTUTlDU0Z3aXdLZjFLSVF5QjZMUXBCRmVvODQ3R0lJUTZyc1FiWms3RnVpYVVsejlxdThKYTcwWlJhS0tndE56OWJGeFJBT0VYaEVCa193dnVJV0NCaHE3aVR3NDBpclY0LW1XY1E0VlRqalViaG8zVW52RWxVc1U?oc=5",
+        "source": "michigantechhuskies.com",
+        "pubDate": "Sun, 06 Dec 2026 02:24:11 GMT"
       },
       {
         "title": "Lions at Falcons: How to watch, listen and follow - Detroit Lions",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFB5NjZEb2NSYmYxaVU4d05iOEhnWGdYT0UzUXF3TENHNEZyYWJNRU9MYlNYQnlsQzgxMGZTVHhoaVJBU3V6aFg5RW90RE1ieFZ5QmxsTUdUOXVoOGlRRU5pY2VtZ0NPQTkxSlZCYm82MmQ2N0NBSUZjTnc5WF9BX3VtaGU0MmhYSG93enFHYw?oc=5",
         "source": "Detroit Lions",
         "pubDate": "Sat, 05 Dec 2026 16:05:11 GMT"
-      },
-      {
-        "title": "Detroit Lions place another defender on IR - Pride Of Detroit",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYWRQajg4dHlFbGVjYy1qUWcxVEluM0s0ZnBGZ2FXRHlGTEZmbWZvU3VxR1FxWld0eVZvMExqSDhUYmFFWHlnRkwzWnRKOU1xUTdNa3h0MjU2Z0FxWW5vaW1ZVC1fd1l4UEl5TzQwOS1pSGFqRDllTUw3d2lUVkhYeTJSeEN6eFBnYXRFTFZpeU9zQkVYUGszcjBKc05BOEFIdUxsZlM5d3RrdWQ0S3c?oc=5",
-        "source": "Pride Of Detroit",
-        "pubDate": "Sat, 05 Dec 2026 21:36:02 GMT"
-      },
-      {
-        "title": "Detroit Tigers Are Starting to Look Like Winners of Trade Deadline Deal - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmYyMV9kZF9UeVFRYU0zMlNrSjliMHhjRXNkLUFSWGZBREZHZWw0UGg1Rm5IS0pfNHp0ckE5WUdhQ3REeEltc1VpQkx1cWQxWlJOSmxiWjZXRjRzRG5BQkpTNzM1TVJ1R2VLbVRRdnBsSDNZOWRvWVpGSmZkU19WdFN4SXgyS0lsN1FJeXFQUk1kRXFUVEpBaWtCekFwZzJFaC1vUkZQTjFQdw?oc=5",
-        "source": "Sports Illustrated",
-        "pubDate": "Sat, 05 Dec 2026 21:00:01 GMT"
-      },
-      {
-        "title": "Lopez Runs Second-Fastest Indoor 5K in Michigan History at Season Opener - University of Michigan Athletics",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM05UUnZ2RjFlaDdqcTdZTTJtRTJ6a1VpV01LN3hwaElxMmVnTXJ0S1dON0pfNGcxZjFiTGptMWl3bTE2NnlTLXZ1d2pWUm5Gb1Vlc216ZEFERWlsblZKM0tmOXplR2N3MTZnd3p5em5lOGltUjhWMkxXTGtuT2VRcmZFRUV0dndCcnpuWkZ3OWxiV1hDaXdRVFJxRFNIWkthS0haa0V0SXpvNWhNX18yWk5NR2liZWk0SWZUbU03cUI0LUozT2c?oc=5",
-        "source": "University of Michigan Athletics",
-        "pubDate": "Sat, 05 Dec 2026 22:38:52 GMT"
-      },
-      {
-        "title": "Cardinals Defeated by Wolverines in Detroit - gocards.com",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOTBJbjZLUU9DQzdIV2E4T0RBYi0tLXBxelU3akpweWw5TGZMV0w0ZkgtbXdSY0VrRUVuOGhYNmlEQXhiX05CVl9DbTZobHFnNDRtMWFYajBnVDRnTWVCbm1aUVB0V0swVEUxUHVkQWxaY3pQU1NEM3BLOF9EeFNkeUkyUTJDOUZ1RVpDUnBpVHEyWkQtZUVmcVBB?oc=5",
-        "source": "gocards.com",
-        "pubDate": "Sat, 05 Dec 2026 21:32:28 GMT"
-      },
-      {
-        "title": "Louisville coach Pat Kelsey explains frustration over late Michigan timeout - MLive.com",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXdqbnY3cUZtWGxnLWlGNGdoREtZa2Q1d1pRb1FQLWowcDRIZFU1bVJJNl9wS3A4MkM5cmg2ZlFWN3g2Y1NIeGdKZHhudm41X29rQXUyamV4UndQMy1qZmRrMDFyTC03WXVFMGtmQ1VBbTA3YTN0WlQzNVY0NF8zbEJxUXNvNk1YRE5BMUUyb0NZZ3pBZWlZS21LdkJFTS0wWEpoc3VRQkNnQ2VjVU5BTV9SMU1hVU1hakU5S3FtOGRtWGVsTnE5Tk9iV0bSAeABQVVfeXFMTWwtUEEycEdwTDF4RGdWekVmYzJ2Z0lUVkFVVzFBRWd3RnEtTnc4dk9CLTZIbUt6MjVrZ2ZncWw2SGJYNFVIbFV0ckdIb2dYS19GalNCeWNNLWw0cXR1ZU12NGMzX01hT1RNX2VUeDB0ckxPcl96WXRKNHpJNFJDeUZ5UjBVTFNadFFadV95TTZwUm5jTjdZRjVzb2VKOXg1TlhUN2x1TFZYdUJlVWVWSFp0Z1FNUnZuaGJtTVZQb2VtYWNDU09iREF5TW5TbE5CQjFuUWdFMlFNbFZacTloTm4?oc=5",
-        "source": "MLive.com",
-        "pubDate": "Sat, 05 Dec 2026 20:48:00 GMT"
       }
     ]
   }
