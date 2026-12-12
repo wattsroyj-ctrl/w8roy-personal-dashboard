@@ -1,104 +1,104 @@
 {
-  "updated": "2026-12-11T11:43:30.311918+00:00",
+  "updated": "2026-12-12T04:34:04.090144+00:00",
   "feeds": {
     "world": [
+      {
+        "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
+        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+        "source": "NBC News",
+        "pubDate": "Sat, 12 Dec 2026 00:59:58 GMT"
+      },
+      {
+        "title": "Made in America on 'World News Tonight with David Muir' is back for 15th year - ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSVk4TDlMOVYtdlpOcE44LTFoY1FSV1pUVFpFMm9QRUZ5d0RVaV9zVXJ5SXZZTFJpbUNhMzE1d1ZBbGpjcG1tWE1RTzBRS0F1XzB0ak85d3pwN1JBTU9EWU04bW9QZjBPbkNNQTU4WWdvM2ZVWnVEMDY5ZkstLWZORXNDQVNmdFQwaDVrMy1BblRIZTjSAZgBQVVfeXFMTUFhbnI5Mk9RM0tPM242NzFOTlhtMXJDRHhKTnIybFNWYjVZWWxuODRDUmxKVDhMNzFRU0xIVFdpV2hkY3BNMlpaYmRMOU9FVEhNXzV2U19zWVFEYmUzdjZaUEVsWHg2OFJLVkRlMm9tRFo3a3ZXYTYyLXZhNlQzdndhM1hXckJFdHZFR3VvSnk1Y0ZCenVOY3Y?oc=5",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "pubDate": "Sat, 12 Dec 2026 00:08:59 GMT"
+      },
+      {
+        "title": "Porch Pirates and AI Pushback: Week in Review | U.S. News Decision Points | U.S. News - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHFUaHBYVjZHek5NRTdCVzloOXdxRlpRTEN1cGxuclcyRkN4dERTcmZvOXlvZ1JqM2FhQTRYTFpNMkpNQlhGOGJzdGFqTVJBWElIeXBadHp1bFZvMlZEcmgtWEpYbWN4VG5LRlozUVU3V1VZY3hNRTFPMVdjYW9HTWcxeFI5b0E5WEJ0VVdza25hYWhIRENzUWYwclhKRjJ0NGJvZjdfczZCQ24xeWRiSHEySTNFYUhr?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Fri, 11 Dec 2026 21:04:37 GMT"
+      },
+      {
+        "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack - UN News",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94UTZHVi10cm5FQ0M3X2pQTmRPWmtzSnllRlRtV3JES0lfbUQ5RUo5dHNUa2lkc2hWNXZoZDI1bkpjM1ljM1FhYjJXb3MzczFoYndyOVhVYw?oc=5",
+        "source": "UN News",
+        "pubDate": "Fri, 11 Dec 2026 20:53:26 GMT"
+      },
+      {
+        "title": "Six WVU Medicine hospitals recognized for maternity care by U.S. News & World Report - My Buckhannon",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTjdfYTRoWmJDSHNrV3dLTFV1UEh6Um9CN2ZFN2dMS3YtVk8waEhIbFlpX2htQzRzd1VCZWxROXRhaERIMnhTMWlacUoxM0RIZ3RTLWJrX0dEWk96SGppNjJZaGdkTGdrVmU1eWRVNHFHRmVGbDVmVlNPUzNXTjk5ZEE1T3JSVkdHcnF0YzBNYlJkRWdHaHJ6bWNPZ1Q0VXVaemQ4U0p2dlM3djczRXlzTA?oc=5",
+        "source": "My Buckhannon",
+        "pubDate": "Sat, 12 Dec 2026 02:29:00 GMT"
+      },
       {
         "title": "US Gasoline Prices Tumble for Sixth Straight Week - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWXl2cVQ3MXFsOXJ5Sjhac0hCMHBFSE8zYVdTWTkyTHd5MlhTdE1WaFpuS3VyREdkSW51OUNwaFhPZ3B6cEZrTUhIRW4tSjBpY2VoeXhfMjlSZFBKVWszdDhfYlJFTDE1ZmpfVjJQc2lZNnVWZjQySXZyeS1GcmlPMF9QanRqRkU?oc=5",
         "source": "EnergyNow.com",
-        "pubDate": "Fri, 11 Dec 2026 08:28:06 GMT"
+        "pubDate": "Fri, 11 Dec 2026 21:56:21 GMT"
       },
       {
-        "title": "6 DC-area hospitals make US News maternity care rankings - WTOP News",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZU83WmZEYXJyOFVDQzI3YnB0dW5QVzRLVUw2V3B3VVNIR3otS2lNSEFWQ1dQeGtoNlEzVjFWdTZpdHhnODlVNVRja0dVcWtpR2g3ZGQ3WExEUXpRM1JrV0J1QWJJbFZLc1MtT1lIQTJLSDNNcUh4aWRvbkhLeWZUWFI5MkNTVWx5emJKeVIxYXNKQQ?oc=5",
-        "source": "WTOP News",
-        "pubDate": "Fri, 11 Dec 2026 09:12:43 GMT"
+        "title": "U.S. News & World Report lists 10 Georgia hospitals best for maternity care, access - Georgia Public Broadcasting",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3EzNXJEVUpMTFYyU3UyT000NHJva2wwUm11aXg4OGc2RnBfbUVXeWhoOVdmLUJfRGx2Yno0WE9lbzhVNnVxdXREOFF4N2NCT1lLb2R2Q2t5NzZxaGJROTl1TmtZam9DNndubm9kMTQxVWJkRHQyQlNBaWx4SUk1OVZGU0RpQlU2eVBKNGY4YnpiRGFncVdJdjh2clZrN0JJVXdYcWFDZ2RxblNTYlN3b3hpcDY?oc=5",
+        "source": "Georgia Public Broadcasting",
+        "pubDate": "Fri, 11 Dec 2026 18:18:00 GMT"
       },
       {
-        "title": "Explainer-What's Next for Law Schools After Trump Administration Upends Accreditation - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVW13Y2JDSEZzNkxqVF9RbS0xWEItbzhiX2tIcjY4OTl2S3RySjM5WEpKREF6Mkt4VjhxdnVZZHduVTJ2X1cyTTZOTUc2MFFjcHM0aTd1emdWelpwMjEtTTRVblM5WGN0X1RMYk1LNEZfTFdGem51YUFUVlRVeEo1bUJEcWNqZzkzRnZxLWpQMXQzcGU5U1BZaThPTEI1MTl3elpCVEJhMWxIUDNOTF9UampRcldTRkRQNDk0Tk9ZanFmTjBDaEZ5UkVBSkNEWkFIZWpLOFEwcjQ?oc=5",
+        "title": "In Potential Boon for AI Firms, Funding Bill Would Give Trump Control Over US Copyright Office - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYkd2cWVyZXlzYWVHRmRiODZPT1RXbGRYejF1RTNpdzZBb3g4MlVHcTFSTXE4bmNtNnpadWxzSnFSQjh3TWIwb0RqMHhYZTFZdTdKTkoxTFdKTXRhU0t2U2VEUkp4X1hrRWFlUXZvbmlmNzNBX0d4OFZJYVVRQWtLdV9iRDk1UVI3R2kwXzgwa0pJVWZEai00SW5UNnpPX1NkWUdSa1BsdWpfSGtQeDJKT1Z6SWJwTnNTMFlwTHlzTmRRUHB3UlhPSmZxRjlyTzdQQU0wMVJnQzhwQl9EUXgzUDdqblg?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Fri, 11 Dec 2026 11:15:00 GMT"
-      },
-      {
-        "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen - UN News",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53YVFGVnc4T2ItaHk4LWpfaE9mNWIydHBsNG1CYi1hdlZ6M04wdDlvZWNseThCOFE4Ui12MG5zajJMSmkwemxFSElVM1lIZjY3aUhnTUpzbw?oc=5",
-        "source": "UN News",
-        "pubDate": "Thu, 10 Dec 2026 20:26:22 GMT"
-      },
-      {
-        "title": "Planes, Trains and Measles: US Parents Weigh Early Shots for Holiday Travel - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkZUdm9LS0M1SVB1VHdXTzZuYk9xS0UtTFJONHROMkFPdzRmUWVKcklzaTcwX2g5Tm02X2o4OUpiV0RvbmVLd0Myd2d6LTV1bExpQlFuRE9tVVJCbEdOS2lCNW1CVVZTZlFpYll2U2YzQzgyS0pmNk9sSDVtMGtQMGJRMUJaYmZIVWF1ZHFNMU1IdFl2VktPN0N1NTgtN2R2RmkyWFFIVEpBdlZOTmlySmFoTXAzME1WaGh0Z2dzWlM0UjZTTWliY0tR?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Fri, 11 Dec 2026 11:08:00 GMT"
-      },
-      {
-        "title": "Meet the Key US Swing Voters of 2028: Blue-Collar Millennials - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS241Wjg5eEcwNUFYa0hEc3p4b3hneTNqdjlrdGpkaFlQUWZvWnFMNUZpN2pyYk9HZTMtR2Y0cHd1VWQ1aG5nb3EwS3ZvSGhHUy12R2hPVnV4c1FxOTVST2FMQWlKbldySFZoN19OYkx4UVlKM0tDU0dCdUdjalFwRVoxYXBQVWxGbmI4aFJxdVNMUVk5VV9QblVTTDIyVzZQam53cGlmS3lPaVVvcGZZdGlQTmdlbHVr?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Fri, 11 Dec 2026 11:11:00 GMT"
-      },
-      {
-        "title": "Zverev and Rybakina Named World Tennis Champions of the Year - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeF8wWEl0bkhrWDlBV211U2hzMXc3WFZhMzFFUWVuMUJDNFFCVGpBaE5pb3ZZZ1Eza1dXQkU4UU1xN0U1bjhHa2xyWTNobzdLdGJSUEJ4dmpGcWpBZEd1SlNqaGY0aHVXWjI1ZVpRSHBoYUdmT1I1NW1mMWE2eTlyc0hpR1hXZk5Oem9MSkZzYkRPbDYtR0Z6QXpWUUFvNl80RzFWYV9tSkRnSGpFSG5PZ3pSZ2tIZw?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Fri, 11 Dec 2026 10:07:00 GMT"
-      },
-      {
-        "title": "Iran Threats Loom Over Ex-Trump Adviser John Bolton's Impending Prison Term - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeld0NGZvdGdaM0k2OVRiRnNuRDF2akNsY250dWVObUJhZHVVSUd5dENZNUYwcEJCS1YyakJETG5aSlZtaVpaX0dSbHZuZzctdjhXVERjNGVEOThrM09ycmtWalpuSW9HamM0aXJWR1U2VEdSUU1EZmJSQ0pxUDlOeVpZeFlnbW9ELVF1MXVqOXl4MThZY1hWLU5YVWczSGR3cnVFclpmMDhWVFRvMlhVUFlOdnNIWDJVWlRmLWZsU1V3OVFLTVIw?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Fri, 11 Dec 2026 11:15:00 GMT"
+        "pubDate": "Fri, 11 Dec 2026 20:45:00 GMT"
       }
     ],
     "local": [
       {
-        "title": "Lions vs. Titans practice report: Dec. 10 - Detroit Lions",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRDhDRlRib3FSa0ctQk9iV01aMXBEaUI5elNGMGgxQ0xkR0stdW1WRkFnRTdHeG9BdzFhTF9PWEY5TmFKLWtVZXdCaVhWb0VpUzZtZXlKczVxclpNdURRaUFXbDVKeERqSW9zZ2JXaHhWa3V5LTdBRE1GV3NEOTJjWUMxaW5ub3ZKSWhFU29tcVVqdnpTQlE?oc=5",
+        "title": "No. 16 Maryland Suffers Defeat to No. 2 Michigan in Big Ten Opener - University of Maryland Athletics",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcnpLMDgtN1hMZ0R1anRSSnZiTmxLdzUxRTBWSUozUjB3azlMUHJzd041MlBYZk44RFU3Wm9NRm9QUXJ0dFJOYjA1UzFRRS1MNzBkTE9SUGFRSWxvVC1kbFd4NXhSLXpwa3BjSFhLenlUc3JVXzBmeklva1FEY0lwTQ?oc=5",
+        "source": "University of Maryland Athletics",
+        "pubDate": "Sat, 12 Dec 2026 02:47:18 GMT"
+      },
+      {
+        "title": "TWENTYMAN: What LaPorta extension means for Lions’ offense - Detroit Lions",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVTZ1bkpoRkRRM195aWozX0dleTFWdHhnTmJ4TnJEVVhoU1FjaXhockllUkpIQmZfQjhYSGo2enBuZklka180QnlrMENEdjJEV0VKc1ljU3BsSnNxLTllXzN5NV9UdmNLQkx0UkFjM2Z2eG0teEs5aFhHc3dmWGw0bkh6bXNKSkNaM2R2cU5IRXg5S0NY?oc=5",
         "source": "Detroit Lions",
-        "pubDate": "Thu, 10 Dec 2026 20:59:11 GMT"
+        "pubDate": "Fri, 11 Dec 2026 22:05:22 GMT"
       },
       {
-        "title": "Cade Cunningham injury update: Detroit Pistons get new timeline for star guard’s return - ClickOnDetroit | WDIV Local 4",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTVVIZDJfazNHYkhYSk1Kd0NjOWVrTVBmaU92MzNpbWRBczEzdWl2Ujl3bkJWamdLeTZRUUxBWGp6cC1FcjdnWGgxb0VDT1BSU2RlbGJ4MTd5X18yTlVZRFF5RV9zS2VaVVdtXzhyTTgybUQwbkNaRDA0WTZFSGV0S3FDc3hkTHF2T1ZWcWFwaVBZZUYzSG9NeVA4Qi1lNUdQZ3ZSWjdzdkFaN1RURHFQZjUwSnhjRUdJNTFKUVVWM0hFa29uSkFuSjl5RG1oT3lIT0lMdDluSGZaQXFIS21GMGRjR20?oc=5",
-        "source": "ClickOnDetroit | WDIV Local 4",
-        "pubDate": "Fri, 11 Dec 2026 02:03:16 GMT"
-      },
-      {
-        "title": "Jake Dickert's Michigan move exposes college football's biggest playoff problem - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORDFmY2djUk9tTUxYN2NPTy1ZR3M0QUh1SjRZeC1IYlp4eFF3Yk0wSWwxZTVVT1NhQ2N0WndyY0h6bi1KeFhmemtQbnp0Z2JmR2pPYi0zM1NKUkp5eWN2cDRqelJZVXdWT3diMHpFd1VEdDF0TUtIZ0txNTVCNEplb3o0VzAzUEltalRhb0xWNnJka3NTQVJ6a1JQRXRYMGxTMmlGcGY5Rm9Id2l6cWUxT29iN29BZnY0VEUzR0RVbXU5OFJLa2Q2NmUxTmhmZVJPTkpjU2Rlb2U1X3ZNRGpWMXBENHJjeXN4OHE0OA?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Fri, 11 Dec 2026 02:17:00 GMT"
-      },
-      {
-        "title": "What's next for Michigan, Wake Forest with Jake Dickert heading to Ann Arbor? - ESPN",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTEltNFRaNElieVdTUlVXdkgyR1lUVjB4SGZlU1Z5MDlZOERkcjBsaTloYy1vYkVWQTVHY1pza3Q0cE10SmQ2S092TEVFeUphYnVhV05XVmI3eTJycExua05jeGU2ekJEbkJ0OHBNdm5PZEpjS3MtZEVmSzR4bWxyY3VQMU4yR3ZBcURTWll1WFFuNG1wX0dfVjc5NVpJZ2dlSjEw?oc=5",
-        "source": "ESPN",
-        "pubDate": "Thu, 10 Dec 2026 22:22:00 GMT"
-      },
-      {
-        "title": "Michigan hires Jake Dickert as football coach, Wake Forest confirms - The Detroit News",
-        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNzJKZl9FWjVnWkplS1hTM0xXSDJ4aFlYWWtCNUVLMkt6eDBBTk1aTXJWOVpBUW5tSWxGSWFuM21WZTZBR0duWEp1VGp4Z1oxYXBkQ3h3aGNvSTFwQnYxTU1Jc0JXSkxfNWFfdVp1a01TdnBSVnQ3MThCUUFjTjZOc0tKb3EwdXotN0FWdktKODhQQjZXQmRaZUJTaGYwZGQ3NC1JR0JqUUxYU2hoM3BUdW9rWTJ0SGZqeHFSWEhaRHYwVDUtQjk2S2l5ek5yV1lCX1I2MmF0dEhWS2NyckQwSWpMcXQ3WjJiU0NPT0x4c2I5ZkdvSkpjVUtrZ0ppT2h6V2p5YXV1ZlpaRWp4TEJjeA?oc=5",
+        "title": "Sam LaPorta, Detroit Lions agree to contract extension - The Detroit News",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeGVRblcyZmU1Rl8wNFc2WEJwTXA3REFDLWlEaGN2WU1JTWRqUFVmVWs5SjJkSkhLNXlmVzZUbTAyNlU1QWVjWloxYTdzQmdXb0NSdjJCeElfR09WMVB5aXdkZ2dTTWxCWFNwSVo0bWlhcWRCU3VQRzN3NlIzTERWaFpHMGl2aU1POG5ScXItNlBfTnF4Y2Vmb2dwYTl2OXM3RE95MFhsSER4TUNTMEpYdmdpakV0SENlLVdoUEhVQmZNblRyWlBnV0Z5OXA?oc=5",
         "source": "The Detroit News",
-        "pubDate": "Fri, 11 Dec 2026 03:36:00 GMT"
+        "pubDate": "Sat, 12 Dec 2026 02:29:00 GMT"
       },
       {
-        "title": "Jake Dickert accepts Michigan's offer while Wake Forest prepares for College Football Playoff run - WXII",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2I4eDdvdlhDSzA1WFE4SGoyMmRvTFhxbjhDa0k4bUpDQjN6eG5teFJTT28zaTRoaUlualpNaFJRTldvN0drcjdXZjVqQmxGRnREZ0lFMURPa0JyejdPYVBpVmtDRFM4b2tWMngtMWt2amNoZnRXdHE3cVloeC1CUEp4V19KNy0yMnJIdmlGSkViTy1DX0wxQk56cFU3Zw?oc=5",
-        "source": "WXII",
-        "pubDate": "Fri, 11 Dec 2026 05:04:00 GMT"
+        "title": "Why Jake Dickert's Michigan move is a sign of a broken college football system - ESPN",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSm9fdEo0LXlCSG9sczdHNFRmaXpILVZPUjFsYVBGSW12eGFReHFheW90eTVibm96N0RLdVItMnhyR2U0M1M4TU9QX3Bsal90M1k3UVhiUndBQkJyYWdxUHA2R0dLcHlPV0xPZml6Um1PUXVWVlctbWR1TVZGdU1yd1dBTFljZEJhNFhzbjFDa0tsY2RuZUxtcVFJdXA4REFjT1lhVTZBcHI?oc=5",
+        "source": "ESPN",
+        "pubDate": "Sat, 12 Dec 2026 00:30:00 GMT"
       },
       {
-        "title": "Tom Brady's Passionate Message To Michigan Football - FOX Sports",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOV9teXpva0w5TUNaWlpfbE1QdXZ0Y2JGenl6S0M4aHVlT3ByeEF5cHFGZFc4N3Y2Z2RERDZMazNENXd5dlVvZ3VqZVgxTUlSdGxTd1o1em8wckVMSUloYVRQZ3g5OENmaFpCR1VwdUViQUR4V1FfVkpVSDdvNGZqQW44cU1GNDdVUHA0WjBNVkhISFliZURCR3NCSW4zcnfSAZ8BQVVfeXFMT1NmWFJyUkpNTDYyWXRxLWxzdkVMN253NFlHd2x2TDFiaXNVSUpNQkVuT0E3T1NybENLS19QMmowU3M4RFZocEk0amlSbHljQllHaE9WaVcwSTB2bjZOUUNpdVpTX204bHQ0Y0NmNDI3TFNQSktCanBDYk5GbXNYNHZ2SVBhLTZFQkt1VkNuRVJZS1AxZjBhWFptcGpYX2pB?oc=5",
-        "source": "FOX Sports",
-        "pubDate": "Thu, 10 Dec 2026 21:22:04 GMT"
+        "title": "A New Chapter in Michigan Football: Jake Dickert Named J. Ira and Nicki Harris Family Head Football Coach - University of Michigan Athletics",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSV9ETXhXTHhkbWktaVNqOW5aaXZZLVZWRVotOW9RVzZUMXRqaU8ybWxRT25QRUV3Y3M1Tzk0N05fZDhRWjlubXFORS1xWUdZZkFTNDYyT3UtbE1pSkRZMDB4dmUyeDVMOHJ4ZmFMMTdWWnNvaS1CanJ5NW5tQlVJd2kyMHRjdHluRWVuRzdTRExjMXlvTzBDaHVqTldybFdOS2JXUkRGSDJmQklCLWphRHhSbm9vOGNLUnZMdVNwUkJtYVNQWkdBYXl6U0kyX3RQYXpmRVZ3?oc=5",
+        "source": "University of Michigan Athletics",
+        "pubDate": "Fri, 11 Dec 2026 14:03:04 GMT"
       },
       {
-        "title": "Michigan football hiring Jake Dickert to be next head coach - Detroit Free Press",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbjVwS2ViVFFDdEpfdTZDNlc0Z3owZl9Kd0c3NlVTOEJ4R1hfd3E3RU5kOHBxaXpTa2pOTjdIYUF2aW51THp0cGV3ZWktSnZObG9IcWdVZVVObnl3OW1GcEJIQkpiVGV4VnlWX1U2alZUUzVUNTJubjJJSjRqbDhoc3M0N0pMU29iOTFLSlhuUmdwcGFfSFFCWWFLXzZrcnVBN1B2b0s1MHZJWnNqUWJFU0RtQS12WW1kcGVEVl9pSXAxWTNTUVdhMzVVN0V6ckU?oc=5",
+        "title": "Red Wings rally from 4 goals down, only to fall to Rangers in OT - Detroit Free Press",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOVRSaWZuczU4eHNnV3F5bEh6ZV9VRTBBN3lDTmUwWlhqdVNPN1YtY0xDTGRTYVhkQm5CcHNmMDgxOEp1Y2Y2SWJKY3o0OGltYnQtOHVNUzV1bERMcTg5VlpEdHBTM2daM3o1a0o5angxWFFKeEg5RHluRDRQcU92X1l4Z1RpODNfSElMTnRBOGFMRmE3cEV3cXdSbmR5NUtudHFwVTA0Y21aODVfbmhKSzBCQ25qcUJFRHQzZnpvM1JwZElXazZObWxlVjNLZ3gxNERWZGtn?oc=5",
         "source": "Detroit Free Press",
-        "pubDate": "Thu, 10 Dec 2026 23:05:00 GMT"
+        "pubDate": "Sat, 12 Dec 2026 03:34:00 GMT"
+      },
+      {
+        "title": "- Tom Brady Speaks Out on the State of Michigan Football - Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEZCbklMRHR2djlTd3BOWEdMQnloVXF1R3ljRXNVWWdkR3FWU2M4bEd4dFJDZ3dkOERPWlFBR3VwNFdCQ1VaaWdHUm1Ec3p3MXJXb044LXB5ZzBDcXNPTUF4QWFoYjI1Q3NpeFJkZUhKVVg5VmJENU5rNWhxVTJnaC05MDVjNjd1VmJvcnJPNXZjZU94dG56Y05oeHVQOExB?oc=5",
+        "source": "Sports Illustrated",
+        "pubDate": "Sat, 12 Dec 2026 01:00:00 GMT"
+      },
+      {
+        "title": "Nobody knows what the Detroit Pistons need to trade for right now - Detroit Bad Boys",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeS1TRDdSNklXNmVuZWh4LXpLTUNRSi1KNlFOWUNfMkxqSzBicXpYcEVtRTBwdHF4N2dEYzhMTmZ3SHNlY3lIVmw2UlBVUlRaY2tuOHRTSEM2Y3Y2ekNZcl9VeUJma29qYnJvTUo1UjJYem5jUkw0bkM5NEE0MEZHYTd0d0tqdWh6LWxSN3NMaWVSMGpBZFBMT1hCeEJ6LWF4WXVtYk5JbDNLNGkzWXBaeWNIT2oxUQ?oc=5",
+        "source": "Detroit Bad Boys",
+        "pubDate": "Fri, 11 Dec 2026 16:46:26 GMT"
       }
     ]
   }
