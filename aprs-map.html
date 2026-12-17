@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102344"><title>W8ROY APRS Station Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--navy:#102344;--blue:#1557c0;--gold:#f2b544;--ink:#102344;--muted:#526783}
+*{box-sizing:border-box}body{margin:0;background:#e4ebf5;color:var(--ink);font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif}
+header{background:linear-gradient(105deg,#081a36,#174fa4);color:white;border-bottom:4px solid var(--gold);padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(21px,3vw,28px);margin:0}.sub{color:#c7d5eb;font-size:13px;margin:3px 0 0}
+a{color:inherit}.back{border:1px solid #8eafe8;border-radius:8px;padding:7px 10px;text-decoration:none}
+main{max-width:1500px;margin:auto;padding:16px}.layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(280px,.8fr);gap:15px}
+.card{background:#fff;border:1px solid #c5d5eb;border-radius:14px;padding:15px;box-shadow:0 7px 22px #0c26501a;margin-bottom:14px}
+h2{font-size:16px;margin:0 0 10px;color:#17447f}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+button{border:1px solid #b9cbe5;background:#edf3ff;color:#173d78;border-radius:8px;padding:8px 11px;font-weight:650;cursor:pointer}
+button.primary{background:#174fa4;color:white;border-color:#174fa4}
+#map{height:650px;border:1px solid #cbd8e9;border-radius:10px}
+.stat{background:#f0f4fa;border:1px solid #d5e0ef;border-radius:9px;padding:9px;margin:7px 0}
+.stat strong{font-size:20px;color:#12366d;display:block}.small{font-size:12px;color:var(--muted)}
+#status{padding:10px;border-radius:8px;background:#f0f4fa;border-left:4px solid #d69a22}
+#status.ok{border-color:#20a45a}#status.bad{border-color:#bd3434}
+#stations{max-height:450px;overflow:auto}.station{border-bottom:1px solid #e1e8f2;padding:9px 2px}.station strong{color:#174fa4}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}#map{height:480px}}@media(max-width:560px){#map{height:390px}}
+</style></head>
+<body>
+<header><div><h1>📡 W8ROY APRS Station Map</h1><p class="sub">Live APRS-IS receive · 50-mile display radius · Southeast Michigan</p></div><a class="back" href="./operations-center.html">← Operations Center</a></header>
+<main><div class="layout"><section class="card"><h2>Local APRS stations</h2><div class="small">Stations reporting within 50 miles of the W8ROY Livonia reference point.</div><div id="map"></div><p class="small">Map markers show the most recently received position packet for each station. Station positions are supplied by APRS-IS and may be stale or approximate.</p></section>
+<aside><section class="card"><h2>Connection status</h2><div id="status">Connecting to W8ROY APRS bridge…</div><div class="stat"><span class="small">Stations in 50-mile display radius</span><strong id="count">0</strong></div><div class="stat"><span class="small">Packets received this session</span><strong id="packets">0</strong></div><div class="toolbar"><button class="primary" id="reconnect">Reconnect stream</button><button id="clear">Clear station list</button></div><p class="small">The APRS bridge receives a wider area feed. This page applies the 50-mile display filter locally.</p></section>
+<section class="card"><h2>Stations heard</h2><div id="stations" class="small">Waiting for position reports…</div></section>
+<section class="card"><h2>About the display</h2><p class="small">This is a receive-only APRS display. It does not transmit, beacon, acknowledge messages, or send commands to radios. Only packets containing a supported uncompressed latitude/longitude position are plotted in this first version.</p></section></aside></div></main>
+<footer>W8ROY Amateur Radio Operations Center · Map tiles © OpenStreetMap contributors</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(()=>{
+const HOME=[42.3684,-83.3527],RADIUS=50,STREAM='https://w8roy-aprs-bridge.wattsroyj.workers.dev/stream';
+const map=L.map('map').setView(HOME,9);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+L.circle(HOME,{radius:RADIUS*1609.344,color:'#d69a22',weight:2,fillOpacity:.04}).addTo(map);
+L.marker(HOME).addTo(map).bindPopup('<b>W8ROY</b><br>Livonia reference point');
+const markers=new Map(),stations=new Map();let source=null,packetCount=0;
+const $=id=>document.getElementById(id);
+function distanceMiles(a,b){const rad=x=>x*Math.PI/180,R=3958.8,dLat=rad(b[0]-a[0]),dLon=rad(b[1]-a[1]),q=Math.sin(dLat/2)**2+Math.cos(rad(a[0]))*Math.cos(rad(b[0]))*Math.sin(dLon/2)**2;return 2*R*Math.asin(Math.sqrt(q));}
+function decodePosition(packet){
+ const m=packet.match(/(?:^|[:=!])([0-9]{4}\.[0-9]{2})([NS])(.)([0-9]{5}\.[0-9]{2})([EW])(.)(?:.*)$/);
+ if(!m)return null;
+ const latRaw=Number(m[1]),lonRaw=Number(m[4]);
+ const lat=Math.floor(latRaw/100)+(latRaw%100)/60,lon=Math.floor(lonRaw/100)+(lonRaw%100)/60;
+ return {lat:m[2]==='S'?-lat:lat,lon:m[5]==='W'?-lon:lon,symbolTable:m[3],symbol:m[6]};
+}
+function callsign(packet){return packet.split('>')[0].trim();}
+function render(){
+ $('count').textContent=stations.size;
+ const sorted=[...stations.values()].sort((a,b)=>a.distance-b.distance);
+ $('stations').replaceChildren();
+ if(!sorted.length){$('stations').textContent='No position reports within 50 miles yet.';return;}
+ sorted.forEach(s=>{
+  const div=document.createElement('div');div.className='station';
+  const strong=document.createElement('strong');strong.textContent=s.call;
+  const detail=document.createElement('div');detail.className='small';detail.textContent=s.distance.toFixed(1)+' mi · Last heard '+s.time.toLocaleTimeString();
+  div.append(strong,detail);$('stations').appendChild(div);
+ });
+}
+function handlePacket(data){
+ packetCount++;$('packets').textContent=packetCount;
+ let p;try{p=JSON.parse(data);}catch{return;}
+ const packet=String(p.packet||''),call=callsign(packet),pos=decodePosition(packet);
+ if(!call||!pos||!Number.isFinite(pos.lat)||!Number.isFinite(pos.lon))return;
+ const distance=distanceMiles(HOME,[pos.lat,pos.lon]);if(distance>RADIUS)return;
+ const item={call,lat:pos.lat,lon:pos.lon,distance,time:new Date(p.receivedAt||Date.now()),packet};
+ stations.set(call,item);
+ const popup='<b>'+call.replace(/[&<>"]/g,'')+'</b><br>'+distance.toFixed(1)+' miles from W8ROY<br>Last heard: '+item.time.toLocaleString()+'<br><span style="font-size:11px">Position from received APRS packet</span>';
+ if(markers.has(call)){markers.get(call).setLatLng([pos.lat,pos.lon]).setPopupContent(popup);}
+ else{markers.set(call,L.circleMarker([pos.lat,pos.lon],{radius:7,color:'#174fa4',fillColor:'#f2b544',fillOpacity:.9,weight:2}).addTo(map).bindPopup(popup));}
+ render();
+}
+function connectStream(){
+ if(source){source.close();source=null;}
+ $('status').className='';$('status').textContent='Connecting to APRS-IS bridge…';
+ source=new EventSource(STREAM);
+ source.addEventListener('status',e=>{
+  let d;try{d=JSON.parse(e.data);}catch{return;}
+  if(d.status==='connected'){$('status').className='ok';$('status').textContent='Connected to APRS-IS · Receiving live packets';}
+  else if(d.status==='error'){$('status').className='bad';$('status').textContent='Bridge error: '+(d.message||'unknown error');}
+  else{$('status').textContent='APRS stream disconnected.';}
+ });
+ source.addEventListener('packet',e=>handlePacket(e.data));
+ source.onerror=()=>{$('status').className='bad';$('status').textContent='Stream interrupted. Browser will attempt to reconnect…';};
+}
+$('reconnect').addEventListener('click',connectStream);
+$('clear').addEventListener('click',()=>{stations.clear();markers.forEach(m=>map.removeLayer(m));markers.clear();render();});
+connectStream();setTimeout(()=>map.invalidateSize(),250);
+})();
+</script></body></html>
