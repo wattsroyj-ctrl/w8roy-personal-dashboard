@@ -120,7 +120,20 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
   showValue('pKindex',(d.k_index??'—')+' / '+(d.kp??'—'));showValue('pXray',d.xray_class);
   showValue('pWind',d.solar_wind_speed);showValue('pBz',d.bz);showValue('pGeomag',d.geomagnetic_field);
   const rows=Array.isArray(d.bands_detail)?d.bands_detail:[];
-  document.getElementById('propagationBands').innerHTML=rows.map(x=>'<tr><td>'+Number(x.band_m)+'m</td><td class="rating '+ratingClass(x.day)+'">'+String(x.day||'—')+'</td><td class="rating '+ratingClass(x.night)+'">'+String(x.night||'—')+'</td></tr>').join('')||'<tr><td colspan="3">Band details unavailable.</td></tr>';
+  const tbody=document.getElementById('propagationBands');tbody.replaceChildren();
+  if(rows.length){
+   rows.forEach(x=>{
+    const tr=document.createElement('tr');
+    const bandCell=document.createElement('td');bandCell.textContent=Number(x.band_m)+'m';tr.appendChild(bandCell);
+    ['day','night'].forEach(period=>{
+     const td=document.createElement('td');const rating=String(x[period]||'—');
+     td.textContent=rating;td.className='rating '+ratingClass(rating);tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+   });
+  }else{
+   const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=3;td.textContent='Band details unavailable.';tr.appendChild(td);tbody.appendChild(tr);
+  }
   const updated=d.updated?new Date(d.updated):null;
   document.getElementById('propagationUpdated').textContent='Feed updated: '+(updated&&!isNaN(updated)?updated.toLocaleString()+' (local time)':'time not supplied');
   document.getElementById('propagationStatus').textContent='Live feed connected · '+(d.geomagnetic_field||'Conditions unavailable');
