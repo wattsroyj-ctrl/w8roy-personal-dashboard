@@ -28,6 +28,15 @@ input[type=text],input[type=number]{width:100%;padding:9px;border:1px solid #c5d
 .small{font-size:12px;color:var(--muted)}.notice{background:#f0f4fa;border-left:4px solid #2b67bd;border-radius:8px;padding:10px 12px;color:#405775;font-size:13px}
 .row{display:flex;gap:8px;align-items:end}.row>div{flex:1;min-width:0}
 .status{font-size:12px;color:#526783;margin-top:8px}
+.propagation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.metric{background:#f0f4fa;border:1px solid #d5e0ef;border-radius:9px;padding:8px}
+.metric strong{display:block;font-size:19px;color:#12366d}
+.metric span{font-size:11px;color:#526783}
+.band-table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+.band-table th,.band-table td{padding:6px 4px;border-bottom:1px solid #e0e7f1;text-align:left}
+.rating{font-weight:700}.rating.good{color:#16713a}.rating.fair{color:#946000}.rating.poor{color:#a12b2b}
+.propagation-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.propagation-head button{padding:5px 8px;font-size:11px}
 footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
 @media(max-width:900px){.layout{grid-template-columns:1fr}#map{height:480px}}
 @media(max-width:560px){#map{height:390px}.row{flex-direction:column;align-items:stretch}}
@@ -53,6 +62,24 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
    <p class="status" id="mapStatus">Map centered on Southeast Michigan. Click anywhere on the map to draw a temporary path from the W8ROY home-area marker.</p>
   </section>
   <aside>
+   <section class="card" id="propagationCard">
+    <div class="card-head"><div class="propagation-head"><h2>☀️ Live propagation</h2><button id="refreshPropagation" type="button">Refresh</button></div></div>
+    <div id="propagationStatus" class="small" aria-live="polite">Loading current solar and geomagnetic data…</div>
+    <div class="propagation-grid">
+     <div class="metric"><span>Solar Flux (SFI)</span><strong id="pSfi">—</strong></div>
+     <div class="metric"><span>Sunspots</span><strong id="pSunspots">—</strong></div>
+     <div class="metric"><span>A-index</span><strong id="pAindex">—</strong></div>
+     <div class="metric"><span>K-index / Kp</span><strong id="pKindex">—</strong></div>
+     <div class="metric"><span>X-ray</span><strong id="pXray">—</strong></div>
+     <div class="metric"><span>Solar wind</span><strong id="pWind">—</strong><span>km/s</span></div>
+     <div class="metric"><span>IMF Bz</span><strong id="pBz">—</strong><span>nT</span></div>
+     <div class="metric"><span>Geomagnetic field</span><strong id="pGeomag">—</strong></div>
+    </div>
+    <strong>Estimated band conditions</strong>
+    <table class="band-table"><thead><tr><th>Band</th><th>Day</th><th>Night</th></tr></thead><tbody id="propagationBands"><tr><td colspan="3">Waiting for feed…</td></tr></tbody></table>
+    <p class="small" id="propagationUpdated">Feed timestamp: —</p>
+    <p class="small">Band ratings are broad estimates, not a prediction for your exact station or path. Data: NOAA SWPC via <a href="https://www.mapforham.com/hf-propagation/" target="_blank" rel="noopener">Map For HAM</a>. Feed checked at most every five minutes.</p>
+   </section>
    <section class="card">
     <div class="card-head"><h2>🌗 Map layers</h2></div>
     <label><input type="checkbox" id="grayline"> Show day/night (grayline) overlay</label>
@@ -85,6 +112,36 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
  const homeMarker=L.marker(home).addTo(map).bindPopup('<strong>W8ROY</strong><br>Livonia, Michigan (home-area reference)');
  const pathLayer=L.layerGroup().addTo(map);
  let destination=null, terminator=null, gridLayer=null, band='160m', mode='Phone';
+ const solarFeed='https://www.mapforham.com/hf-propagation/data/solar.json';
+ const ratingClass=v=>String(v||'').toLowerCase();
+ function showValue(id,value){document.getElementById(id).textContent=(value===null||value===undefined||value==='')?'—':value;}
+ function renderPropagation(d){
+  showValue('pSfi',d.solar_flux);showValue('pSunspots',d.sunspots);showValue('pAindex',d.a_index);
+  showValue('pKindex',(d.k_index??'—')+' / '+(d.kp??'—'));showValue('pXray',d.xray_class);
+  showValue('pWind',d.solar_wind_speed);showValue('pBz',d.bz);showValue('pGeomag',d.geomagnetic_field);
+  const rows=Array.isArray(d.bands_detail)?d.bands_detail:[];
+  document.getElementById('propagationBands').innerHTML=rows.map(x=>'<tr><td>'+Number(x.band_m)+'m</td><td class="rating '+ratingClass(x.day)+'">'+String(x.day||'—')+'</td><td class="rating '+ratingClass(x.night)+'">'+String(x.night||'—')+'</td></tr>').join('')||'<tr><td colspan="3">Band details unavailable.</td></tr>';
+  const updated=d.updated?new Date(d.updated):null;
+  document.getElementById('propagationUpdated').textContent='Feed updated: '+(updated&&!isNaN(updated)?updated.toLocaleString()+' (local time)':'time not supplied');
+  document.getElementById('propagationStatus').textContent='Live feed connected · '+(d.geomagnetic_field||'Conditions unavailable');
+ }
+ async function loadPropagation(){
+  const status=document.getElementById('propagationStatus');
+  status.textContent='Checking live propagation feed…';
+  try{
+   const response=await fetch(solarFeed+'?t='+Date.now(),{cache:'no-store'});
+   if(!response.ok)throw new Error('HTTP '+response.status);
+   const data=await response.json();
+   if(typeof data.solar_flux==='undefined'||!Array.isArray(data.bands_detail))throw new Error('Unexpected feed format');
+   renderPropagation(data);
+  }catch(err){
+   status.textContent='Could not update live data. Check your connection; the feed may be temporarily unavailable.';
+   console.error('Propagation feed:',err);
+  }
+ }
+ document.getElementById('refreshPropagation').addEventListener('click',loadPropagation);
+ loadPropagation();
+ setInterval(loadPropagation,300000);
  function miles(a,b){const R=3958.8,toRad=x=>x*Math.PI/180;const dLat=toRad(b[0]-a[0]),dLon=toRad(b[1]-a[1]);const q=Math.sin(dLat/2)**2+Math.cos(toRad(a[0]))*Math.cos(toRad(b[0]))*Math.sin(dLon/2)**2;return 2*R*Math.asin(Math.sqrt(q));}
  function updatePath(latlng){
   destination=latlng;pathLayer.clearLayers();
