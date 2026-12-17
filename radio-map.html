@@ -37,6 +37,10 @@ input[type=text],input[type=number]{width:100%;padding:9px;border:1px solid #c5d
 .rating{font-weight:700}.rating.good{color:#16713a}.rating.fair{color:#946000}.rating.poor{color:#a12b2b}
 .propagation-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .propagation-head button{padding:5px 8px;font-size:11px}
+.feed-indicator{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;color:#16713a}
+.feed-dot{width:8px;height:8px;border-radius:50%;background:#20a45a;display:inline-block}
+.feed-indicator.stale{color:#946000}.feed-indicator.stale .feed-dot{background:#d69a22}
+.change-note{font-size:11px;font-weight:700;color:#946000;margin-top:5px;min-height:16px}
 footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
 @media(max-width:900px){.layout{grid-template-columns:1fr}#map{height:480px}}
 @media(max-width:560px){#map{height:390px}.row{flex-direction:column;align-items:stretch}}
@@ -64,7 +68,8 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
   <aside>
    <section class="card" id="propagationCard">
     <div class="card-head"><div class="propagation-head"><h2>☀️ Live propagation</h2><button id="refreshPropagation" type="button">Refresh</button></div></div>
-    <div id="propagationStatus" class="small" aria-live="polite">Loading current solar and geomagnetic data…</div>
+    <div id="propagationStatus" class="small" aria-live="polite"><span class="feed-indicator"><span class="feed-dot"></span>Connecting to live feed</span></div>
+    <div id="propagationChange" class="change-note" aria-live="polite"></div>
     <div class="propagation-grid">
      <div class="metric"><span>Solar Flux (SFI)</span><strong id="pSfi">—</strong></div>
      <div class="metric"><span>Sunspots</span><strong id="pSunspots">—</strong></div>
@@ -115,7 +120,12 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
  const solarFeed='https://www.mapforham.com/hf-propagation/data/solar.json';
  const ratingClass=v=>String(v||'').toLowerCase();
  function showValue(id,value){document.getElementById(id).textContent=(value===null||value===undefined||value==='')?'—':value;}
+ let previousPropagation=null;
  function renderPropagation(d){
+  const key=['solar_flux','sunspots','a_index','k_index','kp','xray_class','solar_wind_speed','bz','geomagnetic_field'];
+  const current=key.map(k=>String(d[k]??'')).join('|');
+  const changed=previousPropagation!==null&&current!==previousPropagation;
+  previousPropagation=current;
   showValue('pSfi',d.solar_flux);showValue('pSunspots',d.sunspots);showValue('pAindex',d.a_index);
   showValue('pKindex',(d.k_index??'—')+' / '+(d.kp??'—'));showValue('pXray',d.xray_class);
   showValue('pWind',d.solar_wind_speed);showValue('pBz',d.bz);showValue('pGeomag',d.geomagnetic_field);
@@ -135,8 +145,9 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
    const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=3;td.textContent='Band details unavailable.';tr.appendChild(td);tbody.appendChild(tr);
   }
   const updated=d.updated?new Date(d.updated):null;
-  document.getElementById('propagationUpdated').textContent='Feed updated: '+(updated&&!isNaN(updated)?updated.toLocaleString()+' (local time)':'time not supplied');
-  document.getElementById('propagationStatus').textContent='Live feed connected · '+(d.geomagnetic_field||'Conditions unavailable');
+  document.getElementById('propagationUpdated').textContent='Feed data timestamp: '+(updated&&!isNaN(updated)?updated.toLocaleString()+' (local time)':'not supplied')+' · Retrieved: '+new Date().toLocaleTimeString();
+  document.getElementById('propagationStatus').innerHTML='<span class="feed-indicator"><span class="feed-dot"></span>Live feed connected</span> · '+(d.geomagnetic_field||'Conditions unavailable');
+  document.getElementById('propagationChange').textContent=changed?'Conditions changed since the previous check.':'No change detected since the previous check.';
  }
  async function loadPropagation(){
   const status=document.getElementById('propagationStatus');
