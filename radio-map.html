@@ -146,7 +146,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
   }
   const updated=d.updated?new Date(d.updated):null;
   document.getElementById('propagationUpdated').textContent='Feed data timestamp: '+(updated&&!isNaN(updated)?updated.toLocaleString()+' (local time)':'not supplied')+' · Retrieved: '+new Date().toLocaleTimeString();
-  document.getElementById('propagationStatus').innerHTML='<span class="feed-indicator"><span class="feed-dot"></span>Live feed connected</span> · '+(d.geomagnetic_field||'Conditions unavailable');
+  document.getElementById('propagationStatus').textContent='● Live feed connected · '+(d.geomagnetic_field||'Conditions unavailable');
   document.getElementById('propagationChange').textContent=changed?'Conditions changed since the previous check.':'No change detected since the previous check.';
  }
  async function loadPropagation(){
