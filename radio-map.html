@@ -76,7 +76,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
  <footer>W8ROY Amateur Radio Operations Center · Map tiles © OpenStreetMap contributors · Map services require an internet connection.</footer>
 </main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="https://unpkg.com/@joergdietrich/leaflet.terminator"></script>
+<!-- Day/night shading will use an internal calculation; no external overlay library required. -->
 <script>
 (function(){
  const home=[42.3684,-83.3527]; // Livonia, Michigan area reference
@@ -101,11 +101,28 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
  document.querySelectorAll('#modes button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('#modes button').forEach(x=>x.classList.remove('active'));b.classList.add('active');mode=b.dataset.mode;document.getElementById('selectedMode').textContent=mode;
  }));
+ function solarDeclination(date){
+  const day=(Date.UTC(date.getUTCFullYear(),date.getUTCMonth(),date.getUTCDate())-Date.UTC(date.getUTCFullYear(),0,0))/86400000;
+  return 23.44*Math.sin(2*Math.PI*(284+day)/365.2422)*Math.PI/180;
+ }
+ function drawDayNight(){
+  if(terminator){map.removeLayer(terminator);terminator=null;}
+  const now=new Date(), decl=solarDeclination(now);
+  const subLon=((now.getUTCHours()+now.getUTCMinutes()/60)/24*360-180);
+  const pts=[];
+  for(let lon=-180;lon<=180;lon+=2){
+   const hourAngle=(lon-subLon)*Math.PI/180;
+   const lat=Math.atan(-Math.cos(hourAngle)/Math.tan(decl))*180/Math.PI;
+   if(Number.isFinite(lat))pts.push([Math.max(-89.5,Math.min(89.5,lat)),lon]);
+  }
+  if(pts.length>1){
+   const nightPoly=[[90,-180],...pts,[-90,180],[-90,-180]];
+   terminator=L.polygon(nightPoly,{color:'#d8a83f',weight:1,fillColor:'#17243a',fillOpacity:.24,interactive:false}).addTo(map);
+  }
+ }
  document.getElementById('grayline').addEventListener('change',e=>{
-  if(e.target.checked){
-   if(typeof L.terminator!=='function'){e.target.checked=false;alert('The day/night overlay library could not be loaded. Check your internet connection and try again.');return;}
-   terminator=L.terminator({fillOpacity:.22,fillColor:'#17243a',color:'#d8a83f',weight:1}).addTo(map);
-  }else if(terminator){map.removeLayer(terminator);terminator=null;}
+  if(e.target.checked)drawDayNight();
+  else if(terminator){map.removeLayer(terminator);terminator=null;}
  });
  document.getElementById('grid').addEventListener('change',e=>{
   if(e.target.checked){gridLayer=L.layerGroup();for(let lat=-80;lat<=80;lat+=10)L.polyline([[lat,-180],[lat,180]],{color:'#315782',weight:.6,opacity:.35,dashArray:'3 5'}).addTo(gridLayer);for(let lon=-180;lon<=180;lon+=15)L.polyline([[-85,lon],[85,lon]],{color:'#315782',weight:.6,opacity:.35,dashArray:'3 5'}).addTo(gridLayer);gridLayer.addTo(map);}
