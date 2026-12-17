@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102344">
+<title>W8ROY Radio Map | Amateur Radio Operations Center</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--navy:#102344;--blue:#1557c0;--gold:#f2b544;--ink:#102344;--muted:#526783;--line:#cbd8e9;--panel:#fff;--bg:#e4ebf5}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#e9eff8,#dce6f3);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(105deg,#081a36,#174fa4);color:#fff;border-bottom:4px solid var(--gold);padding:17px clamp(14px,3vw,30px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(21px,3vw,29px);margin:0}.tagline{margin:3px 0 0;color:#c7d5eb;font-size:13px}
+.back{color:#fff;text-decoration:none;border:1px solid #8eafe8;border-radius:9px;padding:8px 11px;font-weight:650}
+main{max-width:1500px;margin:0 auto;padding:18px clamp(12px,2vw,24px) 36px}
+.layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(280px,.8fr);gap:16px}
+.card{background:#fff;border:1px solid #c5d5eb;border-radius:15px;box-shadow:0 8px 24px rgba(12,38,80,.12);padding:16px;margin-bottom:16px;min-width:0}
+.card-head{margin:-16px -16px 13px;padding:11px 15px;border-radius:14px 14px 8px 8px;background:linear-gradient(100deg,#12366d,#1c58ad);border-bottom:3px solid var(--gold);display:flex;align-items:center;justify-content:space-between;gap:10px}
+h2{color:#fff;font-size:16px;margin:0}.pill{background:#f8e7b9;color:#654500;border-radius:99px;padding:4px 9px;font-size:11px;font-weight:800}
+#map{height:610px;width:100%;border:1px solid #cbd8e9;border-radius:10px;z-index:1}
+.controls{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0 14px}
+button,.chip{border:1px solid #b9cbe5;background:#edf3ff;color:#173d78;border-radius:8px;padding:7px 10px;font:600 13px system-ui;cursor:pointer}
+button.active{background:#174fa4;color:#fff;border-color:#174fa4}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f2b544;outline-offset:2px}
+label{display:flex;align-items:center;gap:7px;margin:9px 0;color:#314d70;font-size:14px}
+input[type=checkbox]{accent-color:#1557c0}
+input[type=text],input[type=number]{width:100%;padding:9px;border:1px solid #c5d5eb;border-radius:8px;font:14px system-ui}
+.small{font-size:12px;color:var(--muted)}.notice{background:#f0f4fa;border-left:4px solid #2b67bd;border-radius:8px;padding:10px 12px;color:#405775;font-size:13px}
+.row{display:flex;gap:8px;align-items:end}.row>div{flex:1;min-width:0}
+.status{font-size:12px;color:#526783;margin-top:8px}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}#map{height:480px}}
+@media(max-width:560px){#map{height:390px}.row{flex-direction:column;align-items:stretch}}
+</style>
+</head>
+<body>
+<header>
+ <div><h1>📡 W8ROY Amateur Radio Map</h1><p class="tagline">Stage 1 · Map, band and mode controls · Southeast Michigan</p></div>
+ <a class="back" href="./operations-center.html">← Operations Center</a>
+</header>
+<main>
+ <div class="layout">
+  <section class="card">
+   <div class="card-head"><h2>🌎 Interactive world map</h2><span class="pill">OpenStreetMap</span></div>
+   <div class="small">Select a band and operating mode, then click the map to set a temporary DX destination.</div>
+   <div class="controls" id="bands" aria-label="Amateur radio bands">
+    <button class="active" data-band="160m">160m</button><button data-band="80m">80m</button><button data-band="60m">60m</button><button data-band="40m">40m</button><button data-band="30m">30m</button><button data-band="20m">20m</button><button data-band="17m">17m</button><button data-band="15m">15m</button><button data-band="12m">12m</button><button data-band="10m">10m</button><button data-band="6m">6m</button>
+   </div>
+   <div class="controls" id="modes" aria-label="Operating modes">
+    <button class="active" data-mode="Phone">Phone</button><button data-mode="CW">CW</button><button data-mode="Digital">Digital</button>
+   </div>
+   <div id="map" role="application" aria-label="Interactive world map"></div>
+   <p class="status" id="mapStatus">Map centered on Southeast Michigan. Click anywhere on the map to draw a temporary path from the W8ROY home-area marker.</p>
+  </section>
+  <aside>
+   <section class="card">
+    <div class="card-head"><h2>🌗 Map layers</h2></div>
+    <label><input type="checkbox" id="grayline"> Show day/night (grayline) overlay</label>
+    <label><input type="checkbox" id="grid"> Show latitude/longitude grid</label>
+    <p class="small">The day/night overlay is an approximate solar terminator and is for situational awareness, not propagation prediction.</p>
+   </section>
+   <section class="card">
+    <div class="card-head"><h2>📍 DX path</h2></div>
+    <p class="small">The map starts from the W8ROY home-area reference point in Livonia, Michigan. Click a destination on the map to draw a path. This is a planning aid, not a live DX spot.</p>
+    <div class="notice" id="pathInfo">No destination selected yet.</div>
+    <div class="controls"><button id="clearPath">Clear DX path</button><button id="resetMap">Reset map view</button></div>
+   </section>
+   <section class="card">
+    <div class="card-head"><h2>📻 Operating selection</h2></div>
+    <p><strong>Band:</strong> <span id="selectedBand">160m</span></p>
+    <p><strong>Mode:</strong> <span id="selectedMode">Phone</span></p>
+    <p class="small">These controls organize the map workspace. Live propagation, DX spots, APRS stations and radio telemetry are not connected in this first stage.</p>
+   </section>
+  </aside>
+ </div>
+ <footer>W8ROY Amateur Radio Operations Center · Map tiles © OpenStreetMap contributors · Map services require an internet connection.</footer>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-terminator@1.0.0/L.Terminator.js"></script>
+<script>
+(function(){
+ const home=[42.3684,-83.3527]; // Livonia, Michigan area reference
+ const map=L.map('map',{worldCopyJump:true}).setView(home,3);
+ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+ const homeMarker=L.marker(home).addTo(map).bindPopup('<strong>W8ROY</strong><br>Livonia, Michigan (home-area reference)');
+ const pathLayer=L.layerGroup().addTo(map);
+ let destination=null, terminator=null, gridLayer=null, band='160m', mode='Phone';
+ function miles(a,b){const R=3958.8,toRad=x=>x*Math.PI/180;const dLat=toRad(b[0]-a[0]),dLon=toRad(b[1]-a[1]);const q=Math.sin(dLat/2)**2+Math.cos(toRad(a[0]))*Math.cos(toRad(b[0]))*Math.sin(dLon/2)**2;return 2*R*Math.asin(Math.sqrt(q));}
+ function updatePath(latlng){
+  destination=latlng;pathLayer.clearLayers();
+  const line=L.polyline([home,latlng],{color:'#d52f36',weight:3,dashArray:'8 7'}).addTo(pathLayer);
+  L.marker(latlng).addTo(pathLayer).bindPopup('Selected DX destination<br>'+latlng.lat.toFixed(3)+', '+latlng.lng.toFixed(3)).openPopup();
+  const distance=miles(home,[latlng.lat,latlng.lng]);
+  document.getElementById('pathInfo').textContent='Destination: '+latlng.lat.toFixed(3)+'°, '+latlng.lng.toFixed(3)+'° · Approx. '+Math.round(distance).toLocaleString()+' miles from the W8ROY home-area marker.';
+  document.getElementById('mapStatus').textContent='Temporary DX planning path displayed. This is not a live contact or spot.';
+ }
+ map.on('click',e=>updatePath(e.latlng));
+ document.querySelectorAll('#bands button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#bands button').forEach(x=>x.classList.remove('active'));b.classList.add('active');band=b.dataset.band;document.getElementById('selectedBand').textContent=band;
+ }));
+ document.querySelectorAll('#modes button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#modes button').forEach(x=>x.classList.remove('active'));b.classList.add('active');mode=b.dataset.mode;document.getElementById('selectedMode').textContent=mode;
+ }));
+ document.getElementById('grayline').addEventListener('change',e=>{
+  if(e.target.checked){
+   if(typeof L.terminator!=='function'){e.target.checked=false;alert('The day/night overlay library could not be loaded. Check your internet connection and try again.');return;}
+   terminator=L.terminator({fillOpacity:.22,fillColor:'#17243a',color:'#d8a83f',weight:1}).addTo(map);
+  }else if(terminator){map.removeLayer(terminator);terminator=null;}
+ });
+ document.getElementById('grid').addEventListener('change',e=>{
+  if(e.target.checked){gridLayer=L.layerGroup();for(let lat=-80;lat<=80;lat+=10)L.polyline([[lat,-180],[lat,180]],{color:'#315782',weight:.6,opacity:.35,dashArray:'3 5'}).addTo(gridLayer);for(let lon=-180;lon<=180;lon+=15)L.polyline([[-85,lon],[85,lon]],{color:'#315782',weight:.6,opacity:.35,dashArray:'3 5'}).addTo(gridLayer);gridLayer.addTo(map);}
+  else if(gridLayer){map.removeLayer(gridLayer);gridLayer=null;}
+ });
+ document.getElementById('clearPath').addEventListener('click',()=>{pathLayer.clearLayers();destination=null;document.getElementById('pathInfo').textContent='No destination selected yet.';document.getElementById('mapStatus').textContent='DX path cleared. Click the map to select another destination.';});
+ document.getElementById('resetMap').addEventListener('click',()=>map.setView(home,3));
+ setTimeout(()=>map.invalidateSize(),250);
+})();
+</script>
+</body>
+</html>
