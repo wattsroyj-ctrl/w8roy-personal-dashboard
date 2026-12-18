@@ -1,12 +1,18 @@
 {
-  "updated": "2026-12-18T00:25:57.005816+00:00",
+  "updated": "2026-12-18T05:48:30.249107+00:00",
   "feeds": {
     "world": [
       {
         "title": "Why the U.S. News “Best Colleges” Rankings Are BS - Mother Jones",
         "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYWpPc0xhRHR5dlZia2JYRFpIcE5QV1h1MjJObHd4VjZzY2xkTlkzYWJzbklxZ3laVGk1WHVhVEppR2FZUkJndDN2RVU4a1A4ajVvaWRia085ajhlbDZDZTA4UGstQkRBSk1WX0JZdVJ4VkFHeUJ3blZ5c0RQOGhtdWVabG9KbVU0bVowRHM4aFRKOXpndkU2UUIycXBZbW1EUFJfY3QwOFlSX3B4bDRZbWEySjM1QVpOanJOd1NkZ2JLOWctcW1Xb1lkMzl4R0N5RENtcldJVU1EWWd0TklSeXM5OTdZZV9N?oc=5",
         "source": "Mother Jones",
-        "pubDate": "Thu, 17 Dec 2026 18:23:53 GMT"
+        "pubDate": "Fri, 18 Dec 2026 02:24:33 GMT"
+      },
+      {
+        "title": "Local Officials Seek to Halt Vote on Trump's Washington Construction Projects - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa09xeW5HN2txbVBBckpkekRDRDNZakttcmlqM1BRS0JsLWhRZ1B0WUVkSDNWQkxCZ0NuM0Z1eEdwanQ5ZXdwbmhUajZraDB5eFpQclBLYUhvWnk0VW5sTzF1Vy1WeURkRUxjTUtxWFJ4c0cxeTFYNmFHdHRGc3lFT293bGZvSmdfeDNQTVRVRUd3SVJiS2NiN3l1aGd6bkl2cVVydlhQalV5MWYtQXNBMjZ6OVExSXVVcnljeVVhVkU0WkpTYVBNVFlmUnd4QQ?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Fri, 18 Dec 2026 05:18:00 GMT"
       },
       {
         "title": "NBC News to Finish 2026 as #1 U.S. News Organization - Reaching 125 Million Americans Each Month Across Television, Digital & Streaming - nbcuniversal media",
@@ -15,48 +21,60 @@
         "pubDate": "Thu, 17 Dec 2026 20:31:52 GMT"
       },
       {
-        "title": "Lutnick Responds to Calls for His Resignation: ‘It’s Just Not Fair’ - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1Y4aUZRNEhmd2VUMFVJd2tyZ2dsTlh3YVFMVWF2NTNyWG1DWWhESXY5Z3dzcFg1WFl1NWYxYmVfLTlKYzBSalJPVjhtWEZYNzN3NzVwa1o5Z0s2V2E4YksycUtUTHpVTnZPOHJxQXRoLTlUSnJyY1hRaFA5Zy0zWVprU3l0LWVHYXVNWnRmX3p5S3N2aG1QSjFkMjlEOFE4NUU5TUctSXZna1Fpd1E?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Thu, 17 Dec 2026 23:46:52 GMT"
+        "title": "US Gasoline Prices Tumble for Sixth Straight Week - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWXl2cVQ3MXFsOXJ5Sjhac0hCMHBFSE8zYVdTWTkyTHd5MlhTdE1WaFpuS3VyREdkSW51OUNwaFhPZ3B6cEZrTUhIRW4tSjBpY2VoeXhfMjlSZFBKVWszdDhfYlJFTDE1ZmpfVjJQc2lZNnVWZjQySXZyeS1GcmlPMF9QanRqRkU?oc=5",
+        "source": "EnergyNow.com",
+        "pubDate": "Thu, 17 Dec 2026 23:07:13 GMT"
       },
       {
-        "title": "A Day of Republican Defiance Exposes the Limits of Trump's Power - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSFdveTlNd2swWWtPdERpMGxMMnZYS3g0OTgtZnBEQ1VwOUJ5Z1BfbG9WN2EtSW1BUkwwc003Q1J2MmxGemlyTFAxSjZjaHFONmtiY0lNcnp0SnhuaXhZbnJtNGlDNzg4Q1hSLVZUVlN2Y2xVVUlEb2NPOVNjaTRmMzhrUmJjSGJzemVEdDJPY2xBVGpMV2pac0J1a25MeUFJMWlnTUItdTRxX0VkekFZQld5WEhhdXM5TlZhNw?oc=5",
+        "title": "South Korea Plans to Double Hacking Prison Terms as Data Breaches Surge - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc0h5TzhzMmNrTzlTbkxRdFBFRXZ6b0l5UlprT0tpUWtqX3V4ZXZrUnkyaktuYU5RajR6T3RqLWpPV0s3RXRyaUc1eE9IWWk2ZEdJRElhb2dfbDlXVXg5RUU5LVZVWWJrT0d4bnBQaDl2Z25TNHd1SEFhVTdtVjlYdkVYSjVOcWNtYm1JOUlzRHVjOUp1d09vRmNvTmRUZU5RWVhXV2FoNEdjTUQyLTNybkhySU56dFliZUNZNjdsWTRPaVU?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Thu, 17 Dec 2026 22:42:35 GMT"
+        "pubDate": "Fri, 18 Dec 2026 03:53:00 GMT"
       },
       {
-        "title": "Free Shipping and Free Returns Won't Last Forever - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMWNhSlRxSEpIOHBhdks0UHoxOU52VTQ0VXFLNlVrRGU5SXNSVE1oWFRpbkdKLXdPQkRtekZrdFlDYy11Yk9IeG56eXg3T0VZUzdHV0Zxd1FEemx2TzA1V29oNFBPUWR5dmVQMVBoRGk5S2had2tBenFkQm9zRG53OEIxQ0VLNzA3U0hMZFpkNEZuZ2pSSXpJUWYtYjg5aDN0ejlvb08xcDRfWnM4S3k4Zlh2MUtDWkprNmRlcnNPcklObll6VUM3NUdpaHpJUUw5?oc=5",
+        "title": "DC Sues Over Trump Administration Efforts to Ease Approval Process for President's Projects - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVVp2SEU4Wm5JNEZuQzVQbkJ4SjRXVVA4a044TWRheWxFdG4wcVVOcWFZQUpBNW1Cd0I1bmp2dGpJd1ZpeGQ4U19HQzZlWmJoaU10ZFhjZ05EZnBiZEV3UnBIdVdST3g0bUprcWkwSEtjY2pUQlFad185c3oxM1BHdW9ocU15QWIxcVVRTW5Sd0c0NXc3YlZkVjYzZ2tZd19KaEhYUzJzb0h1VlJKOXpUcnVQdU52WUEzZldLRklNS0gxNERfY2VXdzRBckVUd0FKTHMxQ1hTUzNjdG9rUGF6Qg?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Thu, 17 Dec 2026 21:02:30 GMT"
+        "pubDate": "Fri, 18 Dec 2026 01:54:00 GMT"
       },
       {
-        "title": "US Says Trump Quote on Taiwan Attributed to Him by China Is Inaccurate - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXhIOFVUY2VnZFd4VV9CcVRNSEZVZUpyNi1TUnFoU2Q4VGxITmlpQVN4dG9QeS1ldW5OSzVrNnRjenF5RkhBOTdCbnNWOGFiVTBIbno3NlVLTnRBVUJaeEJnb2hDVjc4TU1ZSkVBekxyNmhNbkFEOEVlYy1TNGw2c3lRLW5UdzFrWThjMmVKSUhoVjJfSThpbVBsYXg1VHZEYmZITVBHRWtNdThndDR2VnE3SHFUQTlhank2eS1XWUxMUQ?oc=5",
+        "title": "Cooper Flagg Gets His First Career Triple-Double at Age 19 and Impresses Even LeBron James - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOFBWWHp2d0ZzX1JwZC0wd2ZscE9Qc3VoYnBmRHNxV0MxVjE4M3ZNM0czdWd2dFd3Tlc5VHJxZXFucU42VUVrMjFUWk83MlZaT2N6U1NhZUdQdU1fUUNiMXdtd0M1Q0ZjdERBUG9VYXZJVmpnakw5Zmd6bkd6SDdwU1ZObm9GRndRM3NvQndTUk9heEpNdmJNVFR1V1ZGdG5nNkNxWFhSQzI3M0pvZWVvLTR1aG81SC1lNWE0enlZMEpWV0J4VVozdTNuQ2pNMVJqN2xRaHlxVkhXYzNSWFE?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Thu, 17 Dec 2026 23:37:00 GMT"
+        "pubDate": "Fri, 18 Dec 2026 04:12:00 GMT"
       },
       {
-        "title": "School Districts and School Boards Sue to Block Rules for Federal School Choice Tax Credit - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPanJxbWY0M1dfb0dCNGhGUGJQeXNRbTY3b2RNWmtva0c1SHYtcTdtUUtIRXk3MU9oSzI2SUxmM1dKb2Q0S01QQ2xlb0g4cWhsX19QMDI0a3dXaHB4UHNNSlByeXdKUzBuWGpnRE5IaFdzSGFSTnRjc0drRUNfYk1ldERmemozek54Z04wSjVfYTVUdHRlc3YyUDU5X0R0ZzlOVWZjTFNQTUJpaE96UkRQXy04WVVrUDBWdWRPMnY0MmNkcGZUSHhXVmVmMDlsR0hpd2R1cTJmLVZhN0RXTDUtaA?oc=5",
+        "title": "FIFA Announces Netflix Wins US Broadcast Rights to the 2030 and 2034 Men's World Cups - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLWpFZVc5RHllNDA3R1BLQ1VLVTBqUFBCNW44UDZsZnVsTnpab2FnZUVTVkwzSUR5aE91Z2g3Z0kzM3RkMlJaSEFBVHVycXRROUxQWDRJakxoOG9idi13bkFzRVBkY1lmZDFHdU91a2VXOEZ6SUJBZnNqUXV1NFVYVjc3aU9INUwwWVRsTEJJckdzanYydVAwUEZjcUFoS0poaXVoNWtsRzlvQ1V5ZHRQRzlIZmFXd1hyVnY3ZFZQdVNWMTBjekJ2SEVubUVmblRzQnpoMS1R?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Thu, 17 Dec 2026 20:52:32 GMT"
-      },
-      {
-        "title": "Q&A: How Virginia Tech Helps Students Get a Feel for College Before Senior Year - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdzJlTm5sX0JjNDV6YnppM28ydVhNWW55dkhxOXBjOVhrWndadWxkRGZTZUlqbkpCbldXODlZZjM4VmZFdUZ2RENtYS0ybl9sSE5CMl80cWlYUTN5VlZoc08wYjNoVnd3ZVJ3WEw5UGVkR2s1TXJMRXgtYVN0RUFXYmFkMVprbkxrZHhvX3FmYTF2UWdaS2hyWFV6YUJxWkp4dmVHbWdSVEtWLXRlaEd2dXh0VWhrZnFESzVUVF9uWjVOZUF3TUhnMXZB?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Thu, 17 Dec 2026 16:13:00 GMT"
+        "pubDate": "Fri, 18 Dec 2026 00:49:00 GMT"
       }
     ],
     "local": [
       {
-        "title": "LIONS DAILY: Lions defender embraces unexpected role, finds a home in Detroit - Detroit Lions",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVE5wcHViY0VLUFJYU21WT19sVmxIbjFKU2lLMWNlUmJZZnl0bkVBRkI0VmVINDM5WEd0aTJLY3dkMEtjaVJFRk8yX2tRbC1QeWNad2oyQ2tNVEluVHdiWFFHeDRGekhGRGwyOTBpWnAzOFcxVDB1UjdlT3I0NDM2dWVyRlZfMWRHUFNDT01Gc0xna0pBZmREUy1JTkVqZFFpWnB2SVpOVzA1Q01Fa2c?oc=5",
+        "title": "Deep dive: How Detroit Lions’ injury situation stacks up against other 9 NFC contenders - Detroit Football Network",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zTXM1SjNBSEtvclVwTUsxZ2RVa0R1dWx4TXBoMjJjLXZncWJPN2ZLbWZXQ3Z4Y0ptTS13VXNPOEdQUlhWWGZrZ3lNb2lCSTZ2bmc0QzdjbkpuWUhvNEk4UUJ2dzlmY2tCWUdzUlZfMUVjWm5RLTJr?oc=5",
+        "source": "Detroit Football Network",
+        "pubDate": "Fri, 18 Dec 2026 04:16:26 GMT"
+      },
+      {
+        "title": "Crash closes Michigan Avenue between Denton Road, Ecorse Road in Wayne County - ClickOnDetroit | WDIV Local 4",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOXN4ak5lSEJQUk5jMWRCZTVkMmZYQlQ2NkI0UjlNdDNrU1ZDUW1RUUdBSmp0UW8wa2czTE1PTHRyWUl1aXJ6QnczM1BuaXJtVW82dm9iTjMtU2laQ2N6SEJXNlB5d2RNS09rcTdCY3VNSzNMcFZ5ZHQzbmJTUURaUmJmUHVyRkpRRnR3V3NMTGFwS1JvZWpJUFNyWUlfdlp3ZzRtdlN1dDFZdzZUODlBSmJOS05nbl9VWk1saFlZR040VHdvRE41ckZ3?oc=5",
+        "source": "ClickOnDetroit | WDIV Local 4",
+        "pubDate": "Fri, 18 Dec 2026 02:27:32 GMT"
+      },
+      {
+        "title": "Lions at Vikings practice report: Dec. 17 - Detroit Lions",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd01iVlZfNU0zZFotLW1YdGU0UzJMVkhOMWxGY3QzR1I4QV83eEtsMXFmQzVIdTc5RkQyMTlWdnV5NXQtQjdHNDhpdi0xREpYQ2dLazVJMEFCNHhGeVdhS3ZzQjd3ejdwaGphbUtWYWZ5ZjF6ZjcwV2ltckFGUXBISEsxdlNNdXVnQlQ4VENBMUw5aUtzRVA0ci1B?oc=5",
         "source": "Detroit Lions",
-        "pubDate": "Thu, 17 Dec 2026 15:36:41 GMT"
+        "pubDate": "Thu, 17 Dec 2026 21:26:43 GMT"
+      },
+      {
+        "title": "Michigan's Jake Dickert hopes he's last coach to leave team during season - ESPN",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa1VadW5EUmFTZkNFLUdYTGRQVmg0Y1BXOEJEX0RTQzBhT3hFVUxxQkE3NktkVXRRSElvZlRabC05MjRQNHRtNTFKM2g1eUM1Ukp3MmN6UE93VnpuNzBUTzJabG1TbldLNk56ampPQ0d6NVRUMUktY0QzaDJHVTY2TmE5MGxUcUNqZVlEcURyYUZtcHAyc1FscXdDNV9XV2FoT2RaZGw3UW5WdnFK?oc=5",
+        "source": "ESPN",
+        "pubDate": "Thu, 17 Dec 2026 23:29:00 GMT"
       },
       {
         "title": "Consumers Energy plans to decommission 13 hydroelectric dams after state rejects sale - Michigan Public",
@@ -65,40 +83,22 @@
         "pubDate": "Thu, 17 Dec 2026 21:35:00 GMT"
       },
       {
-        "title": "Detroit Lions Injury Report Reveals New Problem - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHVlZ1U2VERIdExpSi1WcXp2WlluclJ6QjduRDA4ME9DbXJrLWJzaE9jU29DRHNPM1N3ZlF6MEpLTHBzdmI1VzE4VHJIWlpMZFV2ODlpcnNzLTRMRU5CRzZQS3JTYVJ2c0EzUmdHSGRueDZQSlQ4eHVaT3NZX0NUUkVDeEYzSFdfSWhGNHdpYnRHdw?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Thu, 17 Dec 2026 21:27:59 GMT"
+        "title": "Red Wings Start Fast, Finish Off Capitals - Detroit Hockey Now",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tMDZoenZCVlZKVHR6MTJ0cUF1NmFzZVU5YzlRbjg5cVU0NlBoTkRWODNaU1hzY2pmWkFtU3JWRjlxT0lsZUFOTXlZelBEcHVaTmZibUxZZkowM1RZNXpPR1lKZmliaXZQSXpyTU5la3Z5WEJWcF9td0hR?oc=5",
+        "source": "Detroit Hockey Now",
+        "pubDate": "Fri, 18 Dec 2026 02:43:49 GMT"
       },
       {
-        "title": "Sam Montembeault, acquired by the Detroit Red Wings as part of the Dylan Larkin trade, will begin his comeback in the minors See link below ⬇️\n\n📸 Patrick Smith, Getty Images - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTkVQbVhpR2U5Tnp6LWhrWmhGcGtLb2h6Rnc3MGVuc0FpeHZlMTlaUk9pMVBFVWM2czk4dmNHS2dLMVBCYmFUR1VRUF9RTzV6ZVBZUkRNYndpSmFwZTVIQm1VcW5PSFRrQ3A3QlU0VzA1ZkhBbmg2c2I4RWx2V041ZXYwdDdXSGlDSjE5WGdYSU1jbnZZT2dkbnVKNkhkZW53a2Fid3dlVXZDMXRJUTFuSExpeGx1OHpMcG1nUWJFMGE1RWNFQ0p0VmMwWU9yb05FS2MxdjVWeXRLVnBsbkJz?oc=5",
-        "source": "Facebook",
-        "pubDate": "Thu, 17 Dec 2026 20:00:27 GMT"
+        "title": "Michigan football schedule for 2027 - The Detroit News",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTVhtcDQ5dXVhaGx0bmRPN0NBNWcydTZQTEh4dVE4UHlQSzFMNkJMTDFBdUJjSy03cUxCYU80c3BWVTEtbm15Z2FZa200R0JkTHRsMUpSZDBWb2dkTHBsS3RremFHX2xiYkxRODBvRXJ5UGc3YXVHSjJZZmJ2MlZ5VGp2akFURXBvUHhqaURRdjZCdUl5dkhwWkVqM3RKRVJxdjRJV19kY25Mc0VmaUhCSXVfSEtWa2Z3X0hTRmZvUkF1UzlnUXptMU1CZXdTRUcy?oc=5",
+        "source": "The Detroit News",
+        "pubDate": "Fri, 18 Dec 2026 01:02:00 GMT"
       },
       {
-        "title": "Whistleblower lawsuit accuses Detroit Police Chief Todd Bettison of misconduct - CBS News",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTkxdUtTRDN2VnhwQWowYUVtSW1fZ1ZBdnRkdEdicjhsa3JhdHlUZ0p1OVZDYXFkbmRYUm5GWXJKd1NGN0dpRWJYV2tFRmxraEViVXZLRzlPSkFma0p2dVEwZEY0aWhoZVJDbkx5NXNUUnlSQlFJQWFoX3hvSV9Mbm5qampzNGZiNkxOYmRtcmFUV2plcmlUVF9LSFA5eDNwRmdUbA?oc=5",
-        "source": "CBS News",
-        "pubDate": "Thu, 17 Dec 2026 18:29:19 GMT"
-      },
-      {
-        "title": "Consumers Energy plans to decommission 13 dams after Michigan regulators reject sale - WZZM13.com",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZXRaNnZ3OTF5dFVaYXRjeFhEaWhVNlFNbmpuUWpGLUd4aWdnSU9RNUdTT3ptU2dzMlhhNEZoYzcwYVBXNDF2UFlXbTlMb2ZrSmp1ai1YeWxDRDNTb2szMDRBcTdDblVlYWJNVlN3bXF6NUdhd2xYR1MwS1hyTDZicXVJUXZjVjlNdmtueEFKZTZodGwza291R29vSTJ3LXloMFdJM0NJdGt0b1UwRnhZZmV4TG93dVpRSlJZd0Q1ZDFpYXhfanFYRGZ3SUZtQk80M0hPVlRJSEgwNDNBMzd4SVY2SGRMM19nTzlIVDNOUjVZV3kwcjlHYVh4MA?oc=5",
-        "source": "WZZM13.com",
-        "pubDate": "Thu, 17 Dec 2026 21:36:00 GMT"
-      },
-      {
-        "title": "Odds Detroit Lions Beat Minnesota Vikings in Week 15 - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNallvSGxTdmpXRktnUERmUmFvZ0FsRzMyQkFCeVk4NGo0LUtZejhFRzNfdXNRb0VzX3YzTkRrT29jLTJHWFBPMXZrclpWWU1IVmxpc3lNSmZ0UkxrZFNoaExlZlROVkd2NXNkRlpzRWNUNnIwSjJkNjNuTFZuMERUOVc5UzQ1clVvLUpIZ2JtaGpnZw?oc=5",
-        "source": "Sports Illustrated",
-        "pubDate": "Fri, 18 Dec 2026 00:04:13 GMT"
-      },
-      {
-        "title": "Jake Dickert introduction as Michigan football head coach: What he said - Detroit Free Press",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ2QwWU1lalpsYUdlVGduaW9sY2RfdGozTkxlS0FBeVJLd0cyeEIwUi1wMXZTMlRMVFphMHE3alVNUVFYYWVqR09PTF85QkhoRGVyWXo4RnI5Z2FoZU5FVlZXeHJkZ29PeUlvM0VNQTJDeGVxTy1VWkY4aC1fYUVwN0pYdi1QU2dsc0hKdHNPb0lXS3Y2Q0w3WWd0dlRHdkNRemlKcWJsdHV5ZDk2b0k2ZGZfRm1ITXItOE9vWDRZOXdNM1FZMndGcm8tUWt2QXNJZmFsQjJvQnZFUGcxeW9qUndxVQ?oc=5",
-        "source": "Detroit Free Press",
-        "pubDate": "Thu, 17 Dec 2026 21:32:00 GMT"
+        "title": "Michigan denies Consumers’ plan to sell 13 dams to a private equity firm - Bridge Michigan",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzhXTkRabGNpb0JnMXYyand1VjNBTkhUMXU5d0FVU1ROeV8yV0NUZFg4Y1M3a0UwYk9oT0xCdnZiRFBUZzBteTBVaUJWb3MwX0Rtc015S2pYczBYclJsNWF2dGVpMUdJRldKMGIxX3g5X0tGY25nWTZvdEJtbHRDc0w2Umt2RDQwa1dGdkI5OHNGVjA2a205T3VUSFU3Q3pBM2VHQ3lzODRYdDg?oc=5",
+        "source": "Bridge Michigan",
+        "pubDate": "Thu, 17 Dec 2026 20:29:18 GMT"
       }
     ]
   }
