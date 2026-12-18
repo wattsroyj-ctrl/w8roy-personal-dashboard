@@ -211,6 +211,72 @@ footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
  });
  document.getElementById('clearPath').addEventListener('click',()=>{pathLayer.clearLayers();destination=null;document.getElementById('pathInfo').textContent='No destination selected yet.';document.getElementById('mapStatus').textContent='DX path cleared. Click the map to select another destination.';});
  document.getElementById('resetMap').addEventListener('click',()=>map.setView(home,3));
+ 
+  // --- Live APRS station display ---
+  const aprsMarkers = new Map();
+  const aprsStatus = L.control({position:'bottomleft'});
+
+  aprsStatus.onAdd = function(){
+    this._div = L.DomUtil.create('div','notice');
+    this._div.style.background = '#fff';
+    this._div.style.padding = '7px 10px';
+    this._div.innerHTML = 'APRS: Connecting…';
+    return this._div;
+  };
+  aprsStatus.addTo(map);
+
+  const aprsStream = new EventSource(
+    'https://w8roy-aprs-bridge.wattsroyj.workers.dev/stream'
+  );
+
+  aprsStream.addEventListener('status', e => {
+    aprsStatus._div.textContent = 'APRS: Connected · ' +
+      aprsMarkers.size + ' stations';
+  });
+
+  aprsStream.addEventListener('packet', e => {
+    try {
+      const data = JSON.parse(e.data);
+      const packet = data.packet || '';
+      const match = packet.match(
+        /(\d{4}\.\d{2})([NS])[\/\\](\d{5}\.\d{2})([EW])/
+      );
+
+      if (!match) return;
+
+      const lat = (Number(match[1].slice(0,2)) +
+        Number(match[1].slice(2)) / 60) *
+        (match[2] === 'S' ? -1 : 1);
+
+      const lon = (Number(match[3].slice(0,3)) +
+        Number(match[3].slice(3)) / 60) *
+        (match[4] === 'W' ? -1 : 1);
+
+      const callsign = packet.split('>')[0];
+      if (!callsign) return;
+
+      if (aprsMarkers.has(callsign)) {
+        aprsMarkers.get(callsign).setLatLng([lat,lon]);
+      } else {
+        const marker = L.marker([lat,lon]).addTo(map);
+        marker.bindPopup('<strong>' + callsign +
+          '</strong><br>Live APRS station');
+        aprsMarkers.set(callsign,marker);
+      }
+
+      aprsStatus._div.textContent =
+        'APRS: Connected · ' + aprsMarkers.size + ' stations';
+
+    } catch(err) {
+      console.error('APRS packet:',err);
+    }
+  });
+
+  aprsStream.onerror = () => {
+    aprsStatus._div.textContent = 'APRS: Reconnecting…';
+  };
+  // --- End APRS display ---
+
  setTimeout(()=>map.invalidateSize(),250);
 })();
 </script>
