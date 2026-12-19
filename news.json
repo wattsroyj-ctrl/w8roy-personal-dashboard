@@ -1,12 +1,36 @@
 {
-  "updated": "2026-12-19T01:05:34.530336+00:00",
+  "updated": "2026-12-19T06:16:48.909247+00:00",
   "feeds": {
     "world": [
+      {
+        "title": "Made in America on 'World News Tonight with David Muir' is back for 15th year - ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSVk4TDlMOVYtdlpOcE44LTFoY1FSV1pUVFpFMm9QRUZ5d0RVaV9zVXJ5SXZZTFJpbUNhMzE1d1ZBbGpjcG1tWE1RTzBRS0F1XzB0ak85d3pwN1JBTU9EWU04bW9QZjBPbkNNQTU4WWdvM2ZVWnVEMDY5ZkstLWZORXNDQVNmdFQwaDVrMy1BblRIZTjSAZgBQVVfeXFMTUFhbnI5Mk9RM0tPM242NzFOTlhtMXJDRHhKTnIybFNWYjVZWWxuODRDUmxKVDhMNzFRU0xIVFdpV2hkY3BNMlpaYmRMOU9FVEhNXzV2U19zWVFEYmUzdjZaUEVsWHg2OFJLVkRlMm9tRFo3a3ZXYTYyLXZhNlQzdndhM1hXckJFdHZFR3VvSnk1Y0ZCenVOY3Y?oc=5",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "pubDate": "Sat, 19 Dec 2026 03:06:49 GMT"
+      },
+      {
+        "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVFZ1dGdadEsxeUt5T2p2WlJTcUl0WnNOT1F6X3l2VTZxSDBXN1JaZlpVTUhBZmtVekdUTjRuNW5GWElQbDZmX2Jjb2VEM3hWM3ZoZDhSMzJiNjh0Unl0MGpXM3doMHlHd3VzVW5wSElwdVBySE5qZDZPaXpNS3FuS1NYeGdyN1No?oc=5",
+        "source": "The Guardian",
+        "pubDate": "Sat, 19 Dec 2026 00:44:00 GMT"
+      },
       {
         "title": "Trump Says He Wants Fed's Cook Out, as Hassett Prepares Report - U.S. News & World Report",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0dUbXZnOFNjZmR4RVVIeEVYb3dOc25PUW9zOWZuTlJ1UXFaYWJjUFlqWkFlQWEzY0ZqZWVDd1RDNGFzQ1RNZ1d1OEhVSm5vclhJc01tekhrX3BoS1pEb3FZdnRuZmlmVW52eUZ6blRFaGEtLTg2ejQzY3FHQTRiejMzdlVEaGNZR0YxRjRpeTUwR0dETXlFM1lPdXNUcjAwM2tFRnlyd25FRTA4WEZYVkdvZFVtNjNiTVJ3VC1Vaw?oc=5",
         "source": "U.S. News & World Report",
         "pubDate": "Fri, 18 Dec 2026 21:39:17 GMT"
+      },
+      {
+        "title": "US Gasoline Prices Tumble for Sixth Straight Week - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWXl2cVQ3MXFsOXJ5Sjhac0hCMHBFSE8zYVdTWTkyTHd5MlhTdE1WaFpuS3VyREdkSW51OUNwaFhPZ3B6cEZrTUhIRW4tSjBpY2VoeXhfMjlSZFBKVWszdDhfYlJFTDE1ZmpfVjJQc2lZNnVWZjQySXZyeS1GcmlPMF9QanRqRkU?oc=5",
+        "source": "EnergyNow.com",
+        "pubDate": "Fri, 18 Dec 2026 22:08:02 GMT"
+      },
+      {
+        "title": "'Unacceptable': Brown Calls Out New York's Starting 5 After Knicks Lose to Washington Again - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU2h1dl9YWDFIVFhOTmZ5ekRrSkRjVHhGdHpWTklwTnRGNjhlUmJIZ3FPMG43SnF6NWptNThWd2VQbnhxUkxxNVo4MXRGWkJkVUdzWVZJX1M5eU8tOXpHZzdiMWgzQ25BNVVVRE9UMElhV0REQUJBNFU5RHRjajF3M2NVX1NsbUZSUWZTSTNjdk0zdnJTTTRMTXdlN2RCLWwtQ2p4bGllZ19QMG9mQVY3a09YRkp1UTVpaTN3a3pOYndRNnNBZVlTYnJXOGlzbTEzcHlrWnByY1RCZw?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Sat, 19 Dec 2026 04:10:00 GMT"
       },
       {
         "title": "US brands nihilist Manic Murder Cult as foreign terrorist organization - The Guardian",
@@ -15,66 +39,24 @@
         "pubDate": "Fri, 18 Dec 2026 19:17:00 GMT"
       },
       {
-        "title": "Local 10 World News @6:30 PM - WPLG Local 10",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONXdjVU1PVG9oaXNJUjFETGlXT2FtN3pLWWtxd3RzMDk4MGtXU0V4RDNJN0hrelgwYWw3NjZuNlFQNE1Bek1FN1owRTdFdG05d0p1U25lNmtObkRrRHlPcEYzTy1pcUhPTnA0ZmJDY3psaHJvc1JQWWVMR0M4cGNRNWZsQm1Udw?oc=5",
-        "source": "WPLG Local 10",
-        "pubDate": "Sat, 19 Dec 2026 00:17:07 GMT"
+        "title": "Trump Says Bessent, Lutnick 'Straightened Out' China Chip Export Dispute - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcWRXQ01NaV9WT01ORGxsMnc0WFpKNWZ3RG15amt1Vkg0M01kU0ViZjNLUVpoWThRNTIyVlVvdTQ0c3JPNFRRdVFPel81RGxqRjZtS25kZHNYTk1JWnhSaDdvUkkwOXRWY0F6NFpGbjBMRmZTMVo2VktzTzU2YmJNV2NNbndVblU5ZG9TZElQTzd3dkNiVjkxVGlvRUh5cmxFLXJKYzdEVnk4cXBsMWJnRUplMXFTUXdGNFZkTw?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Sat, 19 Dec 2026 00:35:26 GMT"
       },
       {
-        "title": "Court Deals Trump Setback in Effort to Ban Foreign Students at Harvard - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORmVxSnBfTVVnUUZGUXdEMmJpMnM4QlNMRkNDTkdvU1ZOTmp1OG9WQUxsai00QW00ZzFRRkFId2VEY0prZVlkbTh3WFMweHVtekM0QTU0ZlBVQnJPdFVZZXRYcFVBYkc4Uks0QkFDYWhnWHZmUGU5c2FkR0dhY2xqeTVoNjNiX3cxMGxVdTVYTmZDUzRKLWdCMG5ZSjFWVzhjQnNrYmgzYTU0NUhnSE5WeFE1MnZ2Tjc5Vjd6MmN3?oc=5",
+        "title": "FAA Officials Privately Push for AI to Take Some Air Traffic Control Duties, NYT Reports - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZGFORGN1V3JwdnRFLUFtLWJMVVBXZF9tRmZTZFpka2NOM2RkZHB6aWwyZ1FGR1BYaGhodTdUSjNsdmNVaFFPNjhMZ2hBYkR0d3g1ZFZrUzNJZUE0eTFETlFVNFhYV0MtVTRxa2lvejFLSm9fNk5LVVFCNHNBX19yYl9ubng3dHNCSnF0T1BiMEl4NmtEUE5lcEptNjk1VWYwN0RiWVloRFFNQlUtUkF5N21WSGxGeWhMV08xanNuNGZvLTZENnZXMWlOSUFSZHRUemRVazVoN2Nrc0Ry?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Fri, 18 Dec 2026 22:29:00 GMT"
-      },
-      {
-        "title": "Soccer-US Lawmakers Press FIFA for Details on Netflix World Cup Deal - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVRKcnFmVXFkM0xmX2JRSUxKWVZWS1pRR2lKQk4yZjRGWTFyVDF5TmdIM3RxVktQeW54NC1zYzJVSDc2VVozTm9DUk9HRGUxUEtLMktHbm9YbzhYVEtCYWkxX3FldVV5UDJwaVdQN2ZCSVNNZTNQVEcyLXJibmR0Uk1PbGFqV1pUeUtoZlpMUDk0YWtNaUItWXRhVTVhM3dwcUtvdjJDT04zazA1Q0pUUEVhT1lVaVh3V2djYURoVUdUVTQ?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Fri, 18 Dec 2026 19:54:00 GMT"
-      },
-      {
-        "title": "Trump’s Latest File Dump Resurfaces a Paranormal Number of UFO Sightings in 1952 - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmxUWmMxdUNBZHFmU01HVnNfb1NPdUJ2c3U1ZFBKSi1LNVVfUUgwS3JGY1JrZ3BfazUzd0NZQ3R5Y1dQRkZJVTJKaU9jajdSX1VnckQwRXlDQVdDdnlSWnQ4Y1dsZGtZMWI0R0IwYjgxTXhoZzNBOXBiQUQzcmpmWmhxQ3I2TU1BRUhrQl9JTW5EUnd6WnFTZWR1YmtSb1hkbUdLdXBaQkI5dw?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Fri, 18 Dec 2026 22:41:00 GMT"
-      },
-      {
-        "title": "US Soldier Convicted of Wire Fraud Over Polymarket Bets on Maduro's Ouster - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWGU1QnRxSm1JMU1CSTdhOU42dDlVaU5COUNkNFNuOGc2R2ktQ1ktQmlfcXVvYmIyUW9yeGlKYmNtZFJDS2hKTnlfbEdUcUJQX0lrWHJmclVXc3h4aU05WjgzQ3dJUl9qdDRuRzhwaHhaTnhTUHNEaEVYdHZQU2lBOF95Q3hFOWhlWWVXV2FZSDVvbVphOG9GNDdweDZQN0JqcGQ5UE9zbVY1TFBTbXRkZ3U2Z25KcmtodEJnTGVqYktmODQ?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Sat, 19 Dec 2026 00:00:00 GMT"
-      },
-      {
-        "title": "Wallet Woes and Political Priorities: The Week in Review | U.S. News Decision Points | U.S. News - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT3FHUDRVX3VpQXdwekhidHVnSnFLVkd6WGg2QjF3XzYxRHpqWWlpR0JMX0VIU3Job0d1QXpXX1dTNVFfS0J4X2J6MTdrYjNRcXB1a2lGZ3F6WUg1YndKVDlfOE84UEl4aVlveV9mLXFOYW5obUN1WDlQZmpiNEdUVG85RUtyQXg2ZUtMRXpFUEt2bHZjWV84MklrazBpMzBqOXZyRjdrakRZWGlTVlc2V3VZbDgyY3lnbDNPZzdJa0pZZGt2Y0FN?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Fri, 18 Dec 2026 21:07:52 GMT"
+        "pubDate": "Sat, 19 Dec 2026 03:42:00 GMT"
       }
     ],
     "local": [
       {
-        "title": "Michigan AG report identifies 156 clergy accused of sexual abuse in Archdiocese of Detroit - WXYZ Channel 7",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFJIWGdqN2VzSk0zQjFXUlg4Q1F0cEo3dFRlMUVSTG5rNVhVTmJVd0ZuS0NIOE1TTFhkdWdWMVBZdnZXNGF3aXpoOTBtWmRLa0duRFVBMS1Mb3JUNFJhRXBJLTZWOVhZVFlaWnVLajdvd3pJdWgtMEJERVlQY2VzLVo1aGFTNnZwSGJ3X0NiZzdZOG5TQmI1c09YTlY3UE5nMTRPa1U2Nzh5dWpSaEFRdEJJcHNYdTQ?oc=5",
-        "source": "WXYZ Channel 7",
-        "pubDate": "Fri, 18 Dec 2026 22:32:02 GMT"
-      },
-      {
-        "title": "LIONS DAILY: Bobby Wagner has 'been tremendous' in short time with Lions - Detroit Lions",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDdFR3R4NzJmMTAyME5VX21PLXNaOUdnZDNOdERTVWxpRkFGVzh2WlQ5TVpSVy0wV0J1RkZYQ1JqV2MzZU9MMTdVck9MTGRCc2plUjJ0OVkwa1ZEZjREejVBQkV6X3NRQkVrb3BKVTdwcDJtTWtGbEVDSjd5MzFPeHJ6Q29Qb05tS3FaWFJaSmZCZVVkMEtxckdnZndKRmw3THlNaFB3?oc=5",
-        "source": "Detroit Lions",
-        "pubDate": "Fri, 18 Dec 2026 16:31:47 GMT"
-      },
-      {
-        "title": "Cardale Jones melts down over Michigan football hiring Jake Dickert - Wolverines Wire",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbzliZHBsNDFyMWlqRkFWYjA2eDhINGFKVm9DWXpUQ1VYc2xYQXc0LTJ0eWVXUXU3bzVmWS1obzVJMkFTYUcyZjRIRFBQYnBUVHZkMi1MUk12bC14WVdUZjJoS3B0aGtvSFBpZGZNQTlGdzRwREEtNTNsQ1hEYzZXMGVkQVo5Mi1DdlJOSTlFNXdLUi1VV1VuZV9pTzlLYjhyblZpWENKWklweGhrT0V1c1l1UHNueUJjSDhJZ000RU9DZWhERWJtNTl6SjAxVnpKaTg5b0VjM0E0cjJtblpIcEtvZExyYXg4RDB6aGRNeFhNTElZd3M4TE01S1BxLTQ?oc=5",
-        "source": "Wolverines Wire",
-        "pubDate": "Fri, 18 Dec 2026 21:34:00 GMT"
-      },
-      {
-        "title": "Detroit Lions rule out 7 players, including both backup RBs - MLive.com",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUUw5c1NWWTJGTFR2dTVQbkV3SUtEcVNyYkNnSU1XWVhxc1dJMmhSeFM0WFdVZWtzbl9XdkItYnJiQ0pCUDRXNi1lLVAwbm1rcnVraXZHZG41SVFmMmdmYjAxOGFERXFBTjNxLUJkelN5VWEwaDRCLW9XRDVUZDhpYkM1SEpYT1VLaGlzb0VIRzF5dzFIM2dSMVB0c20ySE16?oc=5",
-        "source": "MLive.com",
-        "pubDate": "Fri, 18 Dec 2026 20:58:00 GMT"
+        "title": "No. 4 Michigan State Plays Gonzaga on Saturday in the Acrisure Classic in Palm Springs - Michigan State University Athletics",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdXJDdGRGY0Zuc1Q4X0E3ZllMU1dZTFBmS1hUMWtwd2Z2dkpodmd3NXdiRkZWTVBmX2RPWWhsTHJsWnZPTlVEOFUxQjMtODFsRkM5TkJJODI4TnBnX3hnbkVOVVZfb2JNWUx5MDMxRTVSOVY3U01UWkEyNFJOV1hHczFOV2dQRUtfNmxDMHcwdUFvUHJBbWE0dy0zREw2amJfSV9LanNTVDdyUU9TWWtWUFQ5VkhQYUM2WXRnX2ZYeW5fT1QxR01HRktkOE5wb1kxRVF3R0VHU1Y?oc=5",
+        "source": "Michigan State University Athletics",
+        "pubDate": "Sat, 19 Dec 2026 00:20:06 GMT"
       },
       {
         "title": "Detroit Lions Biggest Achilles Heel to Worry About - Sports Illustrated",
@@ -83,22 +65,40 @@
         "pubDate": "Fri, 18 Dec 2026 23:52:13 GMT"
       },
       {
+        "title": "LIONS DAILY: Bobby Wagner has 'been tremendous' in short time with Lions - Detroit Lions",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDdFR3R4NzJmMTAyME5VX21PLXNaOUdnZDNOdERTVWxpRkFGVzh2WlQ5TVpSVy0wV0J1RkZYQ1JqV2MzZU9MMTdVck9MTGRCc2plUjJ0OVkwa1ZEZjREejVBQkV6X3NRQkVrb3BKVTdwcDJtTWtGbEVDSjd5MzFPeHJ6Q29Qb05tS3FaWFJaSmZCZVVkMEtxckdnZndKRmw3THlNaFB3?oc=5",
+        "source": "Detroit Lions",
+        "pubDate": "Fri, 18 Dec 2026 16:31:47 GMT"
+      },
+      {
+        "title": "PREVIEW: Detroit finishes Fathers and Mentors trip in Philadelphia, can push point streak to five straight on Friday - NHL.com",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbzBjdHpXckFGd0xFdUxUY2lqRU1Ba0N2MWRxRmZlSTRwdk9FcUYtT2lCNnBQYko2STAyWE5BSUdHWS1ldnZIRmZJZ2JIQl9uOHdPcXJiS0t2eFRBNlBuU0l6YnlzOUF1NW9ubWRIOG90azVqa1dVQ3dickIwZGtUR2czQkk4ejRRZHlWSFFNVTdMeUNOSElJX0ZNd0Yyc2JZQ0p6a3RTdFl5U1VWd1hzX0xtMFp4WmlHY2otOUp4SFZTdmVOckZoQjRnaUN0Rl9NY2NnZWVSYkdqb3ZlaURzV2FR?oc=5",
+        "source": "NHL.com",
+        "pubDate": "Sat, 19 Dec 2026 02:55:54 GMT"
+      },
+      {
+        "title": "Jake Dickert adds an 'incredible talent evaluator' to Michigan football staff - GBMWolverine",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTk5vb29IMG9yVUpURHU2QXpGT1ZvZ29RenQxQjNXMHFaN2xHU19MZ0FteUQ3c2tWcUpVWjRuQS1tZVdWWGg2QjhUR25wSUpPZWFNcUtFSTFKMFBRMWZOdFNFWmxRM2o4Z0VxQjlzenA0aXBrOUtUZEVYNnJTbHJYVDhaUm5vV0ozNzlwUmw5UE9jRHN2NDNfcm4yMWRmRWgzYUE?oc=5",
+        "source": "GBMWolverine",
+        "pubDate": "Sat, 19 Dec 2026 00:51:00 GMT"
+      },
+      {
+        "title": "Michigan AG report identifies 156 clergy accused of sexual abuse in Archdiocese of Detroit - WXYZ Channel 7",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFJIWGdqN2VzSk0zQjFXUlg4Q1F0cEo3dFRlMUVSTG5rNVhVTmJVd0ZuS0NIOE1TTFhkdWdWMVBZdnZXNGF3aXpoOTBtWmRLa0duRFVBMS1Mb3JUNFJhRXBJLTZWOVhZVFlaWnVLajdvd3pJdWgtMEJERVlQY2VzLVo1aGFTNnZwSGJ3X0NiZzdZOG5TQmI1c09YTlY3UE5nMTRPa1U2Nzh5dWpSaEFRdEJJcHNYdTQ?oc=5",
+        "source": "WXYZ Channel 7",
+        "pubDate": "Fri, 18 Dec 2026 19:32:00 GMT"
+      },
+      {
+        "title": "Lions’ Chuck Clark Saga Takes New Twist As JC Latham Breaks Silence - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanZfZTVEdVVaOHJZelFQZGdfR2piZlhobndWdEhzMmhBcDZqSUwxaE9IblRkSGNuTXBYcTBvRkNIVzdmcGZSQTB5M3NfY0NIcTY4QVN4UDFNU1dzY1pwMXVNTEZvejdnZTliWDFtRjFIVTAxemhvblQyNC1SQ0t1c2x3MkZEV2lQ?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Sat, 19 Dec 2026 02:17:00 GMT"
+      },
+      {
         "title": "Archdiocese of Detroit responds to AG’s final report on alleged sexual abuse - ClickOnDetroit | WDIV Local 4",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVXd5TUFWRUx3UUMzbHlBWmlMODNDaUEwMzlkSk9Qc05GSjZzMnJncUpuaTZ1TEdmOE41UFdTMHZHRHZnOVdBbzJLWkVadHAxM3dSYUJRbnRiZnlIcGZqclZFN2lMLTdtc19hMkdLckJ0eG1RYlNiTXZPUWNnTklHSDJXMnNLWS0xMmNGRWZuVFdLVkZBU2Q5dWNINU9pNENKdTB0ZGFETmx3ZXlGdHVJb2Z6SVNXUENqWlpoVnZ1SE1SZlFKRWNsUA?oc=5",
         "source": "ClickOnDetroit | WDIV Local 4",
         "pubDate": "Fri, 18 Dec 2026 17:13:39 GMT"
-      },
-      {
-        "title": "Paige Shiver files suit against Sherrone Moore, Michigan in state court - ESPN",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUURkSFAxaWhyOXRRNVEyQkxLTFF0dVdzVXU2NlhKcXQ4ZnZSbVZuTUhCSzRmSEdxemgyM3U1TTltTHZGNVFOaFVKZzVmOWI1X1lSUE1VQlplSmxzanVVZHhMUFpRcWtBem9WNkxKdUw5Sl90ZlJBN1JiNW9LRTlOSXJuQVBwR3J5QnRkeXh1YmotZmMybFJoVWd2RWFEWHZRdGZHcHhIUnUxNG5JZmJZLUtmQ0Q?oc=5",
-        "source": "ESPN",
-        "pubDate": "Fri, 18 Dec 2026 17:51:00 GMT"
-      },
-      {
-        "title": "Nessel releases report into clergy abuse in Detroit archdiocese, concluding 8-year investigation - Michigan Advance",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOckRZeXU5TUdlRk5vbjZBNzBwM0FuaWIyQzlKZ3FmQ0RxZ3E0a2J4N2JIbDFXbmFQVVRWNlY5bHB2YlI0VWFLOGg0UmVPM1JReGtTbWNZX2Nfc0FfUlRHN1BSN3BRR09wUGJyUml6TDA3RVhXVDQ1Wld1b2hXRHE0cXQ3NGtGaVR1d2k2YVU2aTZNOUwyNU9BbkZqRk11VW9xRzExc29nUDlmajNicUdaSUZtZktnd1NHU2l2bUYwbGVOSWVnVDhKQl81SzZ1YXFO?oc=5",
-        "source": "Michigan Advance",
-        "pubDate": "Fri, 18 Dec 2026 21:45:41 GMT"
       }
     ]
   }
