@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102344">
+<title>W8ROY Radio Map | Amateur Radio Operations Center</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--navy:#102344;--blue:#1557c0;--gold:#f2b544;--ink:#102344;--muted:#526783;--line:#cbd8e9;--panel:#fff;--bg:#e4ebf5}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#e9eff8,#dce6f3);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(105deg,#081a36,#174fa4);color:#fff;border-bottom:4px solid var(--gold);padding:17px clamp(14px,3vw,30px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(21px,3vw,29px);margin:0}.tagline{margin:3px 0 0;color:#c7d5eb;font-size:13px}
+.back{color:#fff;text-decoration:none;border:1px solid #8eafe8;border-radius:9px;padding:8px 11px;font-weight:650}
+main{max-width:1500px;margin:0 auto;padding:18px clamp(12px,2vw,24px) 36px}
+.layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(280px,.8fr);gap:16px}
+.card{background:#fff;border:1px solid #c5d5eb;border-radius:15px;box-shadow:0 8px 24px rgba(12,38,80,.12);padding:16px;margin-bottom:16px;min-width:0}
+.card-head{margin:-16px -16px 13px;padding:11px 15px;border-radius:14px 14px 8px 8px;background:linear-gradient(100deg,#12366d,#1c58ad);border-bottom:3px solid var(--gold);display:flex;align-items:center;justify-content:space-between;gap:10px}
+h2{color:#fff;font-size:16px;margin:0}.pill{background:#f8e7b9;color:#654500;border-radius:99px;padding:4px 9px;font-size:11px;font-weight:800}
+#map{height:610px;width:100%;border:1px solid #cbd8e9;border-radius:10px;z-index:1}
+.controls{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0 14px}
+button,.chip{border:1px solid #b9cbe5;background:#edf3ff;color:#173d78;border-radius:8px;padding:7px 10px;font:600 13px system-ui;cursor:pointer}
+button.active{background:#174fa4;color:#fff;border-color:#174fa4}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f2b544;outline-offset:2px}
+label{display:flex;align-items:center;gap:7px;margin:9px 0;color:#314d70;font-size:14px}
+input[type=checkbox]{accent-color:#1557c0}
+input[type=text],input[type=number]{width:100%;padding:9px;border:1px solid #c5d5eb;border-radius:8px;font:14px system-ui}
+.small{font-size:12px;color:var(--muted)}.notice{background:#f0f4fa;border-left:4px solid #2b67bd;border-radius:8px;padding:10px 12px;color:#405775;font-size:13px}
+.row{display:flex;gap:8px;align-items:end}.row>div{flex:1;min-width:0}
+.status{font-size:12px;color:#526783;margin-top:8px}
+.propagation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.metric{background:#f0f4fa;border:1px solid #d5e0ef;border-radius:9px;padding:8px}
+.metric strong{display:block;font-size:19px;color:#12366d}
+.metric span{font-size:11px;color:#526783}
+.band-table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+.band-table th,.band-table td{padding:6px 4px;border-bottom:1px solid #e0e7f1;text-align:left}
+.rating{font-weight:700}.rating.good{color:#16713a}.rating.fair{color:#946000}.rating.poor{color:#a12b2b}
+.propagation-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.propagation-head button{padding:5px 8px;font-size:11px}
+.feed-indicator{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;color:#16713a}
+.feed-dot{width:8px;height:8px;border-radius:50%;background:#20a45a;display:inline-block}
+.feed-indicator.stale{color:#946000}.feed-indicator.stale .feed-dot{background:#d69a22}
+.change-note{font-size:11px;font-weight:700;color:#946000;margin-top:5px;min-height:16px}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:12px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}#map{height:480px}}
+@media(max-width:560px){#map{height:390px}.row{flex-direction:column;align-items:stretch}}
+</style>
+</head>
+<body>
+<header>
+ <div><h1>📡 W8ROY Amateur Radio Map</h1><p class="tagline">Stage 1 · Map, band and mode controls · Southeast Michigan</p></div>
+ <a class="back" href="./operations-center.html">← Operations Center</a>
+</header>
+<main>
+ <div class="layout">
+  <section class="card">
+   <div class="card-head"><h2>🌎 Interactive world map</h2><span class="pill">OpenStreetMap</span></div>
+   <div class="small">Select a band and operating mode, then click the map to set a temporary DX destination.</div>
+   <div class="controls" id="bands" aria-label="Amateur radio bands">
+    <button class="active" data-band="160m">160m</button><button data-band="80m">80m</button><button data-band="60m">60m</button><button data-band="40m">40m</button><button data-band="30m">30m</button><button data-band="20m">20m</button><button data-band="17m">17m</button><button data-band="15m">15m</button><button data-band="12m">12m</button><button data-band="10m">10m</button><button data-band="6m">6m</button>
+   </div>
+   <div class="controls" id="modes" aria-label="Operating modes">
+    <button class="active" data-mode="Phone">Phone</button><button data-mode="CW">CW</button><button data-mode="Digital">Digital</button>
+   </div>
+   <div id="map" role="application" aria-label="Interactive world map"></div>
+   <p class="status" id="mapStatus">Map centered on Southeast Michigan. Click anywhere on the map to draw a temporary path from the W8ROY home-area marker.</p>
+  </section>
+  <aside>
+   <section class="card" id="propagationCard">
+    <div class="card-head"><div class="propagation-head"><h2>☀️ Live propagation</h2><button id="refreshPropagation" type="button">Refresh</button></div></div>
+    <div id="propagationStatus" class="small" aria-live="polite"><span class="feed-indicator"><span class="feed-dot"></span>Connecting to live feed</span></div>
+    <div id="propagationChange" class="change-note" aria-live="polite"></div>
+    <div class="propagation-grid">
+     <div class="metric"><span>Solar Flux (SFI)</span><strong id="pSfi">—</strong></div>
+     <div class="metric"><span>Sunspots</span><strong id="pSunspots">—</strong></div>
+     <div class="metric"><span>A-index</span><strong id="pAindex">—</strong></div>
+     <div class="metric"><span>K-index / Kp</span><strong id="pKindex">—</strong></div>
+     <div class="metric"><span>X-ray</span><strong id="pXray">—</strong></div>
+     <div class="metric"><span>Solar wind</span><strong id="pWind">—</strong><span>km/s</span></div>
+     <div class="metric"><span>IMF Bz</span><strong id="pBz">—</strong><span>nT</span></div>
+     <div class="metric"><span>Geomagnetic field</span><strong id="pGeomag">—</strong></div>
+    </div>
+    <strong>Estimated band conditions</strong>
+    <table class="band-table"><thead><tr><th>Band</th><th>Day</th><th>Night</th></tr></thead><tbody id="propagationBands"><tr><td colspan="3">Waiting for feed…</td></tr></tbody></table>
+    <p class="small" id="propagationUpdated">Feed timestamp: —</p>
+    <p class="small">Band ratings are broad estimates, not a prediction for your exact station or path. Data: NOAA SWPC via <a href="https://www.mapforham.com/hf-propagation/" target="_blank" rel="noopener">Map For HAM</a>. Feed checked at most every five minutes.</p>
+   </section>
+   <section class="card">
+    <div class="card-head"><h2>🌗 Map layers</h2></div>
+    <label><input type="checkbox" id="grayline"> Show day/night (grayline) overlay</label>
+    <label><input type="checkbox" id="grid"> Show latitude/longitude grid</label>
+    <p class="small">The day/night overlay is an approximate solar terminator and is for situational awareness, not propagation prediction.</p>
+   </section>
+   <section class="card">
+    <div class="card-head"><h2>📍 DX path</h2></div>
+    <p class="small">The map starts from the W8ROY home-area reference point in Livonia, Michigan. Click a destination on the map to draw a path. This is a planning aid, not a live DX spot.</p>
+    <div class="notice" id="pathInfo">No destination selected yet.</div>
+    <div class="controls"><button id="clearPath">Clear DX path</button><button id="resetMap">Reset map view</button></div>
+   </section>
+   <section class="card">
+    <div class="card-head"><h2>📻 Operating selection</h2></div>
+    <p><strong>Band:</strong> <span id="selectedBand">160m</span></p>
+    <p><strong>Mode:</strong> <span id="selectedMode">Phone</span></p>
+    <p class="small">These controls organize the map workspace. Live propagation, DX spots, APRS stations and radio telemetry are not connected in this first stage.</p>
+   </section>
+  </aside>
+ </div>
+ <footer>W8ROY Amateur Radio Operations Center · Map tiles © OpenStreetMap contributors · Map services require an internet connection.</footer>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<!-- Day/night shading will use an internal calculation; no external overlay library required. -->
+<script>
+(function(){
+ const home=[42.3684,-83.3527]; // Livonia, Michigan area reference
+ const map=L.map('map',{worldCopyJump:true}).setView(home,3);
+ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+ const homeMarker=L.marker(home).addTo(map).bindPopup('<strong>W8ROY</strong><br>Livonia, Michigan (home-area reference)');
+ const pathLayer=L.layerGroup().addTo(map);
+ let destination=null, terminator=null, gridLayer=null, band='160m', mode='Phone';
+ const solarFeed='https://www.mapforham.com/hf-propagation/data/solar.json';
+ const ratingClass=v=>String(v||'').toLowerCase();
+ function showValue(id,value){document.getElementById(id).textContent=(value===null||value===undefined||value==='')?'—':value;}
+ let previousPropagation=null;
+ function renderPropagation(d){
+  const key=['solar_flux','sunspots','a_index','k_index','kp','xray_class','solar_wind_speed','bz','geomagnetic_field'];
+  const current=key.map(k=>String(d[k]??'')).join('|');
+  const changed=previousPropagation!==null&&current!==previousPropagation;
+  previousPropagation=current;
+  showValue('pSfi',d.solar_flux);showValue('pSunspots',d.sunspots);showValue('pAindex',d.a_index);
+  showValue('pKindex',(d.k_index??'—')+' / '+(d.kp??'—'));showValue('pXray',d.xray_class);
+  showValue('pWind',d.solar_wind_speed);showValue('pBz',d.bz);showValue('pGeomag',d.geomagnetic_field);
+  const rows=Array.isArray(d.bands_detail)?d.bands_detail:[];
+  const tbody=document.getElementById('propagationBands');tbody.replaceChildren();
+  if(rows.length){
+   rows.forEach(x=>{
+    const tr=document.createElement('tr');
+    const bandCell=document.createElement('td');bandCell.textContent=Number(x.band_m)+'m';tr.appendChild(bandCell);
+    ['day','night'].forEach(period=>{
+     const td=document.createElement('td');const rating=String(x[period]||'—');
+     td.textContent=rating;td.className='rating '+ratingClass(rating);tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+   });
+  }else{
+   const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=3;td.textContent='Band details unavailable.';tr.appendChild(td);tbody.appendChild(tr);
+  }
+  const updated=d.updated?new Date(d.updated):null;
+  document.getElementById('propagationUpdated').textContent='Feed data timestamp: '+(updated&&!isNaN(updated)?updated.toLocaleString()+' (local time)':'not supplied')+' · Retrieved: '+new Date().toLocaleTimeString();
+  document.getElementById('propagationStatus').textContent='● Live feed connected · '+(d.geomagnetic_field||'Conditions unavailable');
+  document.getElementById('propagationChange').textContent=changed?'Conditions changed since the previous check.':'No change detected since the previous check.';
+ }
+ async function loadPropagation(){
+  const status=document.getElementById('propagationStatus');
+  status.textContent='Checking live propagation feed…';
+  try{
+   const response=await fetch(solarFeed+'?t='+Date.now(),{cache:'no-store'});
+   if(!response.ok)throw new Error('HTTP '+response.status);
+   const data=await response.json();
+   if(typeof data.solar_flux==='undefined'||!Array.isArray(data.bands_detail))throw new Error('Unexpected feed format');
+   renderPropagation(data);
+  }catch(err){
+   status.textContent='Could not update live data. Check your connection; the feed may be temporarily unavailable.';
+   console.error('Propagation feed:',err);
+  }
+ }
+ document.getElementById('refreshPropagation').addEventListener('click',loadPropagation);
+ loadPropagation();
+ setInterval(loadPropagation,300000);
+ function miles(a,b){const R=3958.8,toRad=x=>x*Math.PI/180;const dLat=toRad(b[0]-a[0]),dLon=toRad(b[1]-a[1]);const q=Math.sin(dLat/2)**2+Math.cos(toRad(a[0]))*Math.cos(toRad(b[0]))*Math.sin(dLon/2)**2;return 2*R*Math.asin(Math.sqrt(q));}
+ function updatePath(latlng){
+  destination=latlng;pathLayer.clearLayers();
+  const line=L.polyline([home,latlng],{color:'#d52f36',weight:3,dashArray:'8 7'}).addTo(pathLayer);
+  L.marker(latlng).addTo(pathLayer).bindPopup('Selected DX destination<br>'+latlng.lat.toFixed(3)+', '+latlng.lng.toFixed(3)).openPopup();
+  const distance=miles(home,[latlng.lat,latlng.lng]);
+  document.getElementById('pathInfo').textContent='Destination: '+latlng.lat.toFixed(3)+'°, '+latlng.lng.toFixed(3)+'° · Approx. '+Math.round(distance).toLocaleString()+' miles from the W8ROY home-area marker.';
+  document.getElementById('mapStatus').textContent='Temporary DX planning path displayed. This is not a live contact or spot.';
+ }
+ map.on('click',e=>updatePath(e.latlng));
+ document.querySelectorAll('#bands button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#bands button').forEach(x=>x.classList.remove('active'));b.classList.add('active');band=b.dataset.band;document.getElementById('selectedBand').textContent=band;
+ }));
+ document.querySelectorAll('#modes button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#modes button').forEach(x=>x.classList.remove('active'));b.classList.add('active');mode=b.dataset.mode;document.getElementById('selectedMode').textContent=mode;
+ }));
+ function solarDeclination(date){
+  const day=(Date.UTC(date.getUTCFullYear(),date.getUTCMonth(),date.getUTCDate())-Date.UTC(date.getUTCFullYear(),0,0))/86400000;
+  return 23.44*Math.sin(2*Math.PI*(284+day)/365.2422)*Math.PI/180;
+ }
+ function drawDayNight(){
+  if(terminator){map.removeLayer(terminator);terminator=null;}
+  const now=new Date(), decl=solarDeclination(now);
+  const subLon=((now.getUTCHours()+now.getUTCMinutes()/60)/24*360-180);
+  const pts=[];
+  for(let lon=-180;lon<=180;lon+=2){
+   const hourAngle=(lon-subLon)*Math.PI/180;
+   const lat=Math.atan(-Math.cos(hourAngle)/Math.tan(decl))*180/Math.PI;
+   if(Number.isFinite(lat))pts.push([Math.max(-89.5,Math.min(89.5,lat)),lon]);
+  }
+  if(pts.length>1){
+   const nightPoly=[[90,-180],...pts,[-90,180],[-90,-180]];
+   terminator=L.polygon(nightPoly,{color:'#d8a83f',weight:1,fillColor:'#17243a',fillOpacity:.24,interactive:false}).addTo(map);
+  }
+ }
+ document.getElementById('grayline').addEventListener('change',e=>{
+  if(e.target.checked)drawDayNight();
+  else if(terminator){map.removeLayer(terminator);terminator=null;}
+ });
+ document.getElementById('grid').addEventListener('change',e=>{
+  if(e.target.checked){gridLayer=L.layerGroup();for(let lat=-80;lat<=80;lat+=10)L.polyline([[lat,-180],[lat,180]],{color:'#315782',weight:.6,opacity:.35,dashArray:'3 5'}).addTo(gridLayer);for(let lon=-180;lon<=180;lon+=15)L.polyline([[-85,lon],[85,lon]],{color:'#315782',weight:.6,opacity:.35,dashArray:'3 5'}).addTo(gridLayer);gridLayer.addTo(map);}
+  else if(gridLayer){map.removeLayer(gridLayer);gridLayer=null;}
+ });
+ document.getElementById('clearPath').addEventListener('click',()=>{pathLayer.clearLayers();destination=null;document.getElementById('pathInfo').textContent='No destination selected yet.';document.getElementById('mapStatus').textContent='DX path cleared. Click the map to select another destination.';});
+ document.getElementById('resetMap').addEventListener('click',()=>map.setView(home,3));
+ 
+  // --- Live APRS station display ---
+  const aprsMarkers = new Map();
+  const aprsStatus = L.control({position:'bottomleft'});
+
+  aprsStatus.onAdd = function(){
+    this._div = L.DomUtil.create('div','notice');
+    this._div.style.background = '#fff';
+    this._div.style.padding = '7px 10px';
+    this._div.innerHTML = 'APRS: Connecting…';
+    return this._div;
+  };
+  aprsStatus.addTo(map);
+
+  const aprsStream = new EventSource(
+    'https://w8roy-aprs-bridge.wattsroyj.workers.dev/stream'
+  );
+
+  aprsStream.addEventListener('status', e => {
+    aprsStatus._div.textContent = 'APRS: Connected · ' +
+      aprsMarkers.size + ' stations';
+  });
+
+  aprsStream.addEventListener('packet', e => {
+    try {
+      const data = JSON.parse(e.data);
+      const packet = data.packet || '';
+      const match = packet.match(
+        /(\d{4}\.\d{2})([NS])[\/\\](\d{5}\.\d{2})([EW])/
+      );
+
+      if (!match) return;
+
+      const lat = (Number(match[1].slice(0,2)) +
+        Number(match[1].slice(2)) / 60) *
+        (match[2] === 'S' ? -1 : 1);
+
+      const lon = (Number(match[3].slice(0,3)) +
+        Number(match[3].slice(3)) / 60) *
+        (match[4] === 'W' ? -1 : 1);
+
+      const callsign = packet.split('>')[0];
+      if (!callsign) return;
+
+      if (aprsMarkers.has(callsign)) {
+        aprsMarkers.get(callsign).setLatLng([lat,lon]);
+      } else {
+        const marker = L.marker([lat,lon]).addTo(map);
+        marker.bindPopup('<strong>' + callsign +
+          '</strong><br>Live APRS station');
+        aprsMarkers.set(callsign,marker);
+      }
+
+      aprsStatus._div.textContent =
+        'APRS: Connected · ' + aprsMarkers.size + ' stations';
+
+    } catch(err) {
+      console.error('APRS packet:',err);
+    }
+  });
+
+  aprsStream.onerror = () => {
+    aprsStatus._div.textContent = 'APRS: Reconnecting…';
+  };
+  // --- End APRS display ---
+
+ setTimeout(()=>map.invalidateSize(),250);
+})();
+</script>
+</body>
+</html>
