@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:23:23.729879+00:00",
+  "updated": "2026-12-20T02:13:08.324539+00:00",
   "feeds": {
     "world": [
       {
@@ -9,16 +9,34 @@
         "pubDate": "Sat, 19 Dec 2026 21:11:00 GMT"
       },
       {
-        "title": "Boise State QB Madsen Leave in 2nd Quarter of CFP Game Against Texas After Hard Hit to the Head - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU1NpenBrcmVWS21XRHFEcm5ldHo2aElNZlZVXzZUUi1GcDBVM3pxenFUMUhWLUpOZXhTNC15bUFRRzJxOV9XYnRVcHFvUnB6OWRzVmxTblFoa2VPX2RuQkxndm00WlI4VFh4TGljejdjeWxxTDBmdEFpWUlkcDdSX3hrZ1VFRF9iZHdlODFiTVhkU1JPUFg0bUx4WTZBY1l3MXNtM21FUmZYZTh1ZUdhSC1NbFFobXgyT2NYNG9HSzIybHRrT0tNU0xxMnotb0pESkZfUTlyYTJ1UGhiSXNzcTh4Yzk?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Sat, 19 Dec 2026 21:50:00 GMT"
+        "title": "Local 10 World News @6:30 PM - WPLG Local 10",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc1pxaVRWQkFjejNCWXhPbTdDOTVYODFfbXcwYTYyMFowYktuNVZsZjVIanZLWnZaclRiVU4zNUlEZ04wSlFfSFhvSFU4eXpJeEpVVzJwMXpqZ1htcGh4NFdnVWpfdWVQSlV0ZzdEUHVKQWdFQjVQaS1ELVFlSmoyVlBWcVFMQQ?oc=5",
+        "source": "WPLG Local 10",
+        "pubDate": "Sun, 20 Dec 2026 00:18:04 GMT"
       },
       {
-        "title": "The Last Saturday Before Christmas Means It's Time for Millions of People to Go Shopping - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRTVHT2Q1bWh2ZmlSRnc4M0VfYjhlU0dhYThfNE9ReXlXOHBXTnF0WTU5bXhzcGRYYTRkQWdTRjRNbjZzbmM3SHV4eUlFdmVya3k1MEp6SDNKQkdZX2Z5dXNiRmlQaHJsaGpjbV81T1JFWnZTZ0tjQk9tOHhoY2tNTEZ0NWZsZGRNM2ZuR3Bud2RtbzREV3hGd1dfdjZtNVhCRi1nVlF6Q3FpTHNIbi1DdnZGZHl5dnRaelY4dDlHT0t3bV9OdnVyU0cwN0hPRUZOc1kwOQ?oc=5",
+        "title": "Capitol - Columbia Missourian",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1RyU1NiU3dLNkxoZVUycnFBUlc2cFVxMkFCbXBjdUJXZnFhSTFZUVRtVVo4LXBLMEJLZzB3TkVZTU9xTWcxektCWHllOW85MnQzU0IyMndzS29NRHFaZlZ4QVZXYTBCZnp6NnhQamEyYWNBWWU2ekVSdWdkTXpFem5yOE80NC1lS0lXRXhyRHdvTkJMRzB1bU44dHJNMTV0bjk4MzVZa3VDS2p4?oc=5",
+        "source": "Columbia Missourian",
+        "pubDate": "Sun, 20 Dec 2026 01:19:00 GMT"
+      },
+      {
+        "title": "A Fumble, a Scramble and a Score: Iowa’s Late Twist to Topple Tennessee 25-24 in CFP - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVWY2V1lHeXlJbzJ3aHFwTUVHVzJ4U1RIVGRYYTNFcVlJeTBfMHlfYzc2aHJyUHBzc1ptR2xrY2VxWU94bmdxbXlJbFBBWHJZT0tZeGFqSkNSR3UtdldNclRLdXJGWHpZSlp6TUJ4dF93Vm1GQ3M2Z1ZHTW1pcVEtdGY0cUdrd0FxN3F4NHpZWEhwT2g4Y25XeURkQURKUkV4aHhRV2liZHJ5SU1rRk9xRUhoYVNiQmNwakh0OS03MF9ESE1jdnpKQkFnZWJJYUVZUXJYUGQxck0?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sat, 19 Dec 2026 19:46:00 GMT"
+        "pubDate": "Sat, 19 Dec 2026 23:59:34 GMT"
+      },
+      {
+        "title": "UK's Prince William Takes His Earthshot Prize to Australia in 2027 - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVEo0TmZzOWxLNDZNT0NzNjhyeXBFb1FtYmNPVG1QZGJUWUZDQXU4c3RMU3l3ODRMYkYwWFNOck5DWVNRY19zenNzbDZ3Rlo5VGZVbFRzZ1lhN2RLcGI1cnB3RzJ5c0xnOFFOeWNhYWU5azJYd1Z5RnE4T3lRdkxQajc4TzNaOGNfbTJfTU14Snh6SGFDbEx0WWFmSFdUYnVNWWlvRWJMWnFZOGpTck10c2JRWE9PV2o1NWIw?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Sat, 19 Dec 2026 23:03:00 GMT"
+      },
+      {
+        "title": "David Duval and Son Shoot 58 and Lead PNC Championship Over Stensons and Goosens - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQekY5N1BLYWh1b1dKYldGM0ctbWJPcGdqRUEzZ2V2VEZ0N3ludVpQRUhSSHo1RFllOEY2T1FyNHRqQ0JNUkZQWmIzekFaUXF1V2dQQnRBS1Qtcm5OM0VjOTd1QlRPSkswbVJ4V29ZMlpLeFN5QjB2Vm1xUExhYmpzUm5XMWhlQ3BiVUVRdGNLOG5LMFIya1o4dTk0eE1hdGRuUWp5NTZTLTNNT2FrRnNBeTdPUnNTeXNmWWl6LTIteW53alVYQjRzaUlLWXNUOWU2?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Sat, 19 Dec 2026 23:28:00 GMT"
       },
       {
         "title": "North Korean Leader Kim Makes 'Important Speech' at Plenary Meeting, KCNA Reports - U.S. News & World Report",
@@ -27,31 +45,19 @@
         "pubDate": "Sat, 19 Dec 2026 21:31:00 GMT"
       },
       {
-        "title": "A Fumble, a Scramble and a Score: Iowa’s Late Twist to Topple No. 7 Tennessee 25-24 in CFP - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVWY2V1lHeXlJbzJ3aHFwTUVHVzJ4U1RIVGRYYTNFcVlJeTBfMHlfYzc2aHJyUHBzc1ptR2xrY2VxWU94bmdxbXlJbFBBWHJZT0tZeGFqSkNSR3UtdldNclRLdXJGWHpZSlp6TUJ4dF93Vm1GQ3M2Z1ZHTW1pcVEtdGY0cUdrd0FxN3F4NHpZWEhwT2g4Y25XeURkQURKUkV4aHhRV2liZHJ5SU1rRk9xRUhoYVNiQmNwakh0OS03MF9ESE1jdnpKQkFnZWJJYUVZUXJYUGQxck0?oc=5",
+        "title": "Boise State QB Madsen Leaves in 2nd Quarter of CFP Game Against Texas After Hard Hit to the Head - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU1NpenBrcmVWS21XRHFEcm5ldHo2aElNZlZVXzZUUi1GcDBVM3pxenFUMUhWLUpOZXhTNC15bUFRRzJxOV9XYnRVcHFvUnB6OWRzVmxTblFoa2VPX2RuQkxndm00WlI4VFh4TGljejdjeWxxTDBmdEFpWUlkcDdSX3hrZ1VFRF9iZHdlODFiTVhkU1JPUFg0bUx4WTZBY1l3MXNtM21FUmZYZTh1ZUdhSC1NbFFobXgyT2NYNG9HSzIybHRrT0tNU0xxMnotb0pESkZfUTlyYTJ1UGhiSXNzcTh4Yzk?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sat, 19 Dec 2026 20:49:00 GMT"
-      },
-      {
-        "title": "US Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjlwWlB5TTR1WDJxc1A2LTBKSTFhd1A2c0o5SGcwaDhJemI1LWhQWGdoM3VwSl90YWtvSEltWm50ZnpzVlF5OUhIdEdwY3VEdHZVclhmcmE2bHZDR2JUWjlxRU92bTE1bGUzLTAzY3d0SzJpX0hrUHVtbGdyMnZudUdOZU56aDNDMnZ5QnpYbkdUNENidTZVbDhuYldUa1NGYmMteVF5Mm4xTExONGIzNTlKUnUwYXdqbDZkd3B3ZHg2am9uWTI1RWZfaw?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Sat, 19 Dec 2026 20:28:30 GMT"
-      },
-      {
-        "title": "Melania Trump Accuses Republican Lawmaker of 'Baseless Lies' About Epstein Files - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVXhtblNpVm1XR29BQ3RxUm5ObXluUzVXSWEwaktvb3h5VF8wR1hKZHRCT0hjd29FVGw3dTVqcENOQTJTWk42VHlkdld4SGd6UW9Jek1iNDNIMi1CQjl0S1QxR1VwMWpuZE53ZklMcGhGVkRHaTJmMEI4eGxhT0NmLTE0UjA0MDJZWnZmbTEwU0RYbWFxR2ppSm9DME9ZcG43Umx5YlhsNkI3THQ1bk93RjBhX19Rb1lrYTh3cFdnNUtMbmktdEVyRGNteGRIaHlB?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Sat, 19 Dec 2026 20:08:00 GMT"
-      },
-      {
-        "title": "UAE President, Israeli PM Discuss Bilateral Ties in Phone Call - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVNlOXZqM1h2QXhGbUdxbjhILUNBQXZrWGxhZS1sQ2poeHNySm9ldk1nLUdTU25DNUxId2ZXbXZIT19NYll6QTFXNzd6d250QVktYlIwVldYaDJyUmVJQ0twcDQ1RVpmbXdzRk5KY253M3JTNFFhSWNCdTFOQ3dwVDktaUNRaFF0ZzVvemFuN20xdjJ3d3BHS3RoLTFER2R6bmhjbHdvLTBmUjFQRnZKV29GMjZadw?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Sat, 19 Dec 2026 20:49:00 GMT"
+        "pubDate": "Sat, 19 Dec 2026 21:50:00 GMT"
       }
     ],
     "local": [
+      {
+        "title": "Detroit Lions wide receiver Jameson Williams will travel separate from the team for personal reasons but is expected to play See link below ⬇️\n\n📸 Junfu Han, Detroit Free Press - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa29yME40Z3U1N0t1S0ZmZGZudGVNZUFqQ25jWGVFUi0zSFpVNHE5ZFFmaHVGT0FoMTdISkdLWjgyWlowZTd3RzZUZmhtWXRMb0xaMEtyLVRXcElxeS1CMmpwLTNBUWN1TDhQR0NjeEktMTR6aUpONDZmQmZSVkhfZUU0eFRiWEs2Rm1VRnVCSDNSaEt3V09sX2s3MGJuYW5wWjlCTkFzX3lORThCYWtjbW1rQ1I5WEF2NzItWHNIc1gtR29iMjVRS0tXQ3hUQkdoeW9pa1dwRnRjRzA4NVE?oc=5",
+        "source": "Facebook",
+        "pubDate": "Sat, 19 Dec 2026 23:00:14 GMT"
+      },
       {
         "title": "Lions at Vikings: How to watch, listen and follow - Detroit Lions",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMndfdHZTN1FqaDMySUwxbTd1aUJpck5PUzduNUxPX3pKS3pvZDg3SHpqcVI4WVFUX0VFd004eWRaWTNPODNHYVZNVDVsMi1Ycmo1Xy1jYXFZVS10NW1OaHM2U055cFYxVE4xR0VIdG8yWjQtS2hvMkVKNEU0bFUxYm5jOVdpR0RyU2pPNlhlQQ?oc=5",
@@ -59,46 +65,40 @@
         "pubDate": "Sat, 19 Dec 2026 16:02:49 GMT"
       },
       {
+        "title": "Michigan AG report identifies 156 clergy accused of sexual abuse in Archdiocese of Detroit - WXYZ Channel 7",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFJIWGdqN2VzSk0zQjFXUlg4Q1F0cEo3dFRlMUVSTG5rNVhVTmJVd0ZuS0NIOE1TTFhkdWdWMVBZdnZXNGF3aXpoOTBtWmRLa0duRFVBMS1Mb3JUNFJhRXBJLTZWOVhZVFlaWnVLajdvd3pJdWgtMEJERVlQY2VzLVo1aGFTNnZwSGJ3X0NiZzdZOG5TQmI1c09YTlY3UE5nMTRPa1U2Nzh5dWpSaEFRdEJJcHNYdTQ?oc=5",
+        "source": "WXYZ Channel 7",
+        "pubDate": "Sat, 19 Dec 2026 19:54:30 GMT"
+      },
+      {
+        "title": "Fears Helps Lead No. 4 Michigan State to 76-74 Win Over Gonzaga in the Acrisure Classic - Michigan State University Athletics",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX214VTJlS3BoLXhOUHFuYlJHQWNhNEF0VkRoTFBMMWVZbG15eXJJdEdhQ0UtVV8tQ0NZVVlNemhSOWVQM1gzQkMxNlQweWR1MG5HNnFBY1F2OFBPSk9MZG5MVXpGSWhCQ01XVncza1ZsN2Y3ZV8xb200YVh3RDM3SWJCUlJZYk52UFhzNVlxWHJSX1Exd2kxbmdxcUhYakZYQ2pscG9YTFQycG4yb19OeTB5R1hEMXluUWZkaGpVT3BsMUI1SXJpYzFUMWZlSU1YTEZQdjJsUUxOdw?oc=5",
+        "source": "Michigan State University Athletics",
+        "pubDate": "Sun, 20 Dec 2026 01:01:24 GMT"
+      },
+      {
+        "title": "Brad Holmes Admits Detroit Lions Made Changes After Disappointing 2025 Season - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2NfczR1UV96c2ctSDZQX2g3U0ZQUjhuYlFQRThlSFVlYTU3RHJsTlVkbE81VUcxZndxejlCdFN1OXdBZmJYcWlPbXFGUzhKSVM3cEFIcm5sUFdveTkycjVycWlaWnZwZFVVV1dkc0dOYy1SNF9qNjNxYnBuZ0xfUkwyc0tvOXVXZ1g2TXB3?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Sat, 19 Dec 2026 23:23:52 GMT"
+      },
+      {
+        "title": "Detroit Pistons Injury Report: Front Court Depth Could Be Returning vs. Celtics - Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVjJuMS1fQ2RKajJqTm9WRU83YzVySEttNl9adzk5Rk0ydzQ3cEJLLWZ3Q0U0Zll5RllFbFd4UlZWMEM3N2NETWlQT0duWEhsbkh1cEowTDRoSjNGWVljcjVaX3p1U202SUhzMnpmdjYzcHQ4OEY0VmhZcHFlQnpCall5UGZTM0NlNHZRUVR0RXBTaUtwaFhxRmp3aWpoeWJRWXJ5QjVpSlVleDNReFc3SU9yenJKbkNja1dhZS1mR3JLaldN?oc=5",
+        "source": "Sports Illustrated",
+        "pubDate": "Sat, 19 Dec 2026 23:34:38 GMT"
+      },
+      {
+        "title": "3 quick thoughts from Michigan State’s hard-fought win over Gonzaga - Spartan Avenue",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbkJRcE1wTXNEcGZuT09TSkdXMzlkeENEQ1BheFpBVm5LOFdHZk5kUl9TU0xnZmFrYTBlTXZEUnJQUHBuOEhqclAxdndfM05NalVORFg0VnUtQmlVQnNZbWx2MExYcjZtZFlnd2o5RmpzZkpxZ0lSdWM5dDdXSXBEZWtWX2ZyYWFLclFiVFJGcmZjWV9IMjM2UVVURXR2VzZueml0T2tubG9YQQ?oc=5",
+        "source": "Spartan Avenue",
+        "pubDate": "Sun, 20 Dec 2026 00:44:00 GMT"
+      },
+      {
         "title": "Detroit Lions elevate 2 from practice squad, make OL swap - Pride Of Detroit",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM3YtUUc3ZzJKT0FyVjd5MmV0WkFEQWJaWUZGb3haUWZsd2FBY3JrVVo1Sm5zc2QyczRJN0VTcDdUYmFrdnVndTJnZXRCU3hGX1ByYkFlRUNMSnpPR0lIMmQ3MHVDdjBKSVN6Q1RPUjJwc2hpZ0lfY1RIZ09EWlQ3TlBwcGxFdEV4aUhmcDhrVl9yUkU3N2toNWNxMUVJREg0dS1UOHFjX0NNT08tRFhzTGtsMA?oc=5",
         "source": "Pride Of Detroit",
         "pubDate": "Sat, 19 Dec 2026 21:23:08 GMT"
-      },
-      {
-        "title": "Detroit Lions Rule Out Another Player Ahead of Vikings Showdown - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2F1NlRUS0lfeDVsYjZWOTRyVFQ1ZTY3bGNibjlyZ21GSlhlSFZZcXg2em1zRTdHbUdxTngwRTJuSlBFQmc1MDNUSm42YVhBRVlxVGtGVGx2eDJObWJYNEFnaWM0aUxPT1JseUh6cUJRdmI5cS1hVUpmVTdPaHNES3FKbmpTV0dkLUlWVzFqbw?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Sat, 19 Dec 2026 19:59:23 GMT"
-      },
-      {
-        "title": "Michigan AG report identifies 156 clergy accused of sexual abuse in Archdiocese of Detroit - WXYZ Channel 7",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFJIWGdqN2VzSk0zQjFXUlg4Q1F0cEo3dFRlMUVSTG5rNVhVTmJVd0ZuS0NIOE1TTFhkdWdWMVBZdnZXNGF3aXpoOTBtWmRLa0duRFVBMS1Mb3JUNFJhRXBJLTZWOVhZVFlaWnVLajdvd3pJdWgtMEJERVlQY2VzLVo1aGFTNnZwSGJ3X0NiZzdZOG5TQmI1c09YTlY3UE5nMTRPa1U2Nzh5dWpSaEFRdEJJcHNYdTQ?oc=5",
-        "source": "WXYZ Channel 7",
-        "pubDate": "Sat, 19 Dec 2026 16:52:09 GMT"
-      },
-      {
-        "title": "Detroit Lions Sign OL, Waive OL, Elevate Two From Practice Squad - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYW9LQWlSZTFOVFk0eUczTjhlVlR4amhEeWxqMWEzeDFhTG80a3drYmxPT0k4SDluRVN1ZUVYX2FDZXgzNjgzOHJxWENSUVNZb2JuUFFNX0QtSnNDT0hUSU1QaEo1ZFE1dThqZFczbEVqR3puOUh2V3NfT2I2cUtHN0kwNlZYaFVMYVpiUlpVNHcyN2dDRW42V0ZSOTY?oc=5",
-        "source": "Sports Illustrated",
-        "pubDate": "Sat, 19 Dec 2026 21:16:27 GMT"
-      },
-      {
-        "title": "Michigan State vs. Gonzaga prediction, pick, odds, spread: Spartans meet Bulldogs in marquee matchup - CBS Sports",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzRWTlNqcEZYZG42eXg0NExyZlNCX1hwY0RiM2Q4MWt0RXZJY05XU01iTVY5OWVxOF9XQXVoamFiZkZ2US1RaXRmemFvNjY2cDk3c0luRHMzY0FCbVdYc2JSaG5KTFZMVVNEY184VjdsTHRZRGhnUWhkRHY2SWRtMFduWUlLME5KNWxCZUdHRzdkR3RqcTNkUHNLQzJBeEtGY3I2RmFrZm9uOEdsNnFN?oc=5",
-        "source": "CBS Sports",
-        "pubDate": "Sat, 19 Dec 2026 21:47:00 GMT"
-      },
-      {
-        "title": "Detroit Lions WR Jameson Williams traveling separately but will play - Detroit Free Press",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjd4dTlRMXhlbWpfaFhEYndmWEo2R2xsN3llVzAxMjVTYjI2Y3ZqVURYVGc0WXJscE9EcUhDd1YyVTdUdF9qX3dvR3BTbXozcVd1THhSc3R0bnE1VmpMc1ZQcXJMUmhVZ2tSNE90dUV5ZW9RZkZ1TUNVZVNpRHMtcUxadDhORWFjTk84bnJUajNyZWtOTzJQT0I3enNSejdJMFQyUVhFQXNxampLZWRZdXNQdW02aUZYcHc1TXM1TkFaZw?oc=5",
-        "source": "Detroit Free Press",
-        "pubDate": "Sat, 19 Dec 2026 20:23:00 GMT"
-      },
-      {
-        "title": "Detroit Lions provide travel update for Jameson Williams before Vikings game - MLive.com",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNXzJraFRMWUkwcUtLNk93ZTNVSm1ncmNDYTdXaEZ1c3JEaTFIWEJCY1YtVDlUVEtKeUVTQl9SdW5TcjI1NzhyOHQzRmx2aElGSS1FeGlkWTYyZE5FZ0JQaEYxTVFoajh0cHpvLThvc0dLQUhTbV9hZkNfZEVkOUMxMG0zOEEwUnFTc1pURGIzWHhxMnh3QXdYSDJDMXYxSTRrMS1IaU5rTkVrY1c2dlI0X1ZGRDU1cGdR?oc=5",
-        "source": "MLive.com",
-        "pubDate": "Sat, 19 Dec 2026 20:44:00 GMT"
       }
     ]
   }
