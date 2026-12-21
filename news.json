@@ -1,12 +1,24 @@
 {
-  "updated": "2026-12-20T22:12:52.594595+00:00",
+  "updated": "2026-12-21T01:19:52.553585+00:00",
   "feeds": {
     "world": [
       {
-        "title": "US Senate Passes Export-Control Legislation Amid Nvidia Concerns - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXJRd29UYWdvR1NibUhvSDYxMHNRaU01dDRQNmt2eU9tQkJCVmlyMlBMckRRZXFucWtpck1DOXdsczc4bTdoRXk4dTJWNFBVbUQ2cXBrbkhKTUNud185RWRBZU40Qzd2M2NtM0hOcGc2aW90cVRiODVFVldMRERnZTE0ZW16Tzl1SVg3bDFacUpnbmlCdEd3cnhUTkxyNENUS0VnMW5QOW9fSGFwOExNRXpxdWNOODRLejJ6cUNn?oc=5",
+        "title": "The Next Test on Newly Passed Bill to Fix College Sports Is Making All the New Rules Work - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS3E3bGNrOXNVX0dhdllqNDJIa1VLc1RTa2g2YlB5S0lPaWVuNktLelFCNVdzSlRkZHZLLVF6akxrWGRHbzc4Z2ZqNG5DeTB6V1B2VU1sWW1POGhNQ2RYc2ZhNHdfWG5VWWZKaktGdHl0bGgzYS1EWDJUbEVGdmNEMm9Wc1RjUDdvNDhlRnFkLUF0OTk0OTl3TGpqWGd6Uy1WWEo0M210WldjTzByczNFVWtZN1VKMS1PSkVNcnhMeEdjWnNGT0RwR1ZPcTJCNjBsRnFBaWJ3czJZMG5j?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sun, 20 Dec 2026 19:55:00 GMT"
+        "pubDate": "Sun, 20 Dec 2026 23:26:00 GMT"
+      },
+      {
+        "title": "Local 10 World News @6:30 PM - WPLG Local 10",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOem92cGcwQUdtZ2JWcm13bXRwYkUyakFoVzBnbWw3bXQ1Q0luM3Frb3p3dlgxbFZWemhxUmVERzhlTk96Z2FrTUFKeEluOUFsMm9aLUlwbW9PRm9SdGZ2LTdRX3ZGTVVZN05FMjQ5aFU1YmxPaXFPS0piTnRtMDZkMkhQZWM1QQ?oc=5",
+        "source": "WPLG Local 10",
+        "pubDate": "Mon, 21 Dec 2026 00:26:08 GMT"
+      },
+      {
+        "title": "Israel's prime minister condemns anti-government protest that turned violent - The Journal Gazette",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTmlmNkhLWVc1Ynk2YnNBQlFyaU82T2xfa21rRkY3RFlsS3dESnBWd3J3QWNGWV9oMjVEZi1xOUJ5TlN2VHBNZnRBOWN4NUFsaGdvSUtiRVVudjQ3aTFmNmhaYTNYT2RMOFJpOHZiNzJhRjVnMVdKTWNONU9kOUJldWswdHJpbUdsaFZoT2ZtU0dBdkVKRGg0Nk04SlRnMG1scXl0T3RLRnV5aGswcTBWaUVBRFZpb2NtX2IwTjBnVGRsWk5nX1JvWnlWOWwxX2JxRHh3M2FvSVdmbkpZSHgxeFZNUWMwMjB2TWJyUWU4a290NHBCcUNYWXkwaw?oc=5",
+        "source": "The Journal Gazette",
+        "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT"
       },
       {
         "title": "Trump claims US report on election fraud and foreign interference submitted - The Guardian",
@@ -15,48 +27,66 @@
         "pubDate": "Sun, 20 Dec 2026 18:41:00 GMT"
       },
       {
-        "title": "Ukraine Secures $3.15 Billion From Canada for 2027 Budget, Zelenskiy Says - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYngwbkhxWDBxUVlzcGh5YS1keXBXMUhEejVuZm1VRndORmJ5U2dpYmZoWjlNMUptWkt2WDdZVjFIdUptM3FkLW9EdEM0bXVhT0VVV0J6TUZkaVVxblBBZTBXbTFfdFhGWm91Wk90VW0xNGs3cWNjRzRHZTEtbVhLWWswSjI1ekxKcjc2elpCR0ljdElnYl9PQWdXY3c0ZGEyUkR4d0dQRWVtY3g4Yk5XQWd5Q3Q3YlJBNU5yQ1ZRcHVwa00?oc=5",
+        "title": "Coaches Coast to Coast React to the Protect College Sports Act, Which Reshapes Governance - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV2Y5RkhLcXFrNHBWSmlpLVh1bXA1RERPVFFfRnBqNlc2VHg5aDVTWmtNWGIwQnVSVF9paFRIXzBPUGpudDhlcDZXWTlMS185clJpRHQ0MzR0LTNrcDVWbC1SMjNIZGd0RlRac3FSSHMzc1ZFSnlvOFhzb28wX0JxQzRGVUtiQ2pMakNWa2pkVFVlWmRyakk0Z0NNYTQwenBHS2RPMXBVQjVEcmk2a3lnMExmcU9wR3M5cTlmWXhTOHVXZzdPMUptX3NBaGxVT0U0RWdWZEY1Z1E0VFU?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sun, 20 Dec 2026 19:14:00 GMT"
+        "pubDate": "Sun, 20 Dec 2026 23:00:12 GMT"
       },
       {
-        "title": "Abdul Carter and Malik Nabers Take Over as the Giants Rally to Beat the Browns 21-13 - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaFJMNER1OWZqMjFQRUZnYS02ejZzWFVrb2ZJZkNGYWpuYVA4NXdtUHl1WXVkeWJhb1Y1Xy1vQ1VxajdrVXUySnBxaXdFV25GR1VxX3dTdmhidzlxWmh1WkxCQ2c0OC1WNi1aR0I1czZ4ZG1nZDZOajNkVUlsMjhwMkFVUzhsWVRrWm9ETWVnYW1RTzlZZ2Exenc2anJGZlVZMmN1OWROOC1rcm51N1RXTDRNZUxaYU1EenliX0xsQmlBNkMzSk82ZG5tcDRjZWtrSzB4Z1BR?oc=5",
+        "title": "Spencer Pratt Blames GOP's 'Old Guard' for Midterm Losses During Turning Point Conference - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbHNBWUhiNXdNVnRyTndscnQweWdPNUhuVFRuT3pPdmhZM1NzWVI1QzNmV1U0UWpGX2h2bFJHUG4ya0ozMjhOenpGOXVYWUxSVzdTX1dxRGt1TWpmWl91SlVxczlzd2VDZTF6bXZzZFR2NE45OGpMUVd5OVpTaG96ekFpQTkwYXl4dEtFMXk3YWdOcmtKaTlPMzdodDE5YTEtSXNQRWxEUFB1MThmUmpFMG5pS2tGTVg1bVVPMlRzLWh5aE44YVpRVkJ4SGo0WGpDTE9DVjFmVEJRZEU?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sun, 20 Dec 2026 21:06:00 GMT"
+        "pubDate": "Sun, 20 Dec 2026 22:51:00 GMT"
       },
       {
-        "title": "Bryce Young Throws 4 TDs as Panthers Clobber Bengals 45-20 to Clinch 2nd Straight NFC South Title - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRFBZS3ctamM2MEZfVzIzRW1obF9mQXo4S2FKVFFWMEhINVZkeEVKTDd5YXRTcS00VEJWZVNLclVCVjhQYy02Qk5laTZfd1JVNy1iZGxVVnRIeGdLamNEdFFra3FpZEdxcXlkR25wSnQ2TmhBSHhGZ2RGV2xfelFyNS15X0JzSXdWRy1feDVYRXZQNW54ZkxwZnI1VTlaZExzUmZuMXotVWo4NDVCZEY0ZnIybUxwMm80QWtlb1dUbllwckljeS05Q3BFNGhSTDktbWQ2cjh1RTN5VmNURTFEWDBUYUlBRGM?oc=5",
+        "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs' Pricing for Cyber Defense - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREpoeWNVTmRnMWZzXzRFNWxqeW5rY1dCbmtwZTJQaTMyMFZlT0c3Y2hyUkkwVjhXQTFEYzBTQVJxajdYTzhQQWdzVnB6aTdWWEN4QXFVOWpSOV9TLWY1bUI4RU5zT09UX040aEJibFh4VE1XZzBTX3pRMV9zamU1MGRlbW01UWU1SFAzU1JObGdVR2VlNVJrc28tT3lMQWpVX2lTaE9LUThVaWxhM2x3VWtqQTRpV0UyVDNhdzVMd2VqWVp3ckZlY0hHOA?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sun, 20 Dec 2026 21:31:00 GMT"
+        "pubDate": "Mon, 21 Dec 2026 00:07:00 GMT"
       },
       {
-        "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd19NWDBPbm1kSmVwZnhvOFk3SUFZWmhtNmxSV0VxVWdIcE9fT21MMk5ndzh3bThYalE0NDhycnFKYmhjZjNsd1o5RURiZ0otdUxISU94TDY0NU5BYmtnb1NIWHR0eF9KeU4zSm1qREk3NlpnelJWT20tWHJNVHVBM00tYVdxenNIYXBfcU1HaDllM0kxbXEzbWkxV3pNaUtxYXFQa2h4b3Z3NjZDRGhKTGNseHNsMEtoWF80bzV0S2JTSXoxNk94ZmFHTlFOdXBfZFJ4Vmc3SQ?oc=5",
+        "title": "Bo Nix Sparks Another Late Stunner, Lifting the Broncos Past the Raiders 31-30 - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU19ubmwzT0dPTjlNbG5udVlmQUZyODFGcWZOR2VIMHNlcUtLSDNVNFBMZDlCWW5MZGp2elBTeV92aXFIYkJpaU92MXpJWWZSQWQzYm1NX1BhMWdyNVZHdjJoV3EzNVJRdmh2WE9hcEI3SlVSQTZpQUFNWWdGLThpV3Npb0tpcElGZnBGSzVmRGVCQUl4LUR1X2g1T2tpWlNkMDdUSUFfaVY3S3JIR1lmOTBoaXREUXFnMnlOZ3VhOFg0dEx0Skp2cl83Uno?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sun, 20 Dec 2026 19:46:00 GMT"
-      },
-      {
-        "title": "Chase McCarty Scores 22 and Makes a Shot Without a Shoe as No. 3 Houston Tops FSU in Hoops Classic - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdXdqX1N6ME81NWgtQUxtdWtjS24tZlJJQnJOZngwa0llc1pNNXpNd3hrNTRwZEMtSWdrODB6dFNqTzFpRVdydHRCUkdBenlQUXdmMkhIc1VRVXZwODJpNnRLWVB1RDhoNEk2Sl92OFRRNW5uTjdzV3lIU1hmaS1ONFN0T2NUX0hUQi1PWXRuOUdyQmh1Q0hnY1YzMEpvR2liR0stZ3otalh2ekFtNnd6bU8wU2JOY2NfSHJ6Uzd6Zmo5VnBTZHhWUHU2enhoemdQTzhIbXNxZnFKZ0pOVExnS0RtQU52SUU?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Sun, 20 Dec 2026 20:26:00 GMT"
-      },
-      {
-        "title": "Senate Declines to Vote on Trump Nominee Who Stirred Controversy Over Pregnancy Rights - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU20wRF9DRWI0eUpqVDhIM0NWTjZoRUV3ajlhT3ZWVzZpanNHd0s2NHA0eWY2RXI4TTFSSHR5QU1zbkR3cy04TExYd3RuLWdhTVhwc3NnV294SnMycUY1Zkc1YWxranEyNl91UlBUMm1TMFhYSXNQYUNVNzg2WnlBemFETi04N3BtSE51dzBtbzRLZ0dJMGl3aEF2V2dHU0hsNEN5Qm5wdGtkclpDWURFbVRqNEFPVXpQR3l2TEd5RUk3S0FCdVo1YzUtd3BNRExEZkVLZzZQbG56dTg?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Sun, 20 Dec 2026 18:52:00 GMT"
+        "pubDate": "Mon, 21 Dec 2026 00:46:00 GMT"
       }
     ],
     "local": [
       {
-        "title": "5 things to watch: Lions at Vikings - Detroit Lions",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGtxYWlfd3A5VzNOYnlCQVpDSGh0TC1ySEhkSlhPREhzRG55T0xsNzI1RHdvNHFaSVVEUE5ZeFFXT3phdW41UGpxOHhCTkRLSURQTzVCSXlJUHFHdHlMTm9jZVo0dV9pZGtkaXJRN3l1UVFRaFgtYU9hNlZBLWxrZ1VxWVRvTW0tUVN1Y1lIdDI?oc=5",
+        "title": "LIONS DAILY: Lions' high-stakes finish starts with showdown vs Vikings: 'This is what you want' - Detroit Lions",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXdfX1NUdTFFeFdLWjVuREhpb2YyRkVLMlJ0ajR5bFpWVml2UzJnVE9PQ1VfMmhXelJmWkxqNnZoTDVpbnFtbUY5eThMdjRqR29mbUlqOTN1c3BQV0duN3A1V1UtM0xubENEblhSWkNwZkh5UVhaRlhHT21CNzRfWEZqVF9QYmNpRnNzYjBZbHhjdDhnaUNYc3hRRTFRYTB3amd6ZVkyWVh3eHdGMVM3blhNbllkS1VMRUhoWDZVUU5aQQ?oc=5",
         "source": "Detroit Lions",
-        "pubDate": "Sun, 20 Dec 2026 12:03:13 GMT"
+        "pubDate": "Sun, 20 Dec 2026 22:03:14 GMT"
+      },
+      {
+        "title": "No surprises as Detroit Lions make 7 players inactive vs. Vikings - MLive.com",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU05pdkIwWW4zZGt1VU14ZlZGUFNyQ2FnM0JCSjNpUTJObzNCVlJqc1ctQzQzWHlDaVJCWDlqblZCUk95MEhHUEpVS3dnbVlxTWlHOXhrRjFFd25OemxLcklDNGhSOEwyd1ljMDB6eVoyN1FWdnoyTEN1M2QwY29LdXpORFFpbld1N2VTSEZpalVIQTZ2ekh0emNHbWM1U05abmMxOVlRYUo?oc=5",
+        "source": "MLive.com",
+        "pubDate": "Mon, 21 Dec 2026 00:04:00 GMT"
+      },
+      {
+        "title": "Red Wings Rally To Strike Down Lightning - Detroit Hockey Now",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EcXlGZTRnVDVmSWlOYXlHNENvMDROemN3N0dMUEp6SE1FMXMtd3FZZWhfQTg0MS1uX2hWWUZCQ0IyYkdJSGU5MVBXVkxTRmdBb21ndktKUERoWDFRc1VHeG94NnZlNFVpemZpcEVBUmNLQzRKR0tfY01B?oc=5",
+        "source": "Detroit Hockey Now",
+        "pubDate": "Mon, 21 Dec 2026 00:45:57 GMT"
+      },
+      {
+        "title": "Lions-Vikings score predictions: Why Detroit’s explosive offense could be in trouble - The Athletic - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaUFVTVJNU0NVZHU3ckVQdzJqZjNjNGJvN3JvSUxOTmhocV91czBuOF91clhSekxoT3E1Y05SS05CX283SmRoeWxkbXQ5WU5sMm5GSFRjOUdvMXRrdC1QNHhSeXNNRHJXS2E2eHZVeGxWM3VIS1dEVl93cndtdGFPWWF2N3NpRjluMXNR?oc=5",
+        "source": "The New York Times",
+        "pubDate": "Sun, 20 Dec 2026 23:00:32 GMT"
+      },
+      {
+        "title": "Lions inactives as Detroit is down two running backs vs Vikings - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZmNsWkFzd3pIaUNJeEtMVlJBYmtsS0xXV3JseWpVd2M3WjYwZHdiUHBlWTFKeFdqMnJlR2VLenRWcGoxSGN5cUt6YzZpRU1IdkF1UXE1ekM0NGFXd0dYbDRudjBKeHNvZ0RrOFJ2VWpDU3lmWXVFa3dkT00wRlhLMW1vbVVocVhIXzdYY2tn?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Mon, 21 Dec 2026 00:32:51 GMT"
+      },
+      {
+        "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense - CBS Sports",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbnVBR2ZFeVlpRXZ4T2dYNXpDNXlyVnhmdUVzeF9hVDdvcmV6dDZVcXRFTGhaTDJ4UmJ2MHNfMFhOMHJ3bG9rSWtOZHpWR3d2eFIycjdYYm1qUklQcnUydTRyRDJibTVoLUVNaFRYaHMwbDVqdEhxVHBuRmwtU191WUkxSU1hTGl6dHlNOEZnT0R5eFc3RVRvRFY1QlFZWG8xaHJ6RnJjbFl6QQ?oc=5",
+        "source": "CBS Sports",
+        "pubDate": "Mon, 21 Dec 2026 00:08:00 GMT"
       },
       {
         "title": "As the Detroit Lions prepare for another playoff run, the Lions' organization is promoting flag football and more through a new children's book. See link below ⬇️\n\n📸 Photo provided by Jackie Johnston - Facebook",
@@ -65,40 +95,10 @@
         "pubDate": "Sun, 20 Dec 2026 18:30:06 GMT"
       },
       {
-        "title": "A look at Jake Dickert's coaching staff at Michigan - FootballScoop.com",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjIyVk9ZQnpwM250aWZPYXYyQzFFbnpiYlFNcFItMENjRWdMQmVpUzZQX29LRjBydE5PZGFCb29FZEVmUWdhd3p3ZV9wZnU2X29BMXYtWTI0TkxGeDFQSnNETUxIeXNmaFhVUTJ6RU5QcGJHTE9ScUFMZmxBMFNiNGxWVE1MRGlKY184NWtMWnk0aDhSc0E?oc=5",
-        "source": "FootballScoop.com",
-        "pubDate": "Sun, 20 Dec 2026 18:51:08 GMT"
-      },
-      {
-        "title": "How Protect College Sports Act Impacts Michigan Football - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVNBQ3NhX1I1Rm5ZYkNva2oxYTI3OW9vVGNzSEtRVEkwWC0zclowWnBoY0xrRnhSVE5tenNzLTBCU3hFN1hkUUtDWEE5NjRPSHRYczZfb1pXZWx0c1JtMlBGVk5UUjB6Z3JZcEx2aC03VGxnU3pvWmNzRTJ4TnB5bDBEME81NlVEMDQ4SzFlMGFVVGZqbnpWY3Y4QjlTY1dlNGE4?oc=5",
-        "source": "Sports Illustrated",
-        "pubDate": "Sun, 20 Dec 2026 17:00:00 GMT"
-      },
-      {
-        "title": "Michigan football tabs Scottie Hazelton as defensive coordinator - Detroit Free Press",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTmUyaFVjUmsxdVc1aHR3NEMwZUx6TDlTVjRmOTJ4bHdRekZHQ0hrQmh4WmdFVFdnOWpKSXYwWXIyMDJ4ZmI4T0JJbjhlUmpOSTQ5TTdGelg3QkxncDBMNGpaRHVwRDBST1YzUEhrVDZIX3JCSERYaTJYZ3FGdnYzVVQ5SHJCTVE0WFRHdFlXeEpScjV5M01Rc0NvMEVMa1N4QWpWemtKamd5MFpYdHhDMWVhTHNPNnExRVNWYTdCUlVUdHdmU0hWN3RWa1UybHdyWmVuUy1qeWF1SnNtZ3VJaEtucWpWdnJfeUE?oc=5",
-        "source": "Detroit Free Press",
-        "pubDate": "Sun, 20 Dec 2026 19:25:00 GMT"
-      },
-      {
-        "title": "Lions-Vikings score predictions: Why Detroit’s explosive offense could be in trouble - The Athletic - The New York Times",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaUFVTVJNU0NVZHU3ckVQdzJqZjNjNGJvN3JvSUxOTmhocV91czBuOF91clhSekxoT3E1Y05SS05CX283SmRoeWxkbXQ5WU5sMm5GSFRjOUdvMXRrdC1QNHhSeXNNRHJXS2E2eHZVeGxWM3VIS1dEVl93cndtdGFPWWF2N3NpRjluMXNR?oc=5",
-        "source": "The New York Times",
-        "pubDate": "Sun, 20 Dec 2026 19:31:12 GMT"
-      },
-      {
-        "title": "Michigan Football Loses Another Veteran Following Jake Dickert’s Arrival - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnliZWhfNmRFUm1qVUNRU0MteTdXcXF4cnZwODlWRG5qT1JUWjRhdmhsVWxhNUxNUDl0UUdoQzREUThDZzdHUFBtcmw0anZ1TFV6Wkc5NGcwdDRfTHJDOFRXUTBfQXc4bUZydUlod1RMdWtUYUhsV1ViZEY1Nkdlems0NnlOY2k0N2IzZUtweTJ6c1JkRUV1eDZoWHY4NXd3Yjl0TGJJWFY?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Sun, 20 Dec 2026 15:37:13 GMT"
-      },
-      {
-        "title": "Suspected fentanyl-laced vape pens found during Detroit drug bust -- what the DEA wants you to know - ClickOnDetroit | WDIV Local 4",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTUtocEM4cTdROUdMYlJYV3J2NDFmVC1rM3hnT2ZJYVc1SHhDNUNlSjZ4Vi1zbHZJMWV4V2ZVVTYydVUzWXpTR05tTFFEclUzNWdXU0FIcWdHMzk4TFZaRXRvOGY1UmlRZDJUdExkVmEwZ0NnRXA1NklqTjZwRDR0cGw4akRXV1pSQnlVQVR6V1I3M2RwcmNFQkxqenprR0M1ZXJRR0FQTUdWMjVkSlZJQWV0ZVp4emZjU3NzT1VoVzRaR28wV0JKejg1R2JNUWJLOFlGZDl2UEFialdlRExPUUZHcWY?oc=5",
-        "source": "ClickOnDetroit | WDIV Local 4",
-        "pubDate": "Sun, 20 Dec 2026 10:00:00 GMT"
+        "title": "Detroit Lions inactives vs. Minnesota Vikings in Week 15 - Lions Wire",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORnhLNzB2amZyZ1VoU1FPN1Ayb1g0QURjSW1TOGZUUWtBb29xdUJ4TWFGMWNSWnNIQkpOT1g5VlhQOWZtb1RpUEQzdlB2eWctc3dGV3RndkZyNE5PMVZ5QW01OEJkdnVXVU5obkFKRHVSVlpjb1BfNXJrYWRzS0g2cmp4d2d3S0pobFY1X1c0V3pKU1d2UW5Fd0pqQXNhVG80aE8tQzJ3d3piTkM5SGE5S0JjX2E2clFZT3NrUlpTcVdyZ08teldVdVB3?oc=5",
+        "source": "Lions Wire",
+        "pubDate": "Mon, 21 Dec 2026 00:02:00 GMT"
       }
     ]
   }
