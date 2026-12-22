@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-22T14:08:04.893363+00:00",
+  "updated": "2026-12-22T20:26:25.617704+00:00",
   "feeds": {
     "world": [
+      {
+        "title": "Chinese spies thought to have targeted US news site reporting on national security - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFc3cF9tZlVEdnQ0RmJIVEFackZMT1ljM3dqUkFyV0xWTWF6NTgyaFVQMlBzR3p4MC1aUFBUamhrNl9CMTBnLXFTM3dnOXd3R0tDeDVtN3FacU1oWEM2Q1p6T19DZXV4MzlYN2taaVMtckk4NHlhVnEtMS1QVnUxclZ0Zm55YTJlWTE3Mi0xNnQ3SVNVa0NQc2xZZ2h6SEZfbnV0czBORjQ5SlZ2VnNUbHRn?oc=5",
+        "source": "The Guardian",
+        "pubDate": "Tue, 22 Dec 2026 18:18:00 GMT"
+      },
+      {
+        "title": "Q&A: Career and Technical Education Can Boost Early Earnings and Still Lead to College - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR2ZmOGRpRGFocV9Xb3FMYzV5M3MzSkhmWXFNOXVLQXR0eWY1YlZHdEtlSDVaWEExaEZXQWhMY05WMnlCazVwd1lUZEhiSExCQ3MwRjRzSkhicmRTN1FxZ3pmOC1US2ZjQkRWdEdOLXBPTWJkMnd5elplRzNJb3ZRWVBJTUNHOHVjRGgxY080U255cllwZ2I5Ui1YMkkxQkN2c0lTbzU3S2pWVVJnbFZibmlrSHdUT1JVLXg3Mw?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Tue, 22 Dec 2026 15:43:00 GMT"
+      },
       {
         "title": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation - The New York Times",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLTRFbE41dGoxQWIya1k0VHRWZFdkWnVLTktjb0c0QXFGMW1MUjdPcEUzVUMxOHAyWWRCa3hoSjR3WjVoNHJ1SURrZmZwNzRlTUh5TDRDWEZRME45bkpGSFR1ZE8xQURQd2YzbGRyZmJPeWpwMzBWN1FEQk4xbF9nRTRR?oc=5",
@@ -9,96 +21,84 @@
         "pubDate": "Tue, 22 Dec 2026 00:06:55 GMT"
       },
       {
-        "title": "European Union and the Netherlands Push Back on New US Chip Restrictions in Latest Trade Dispute - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORF9EalBES3EyVFJDMzRMMUNGRW50VE9xVzVISEw5MHBPOEhsNktILWR3LWVkNG5iMi1EZy11c1VYVUhsZXAzSHlSRVp6Mlg4bW9RN0ZaUmVXSjBBUjZQeENRblhQQS0yWXNxSlBKdGRnNmJGeDZEUXBiWG1RLWNWTk1GZXBoZ2VJN0VlZFA5dE8waTdMTHl3Z0k1UWFjTURuREhZbUQyWGhqNm1PTzhFbXZFbWt2bXVCNVBMNmZ0ZXQ0V2ptQllzdkdOcjE5VnZFWWhnaFZLOTVFVEROOTVWcUVSUHo3NnEy?oc=5",
+        "title": "How to Write a Resume for College | Applying to College | U.S. News - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMC1JWUhGQ1hJVjF4ZmQ3RW5WbVg2dXJEZE5MZWNBWWJURVR2UTdGblFFTURHN1NuWGprLXFsdjMzWmZ6TGtRclVYZl9nM0dFWGdFeUJHVnVHUngxenpMcDBYckFkRzNWTUNHUFNFNWFsWXRWY0lTb0ltV25MN2t3X1NGX05EZ0FyRUdyUWdLTERxTnI3b29qMDVpN2o1SjA?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Tue, 22 Dec 2026 08:46:00 GMT"
+        "pubDate": "Tue, 22 Dec 2026 15:34:00 GMT"
       },
       {
-        "title": "Chinese spies thought to have targeted US news site reporting on national security - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFc3cF9tZlVEdnQ0RmJIVEFackZMT1ljM3dqUkFyV0xWTWF6NTgyaFVQMlBzR3p4MC1aUFBUamhrNl9CMTBnLXFTM3dnOXd3R0tDeDVtN3FacU1oWEM2Q1p6T19DZXV4MzlYN2taaVMtckk4NHlhVnEtMS1QVnUxclZ0Zm55YTJlWTE3Mi0xNnQ3SVNVa0NQc2xZZ2h6SEZfbnV0czBORjQ5SlZ2VnNUbHRn?oc=5",
-        "source": "The Guardian",
-        "pubDate": "Tue, 22 Dec 2026 13:15:00 GMT"
+        "title": "Insider Information: Common App Filings Hit 7 Million as Applicant Pool Stays Flat - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS0NZaGpzbHAwdGFGVTNXYlNObTl4Q2wzdnBZWElpNkRua3ZPa1hDWXVuV2lGVzgwd2dRd0lPWE9FeGgwZ3Z3OG91Vy1EdVRNYkF3SkpBTjQzUGxyYVV1QWtqY1Q1MnBGNlpiZHQyZmZBWktXdVIyZHg4empVQVhuMnVJdVRtd2l6ZGNfeFpuTXgyWHhmS2wtRUJTZS1FR3R6bFljeVRzcFFLUFBObVpld1hSTGRueGhodEZINGotZHJPN1E?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Tue, 22 Dec 2026 15:43:00 GMT"
       },
       {
-        "title": "Made in America on 'World News Tonight with David Muir' is back for 15th year - ABC News - Breaking News, Latest News and Videos",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSVk4TDlMOVYtdlpOcE44LTFoY1FSV1pUVFpFMm9QRUZ5d0RVaV9zVXJ5SXZZTFJpbUNhMzE1d1ZBbGpjcG1tWE1RTzBRS0F1XzB0ak85d3pwN1JBTU9EWU04bW9QZjBPbkNNQTU4WWdvM2ZVWnVEMDY5ZkstLWZORXNDQVNmdFQwaDVrMy1BblRIZTjSAZgBQVVfeXFMTUFhbnI5Mk9RM0tPM242NzFOTlhtMXJDRHhKTnIybFNWYjVZWWxuODRDUmxKVDhMNzFRU0xIVFdpV2hkY3BNMlpaYmRMOU9FVEhNXzV2U19zWVFEYmUzdjZaUEVsWHg2OFJLVkRlMm9tRFo3a3ZXYTYyLXZhNlQzdndhM1hXckJFdHZFR3VvSnk1Y0ZCenVOY3Y?oc=5",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "pubDate": "Tue, 22 Dec 2026 07:32:01 GMT"
+        "title": "Maersk Says Container Ship Hit by Debris off UAE - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN25WR3JBeWRqXzB0LU5WeGdHWl8wNm04WnItQkdyLUUtaEVwSDB5azNYcXk5OXkxUEVKNUVDRnNWUmp4X09PX0pjbXMydml3YmNVdUhHdkM3YWNnb1BGYTg1QjJENmhHTzNCY0psSnd4RTlGeC1Sc2RGRXc3d2dHXy1JU1FtY2NoUmduQ1hHYzFCWHBneXpvVmZqeUJwN3Jka1VGXw?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Tue, 22 Dec 2026 17:23:00 GMT"
       },
       {
-        "title": "CA university ordered to pay $25 million in rankings scandal - LehighValleyLive.com",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM2JNamxBdUo3d3A5c0N0VUpPWldxeTVlaTFZcnFncWF6ZlpNSmxSOGprcXZzcXd3aUMxWElqb0I4RlZVZnRjU1FubGZNb29XdUtTOWdnVEhRM2I3WjhzOFVXdmRUMVdiekFNend0SF9odmo3OFR4ZWpZalJPT2RiSS1iXzJ2MkhDeEZWVjVWZjVDaEtMV0VoSFJhUHNsQThscUR2ZTk0RFRYbzQ5YW5XNmp4dGF0UjMzWTFlVw?oc=5",
-        "source": "LehighValleyLive.com",
-        "pubDate": "Tue, 22 Dec 2026 13:41:00 GMT"
+        "title": "Here Are 10 of the Deadliest Natural Disasters in 2026 | World News | U.S. News - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNldNcGhBcmNqYWNWYnNTNnJ6TGNHb3M1THBSMmR3bEpCeHNSUGlOZUZhY29BZjN4WmpWSXlDb18wRmNMZWhna0JEaEFuWXhUQTlVVmwxUVVFU0hDNkJzQ1Axa1JieXJMMFJCYk93NnpvWjkxU1VyLVdUbVAzN2hhNEFfSmk0VjRadjJPQVZUNmhmdzBIYzd2Nl9LMjlYbFFB?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Tue, 22 Dec 2026 18:28:00 GMT"
       },
       {
-        "title": "U.S. News ranks worst nursing homes in Lexington, Louisville. What to know - Lexington Herald Leader",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NOFM5ZDl3SFhkcTEzY1g2bXVhYjBXdmZPSFpKcV9ZY1NNSm1VWFh4T1p5aGF5ZTFEbVViekhFS2ppVUlWR0tlSDZmdnBwVHFzcUNHXzhadmNiX25fYmNGSTZBU21yX01QVUR5TdIBbEFVX3lxTE9EZUlDV1ZQbmJDeXhRRWgwdU5uS3VXQlJkd3pPMFBHM25kM2xRMDMyVnpIbHFNNkZXUl8xb1liLXV0Ql9jdVkzSG5la3gwaXM0OUt2cDY4ZUYwbVNHNDkwVWFJcHpPYmZ6OHc0Rg?oc=5",
-        "source": "Lexington Herald Leader",
-        "pubDate": "Tue, 22 Dec 2026 10:02:00 GMT"
-      },
-      {
-        "title": "Jury finds USC liable for reporting misleading U.S. News & World Report data, awards students over $25 million in damages - Annenberg Media",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOHZLMU84d1hFMGdRc0hHWlNFd0RFVXFwal9NZGNtZ0pCOWJIUGQ1MGUtamQ2cjllTkhOZW5mWjZUUDByU3VqSWU5SUQ4OFhUMU5iMWhzV094NlNhemR0X05TNmtkUmhJNERYcFRNR2lFQVVnbEhMdVYxODV5dmVHYUFXRzZscU9BTFFadDZocHo1S3hGWTlJUlVORS1Qd1diV2pIb25SdEV6SnNwWFFFd2s5TDRoNWpsRy1tR09WZ3haMl9Sd1diSkZDZWVSaUNOR0NZMFFpTGhMZHI1ZWd6M1d2VVpaWWN1WUVsSlNJU0o2Rmc?oc=5",
-        "source": "Annenberg Media",
-        "pubDate": "Tue, 22 Dec 2026 06:51:00 GMT"
-      },
-      {
-        "title": "Iran War is One ‘TACO’ Too Far: McGeever - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pYmdDNHlwVE5HeWF0T2FkRDQ0SmhVeUxwVDZ6YXd2bGxXZldGYTR2aEN2bVY3d3Rad1NaYXFQYzJGNzJTVl9HNDhtd21ENmMxelBpSHY2M3cxbjRHUGZ6dzVyZVRaalV6WDZKSXVyNWd1TEFncWlN?oc=5",
-        "source": "EnergyNow.com",
-        "pubDate": "Tue, 22 Dec 2026 10:06:19 GMT"
+        "title": "Factbox-Five Facts About the American Red Cross Headquarters Building in Washington - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQndnalU2RngyZWwxV2NaWmJ6alkta24wSV9PNVB3X184RUl2SHJmcXhWQmJXM1k4WnhyR2UyT0lpeFJFYkhTUEVWcWgzTHladlRNbzZkNXM1dHA3SXo4dDh4b3R0NzlBYnBCekZRSUlabllKdkV6ci1ndnRVS2hkeVBvMlFRWmNGd1RtSnhNZmpjbGdZWC1FNENxU3Z0TmpWaHFERy00Ry0yT3pabUtYR2F6XzI0YjRhOFdFWFhyYVhZNkEyVFNjVDlMOVlmMnIycFdxSHJ0dw?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Tue, 22 Dec 2026 17:47:35 GMT"
       }
     ],
     "local": [
       {
-        "title": "No. 5 Michigan State Hosts Oakland on Tuesday Night at the Breslin Center in Final Game Before Holiday Break - Michigan State University Athletics",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaTlyaDdTTUhBSzEza29mR1RYQUd0Q1hRbmNSWElqNXVoZUhFUk9RZHBkTE1Ma0tBMDdWRlhFem1zdU1PcWc5YlV5WlVoTTVudDc3ZkF6ZkphNDV0X1pXR0UzTnM3OWdQNEhqdFZ5QnAybldhZjBERlJSSFlMOTNJQTYxVGNnNFBSQVhLY1lHUXY2VnpUZl9McjFjR1BJRTBpc19SOERpdGhJbldDSHhXVmpHekYzQmNnaENxMVZTc2xFalJVc0d1ODlVQ2NnZE9XUVUzNUxnQUVWZ2V3ZGVvYTc5S0NSTWNuaERiWkExcTdPRWljS0E?oc=5",
-        "source": "Michigan State University Athletics",
-        "pubDate": "Tue, 22 Dec 2026 10:30:52 GMT"
-      },
-      {
-        "title": "Rob Ezell's arrival plus Bryce Underwood's exit at Michigan football make it seem inevitable that Wake Forest QB Gio Lopez is on his way. See link below ⬇️\n\n📸 Brett Davis, IMAGN IMAGES via Reuters Connect - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3B3YkMxcWJ3OU1rOWl5ZEpEcEJ0SHY0UmdzR3pwTG9NcE9MSm1Hb241N3JOeTBDdnVrSXlpalFLR0VUZTJ1d2NzQ3RCZm9DOE9LWlVsMHVkc3F1UU5QYjNmRGFIMGwwSnVoUnY3cnBZOVVwUGsyWnhMVkNpM211MFB0TGxMeFVUYmhfRDhaOFlFNHI4eFdISUhpQUR6MFhFRWtlM0dnalNGWExEZldRajFjQXJoV0huOE1obHp4d0pPamE1WE9uOWVsWWVIRl9DNkk0ZW1zSGdTVk85Qnc?oc=5",
-        "source": "Facebook",
-        "pubDate": "Tue, 22 Dec 2026 12:30:07 GMT"
-      },
-      {
-        "title": "Detroit Lions Injury Updates: St. Brown, Vaki, Pacheco - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSmxRQkNtaDZYcnVSSjNtemVtcXlEX09vUG1RdUxRcmkzUURZWGUxcmdkNlN6SEQzckktbFhRY2JvTkhadTFIaUxYUDNfbVVac21NRHMtbGYtZlNLb3l4TnMxT2NNaG1HSnEwREhfcTJtX3YyVF95QjlQcjc0TXZOZXFLOEpQWUoxSXZENg?oc=5",
-        "source": "Sports Illustrated",
-        "pubDate": "Tue, 22 Dec 2026 13:35:01 GMT"
-      },
-      {
-        "title": "TWENTYMAN: 5 stats that stand out following Lions' Week 15 victory - Detroit Lions",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3ZYemZyMGI1ME1GTUdzUGRhWXlQcHR0VXl5N3A5eHY5M20yZ3ZnbHY1NEcxQTlFLUdhdWktNFJkajNXaXltSll5eE1YczYtdlZrU2hxYW54X0tqZFpXRFBJbGFhZ3dUNTN0T3FkbmJUcGU3ODc0d3NuT2FqM3pNR0dmejVwZXB0a3lIOXp5Tzc1Skc3RlliRHFyRlF6WkFhaGhiNXhxb2pHQXRIZS04MVdpcW1aaklId09j?oc=5",
+        "title": "Hubbard was called to put out a fire, and he responded for Detroit - Detroit Lions",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb1hmcnVtWFEwWkw2aGw5d3YtdmZmTXVrb3hNMDR3SnhDUGljZnh4VE1WeHBHaVY3ZWFuYzBXVHVQWmNvUkxLbjc4R2JkOTc0aG15SFZCTlRoekZXb0h2VTBaM0VZOC16MVhzamY4RGxraUF0X2ZCNkROWVdIQy1kSTVuaHFqQUUtcFJlaXhpYVhJTDJqSkpUTEJxWFhNWl9kRmVBX2laNVJZU0JScnBXSA?oc=5",
         "source": "Detroit Lions",
-        "pubDate": "Tue, 22 Dec 2026 12:03:34 GMT"
+        "pubDate": "Tue, 22 Dec 2026 17:18:17 GMT"
       },
       {
-        "title": "Michigan transfer portal, coach movement tracker as Jake Dickert era begins - On3",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSDl4b0g5cy11UW95bk9tVnE1YWpocGJnb1EzRzdzOW9KR2xVT29ZZDlfOENiZGlrNUhqakdyUXRUZmJhN1lzSVQ4SS1ySnlxOFAweTNQMDlEQm9OSEtVR05laXhGVHRHdUMtWUR6MEEzVEhFRkZadXQwVkpaazNkOFJUZlVscmhTbjlZYld2eFNPR0x3LWtRX2N4VlVHYkxmRXR3WWpGV3ZSQVNYNFNMcl82Y3FBQTNkZ1JFa1JpLVU5SnFG?oc=5",
-        "source": "On3",
-        "pubDate": "Tue, 22 Dec 2026 10:33:41 GMT"
+        "title": "Detroit Lions' path to playoff berth is very simple - Detroit Free Press",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWGxLTUlFbmJ4aWhZMUVkQWs4U09wTG9NMHBhSU15RWlfWnUyZmdOdVhPeC1ZNUdkbllFNEU2aWM0aENCNWdaQnE2anNTY2ZTYXY3bjNKUG4wek0yMjdNTm5XM0htWnhzUC0tMmlJYi1qQzdGSEp1RTlOVV9XakRVejdqaDJXcG81WHo3SDlPRWF5YlNUVVFyMS1hSzhibldncF9rYlJmbFQ?oc=5",
+        "source": "Detroit Free Press",
+        "pubDate": "Tue, 22 Dec 2026 19:03:00 GMT"
       },
       {
-        "title": "Centrist Dem group releases Michigan primary analysis - Michigan Public",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWFfRlcyMFQ2WU5nMW1jSF8yaHVmeE9nX0VBSTlUSEw0S3NsOThxY2Z4dkZqQUM1dVpnTTJldS1SLUhpZjc5cWY0WFdfZTRab01ZREhORGpyMU1lRExFcDZYaXhZX0ZOZzZvM1doM25LMDBQTnFCMGpoZGVZOGlvNkhBTmlDN2d3MzllbE53YnZoY3JMdXpDZHdYNWtXenJLUk4xV2Y3QnBVYndLVnRJZ0JKRmFzQQ?oc=5",
-        "source": "Michigan Public",
-        "pubDate": "Tue, 22 Dec 2026 12:22:00 GMT"
+        "title": "4 Risers, 2 Fallers After Detroit Lions Win Over Vikings - Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEFpdmZPcmluOFJjc1BfbDgwOERINUJvZHM3QXhJc29YdGFpTHN6MThOVHVXVXJjUENGcEhPYTBvNUpJOURyeW9DT080OWtKQWp0ZVlvcU5WMVROM004NXJubUlKZi1fclA2WWc1Sm1lQzROaTJDbDlXU1pGcjlNOVRER3h2T1R3TkhOSzZzcEM5QmpWRnhaU0Q0QkFhVlJjSWpIZQ?oc=5",
+        "source": "Sports Illustrated",
+        "pubDate": "Tue, 22 Dec 2026 17:27:47 GMT"
       },
       {
-        "title": "Have the Red Wings Finally Found an Effective Third Line? - Detroit Hockey Now",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEpSUXlhZHA3NEhHclNjRmM4akUyX1BYeTJpOW1MQkJxWUhFS2l0SDdXMjJVZDBodnNMWGFfUkxVYktpVDB5Ry1xVkxkQ1p4aU96a201VjhvSEI5U1FsNXBuRXVvaXR6eFNHUmpVeGJmOFBhZ1ZpOWViaXcyNWh4ZFJMaENWR01UamlOd2ZVMA?oc=5",
-        "source": "Detroit Hockey Now",
-        "pubDate": "Tue, 22 Dec 2026 09:00:57 GMT"
+        "title": "John Harbaugh Sends Strong Message About Detroit Lions Fans Ahead of Monday Night Football - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXRpTFc4UFZhaGx5NkhoTGU2enZWaHNHT2J2ZExyTXg3M1FLVkptREVaR0NsMTcyR2pFWkJXOU1tWUFXaXhoUWkwMzRxZTBpVnlSRlRsRV9CVjlPNXlncW5wSVFJOWY3R01VMkstTUJjM05feFc4XzVqY2F6U2ZZTTdFdHJ6MWEwYWFOdy1uWHQ?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Tue, 22 Dec 2026 19:07:09 GMT"
       },
       {
-        "title": "Michigan 81-44 Detroit Mercy (Dec 21, 2026) Game Recap - ESPN",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tLW43NnVlN3l5NjBLdG9SbncxeHNVRGoyYnVqNHZuNnktOGpXQzJIUmpfQmdlVFd6TUIxVzhrS3NPYTFxUFZrMjJMeGV3eUJHQ0xDeVpaVkdPNWVic3RRWjY2dzE0elNTLWxIZzV1MTNfVU4zQWdfNQ?oc=5",
-        "source": "ESPN",
-        "pubDate": "Tue, 22 Dec 2026 13:07:30 GMT"
+        "title": "Invasive silver carp DNA detected on the Grand River in southwest Michigan - State of Michigan (.gov)",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWHZSR2NyMTJhdWZPOVRQci1VWDRXa0RnWFliMjh6V3liQ0gyaHNNcWExRFBob2VsZ09HazJic0prTnpSSldFYVZoa2I3dXMzM0FBb2MzZWNvaDgxczZ1WE02WTJVR3c4SE4zOHpMOHhQZVVmbVJoZlFleDRoR05xcVZ6UEdYM205OXdqYlVoV0liU2h0TktaeHVCbTJsX0RWbF8wZzdzZUttNEJLcWJPMDBVcTc2a3RneTZiTXBBZElYUU0?oc=5",
+        "source": "State of Michigan (.gov)",
+        "pubDate": "Tue, 22 Dec 2026 17:51:42 GMT"
+      },
+      {
+        "title": "Baseball America projects the Detroit Tigers to land the seventh overall pick in the 2027 MLB Draft and take another high school shortstop. See link below ⬇️\n\n📸 Rick Scuteri-Imagn Images - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTDFXUE5fbUg5blNNX01jRXptbWwxQWpiVUNCbU5WWnIwWTVsdkR2YnFuZ203WWs4TWdVQXp4dUQwOHVuTmdWdTlrbkd2NUhGeW9sMV9rRGxnNGRINW84RjRuRHdWS0hUcU81NEpOOE1GMlhVUTkxZFJ2RndLS3ZaMFlDb2xnZE1aU1BZWllTVzVUWnhIODFJWDNKaGw1dzhGMzQtSnFzdXVwQU04dnBHalREVHdyQ3VEYnd1eV9zU2RlamxQWS1rWHdla19IX1RlQU9oVnBpYnRFd0lvUklF?oc=5",
+        "source": "Facebook",
+        "pubDate": "Tue, 22 Dec 2026 17:07:12 GMT"
+      },
+      {
+        "title": "Huskies host 60th GLI at Van Andel Arena - michigantechhuskies.com",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0Jab3JKY0JMc0E1Mk9uRW40dkloUnRRNFBubUtsNUJwVVRNd095dmYtRkQ5UGNCTnBUUENSZFNQaVpVNW9jQ0tTYzNnQ2RSMG1KeTZDbkRGWWUxaXRnbFRLNFQ3Yzk0MTZ6Uzk5YTVGLU9kSE9fekptdjlPRVVzcmViOVp2a2E4dE1vbURaV0JraXVILVhFT1NhRjhwRERmYUE3UzFYdFNyQXplWWc?oc=5",
+        "source": "michigantechhuskies.com",
+        "pubDate": "Tue, 22 Dec 2026 17:38:20 GMT"
+      },
+      {
+        "title": "Detroit bassist Ralphe Armstrong, who played with Marvin Gaye and Aretha Franklin, dies - WXYZ 7 News Detroit",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRENDQWNnS1R3SDdDN3NwNERucUFQem5FYnUtQXV2YmRjZ1ZnbjJ3V0k1RjkzZ1ZFZ1pZOWZkTFM2emlpMi13MUp6eGh5WTRDWjRkb2RkZ3dlY29xS0FKckhqWTh1NDc3S0N0R1ExeDBsYWdTTnlpYWVWdXRMU3I2WFV6ZlFtTEctby1obm9VR1NmbHh1TDliZEw2M2lKU3RHaUJrMjBZOS1uTjB1dWcyUQ?oc=5",
+        "source": "WXYZ 7 News Detroit",
+        "pubDate": "Tue, 22 Dec 2026 17:35:21 GMT"
       }
     ]
   }
