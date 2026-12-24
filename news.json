@@ -1,68 +1,92 @@
 {
-  "updated": "2026-12-23T20:06:40.910706+00:00",
+  "updated": "2026-12-24T00:25:02.425610+00:00",
   "feeds": {
     "world": [
+      {
+        "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks - UN News",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhdUVUb21uaFpJcDkwUTd6dS1PRm5CeGtyQ0dHY045dWtRT1ZPSDl6enNmeGdpVkJHdWk1Vm1UYTNZM3pkSE9kMXhzR3dfSVNILXphSVlBSQ?oc=5",
+        "source": "UN News",
+        "pubDate": "Wed, 23 Dec 2026 21:30:08 GMT"
+      },
+      {
+        "title": "CDC Unveils Plan To Win Back US Measles Elimination Status - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVhGUzVfaUVrS0xrQjVYZ0Z0TFRXWWNpUEFDNzl1dDlJWWlDNUJuUEZ2RG9Gd1JwRFZOUHhLTkFhX01xUVVCT3BKQjNJMS1ROFp5NVlublJOS0Q1N2tnelh0N0xIUVhXYmt1aVEzeXJ5OXZJVi1mWW9nQkhacWhjNUg3clBHTmhydGFJYy1zVFdTTEVUNU16SDdvLWpqOHFMUHlKNV81bXFYbFhXQmNGZVRNdXFpY0M1alE?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Wed, 23 Dec 2026 17:08:35 GMT"
+      },
       {
         "title": "The Valley Hospital Recognized as a 2027 Best Hospital for Maternity Care by U.S. News & World Report - Valley Health System",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeUMwZV9vczlyelhXdElBS1NzcVMzNkJmbkktV1ZWY1hhandMSXlCclVGX0ZKbFJGOVNQVmVKNG1GTjRLSmdWR0NaNmh0X1BQdDE2eFgtQm04R0JPNGUyZ2lfTXc5MzZaNnJibUZleGhrcVg3WHhhbWtWUUlTS2xuQkFiYjdiMk41Q3lLaDh2Y1RXVzBMUElpNHBNVk1mS29sTENGa2pFbjhWTTY2WDNvd2RXcnVpbzZBQXdn?oc=5",
         "source": "Valley Health System",
-        "pubDate": "Wed, 23 Dec 2026 16:52:30 GMT"
+        "pubDate": "Wed, 23 Dec 2026 17:02:31 GMT"
       },
       {
-        "title": "College Conversations for Families During Winter Break | Applying to College | U.S. News - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUV0dXRqZldEeld3QUl2TGJvQTl5ajVwcjJKZ2NxNVFUYzY1aXZGUWRqNDJNTk5wWGdQZ3hQLTBwV19weHYzYV9sNkZreDRXLXBvdG5Pelp5dEgyRVFpWU5XYnZUOEw3b3kwcWRzQkc3MFk1ejFsRHlnTHAzSVpXOVdLQjRLMGttVm5FdnhWQ01vbmxHbnpvTWs0NWJuV1dUdHg0WjlIc1FGVE1KMkQzVWZZWlQ0OG1aeDBR?oc=5",
+        "title": "Three people killed after warehouse under construction in Texas collapses - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01UFU4eGtNajBzcEtpZk1qeFNxOGhBMHhFQjlYTzlTVVA1WUVqM2M3ZldvVTE0aEl2UDQ3MlFfMTVKUFJrbUNUM1ZNeG14Vk1nMDZVX1A2aUt3MjZpYVFJSjllZFVZbE5zbHlTMWcxdzA4TU9LXzA1MDF6bkNHUQ?oc=5",
+        "source": "The Guardian",
+        "pubDate": "Wed, 23 Dec 2026 23:56:00 GMT"
+      },
+      {
+        "title": "US Judge Temporarily Blocks Trump Effort to Deport Somali Refugees - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdU82eWRXek8yRTF2LUoySThDYVVxX29UVWZ0dmFkRnpWMktHNXVzTzhMSGRTSUtSeVhyUUl5YnZLT3o1NzhCRHhkMV9uX1FaekFXYWIyUC1PRERRVHFlb1FfZ2hjbGNub0dmcTNBWmlETHhGZDZsQ0ZnQXlSai1mbDlaV0JIY2ZmaVlYc3JmeEw1blBMcEdmcjU1NXZ6Vk5oeGtyTjZlNVk1eks1TUxrLS0wRFo1RlZIanBqMzRlREM?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Wed, 23 Dec 2026 14:11:00 GMT"
+        "pubDate": "Wed, 23 Dec 2026 17:43:00 GMT"
       },
       {
-        "title": "Top stories of 2026: US - Research Professional News",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaU1tVnN2RV9MRS1BR1lKaWVwX1BsUlNTU1hvNFJmdVlfNW1qaVNBQy12UkVReWItelhwNTVxeFhtNE1Ea2Z6UEIwVVFwSjZLVnJSdFdpWGtfQm1Xd053MkNfR0ZaejU4MmxEcV90TzdxNlRDUC1CTFVRZlpyRFlreEhDb3ZnTF9DX2Y2bXQtdWs5elZubzZscw?oc=5",
-        "source": "Research Professional News",
-        "pubDate": "Wed, 23 Dec 2026 16:56:41 GMT"
-      },
-      {
-        "title": "The state of AI in higher education – US professor concerns - University World News",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9waTRudkZ4aE1CYzQxRTlHVTdmWHhFbV9YVmxsdzZmdmlGbEVMakZla1BYVmdyLXN3TlhJQ0x6YkdrM3Q5Um9fZUVzazduWF80R2cydEVVRXJUVjI0RVZjRE0zQzdJNWNVbnNjMTdzQ2paNWl6d1hv?oc=5",
-        "source": "University World News",
-        "pubDate": "Wed, 23 Dec 2026 10:08:34 GMT"
-      },
-      {
-        "title": "World News Quick Take - Taipei Times",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yNGxDMXlqbjNxYUUyR3dFU09EbjUxVkJYZXppV2F3bkFhbTZNeVlVY3ZXc3JBcV9sSTMyV1RiVFpVcVM4czE4VWVCc25KMks4bkZjcEN0QzVqLWpMMWpIUS1QY0pIZjVHdWxadUQ4OU5jV3M2NGtyeQ?oc=5",
-        "source": "Taipei Times",
-        "pubDate": "Wed, 23 Dec 2026 16:00:00 GMT"
-      },
-      {
-        "title": "Democrats Demand Answers on Trump Overhaul of US Public Lands Agencies - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGt2cGV4SWdnN1RXRkJMVWRWM3hpWFE1UlB4MzlaMGlWaDVmc0ctRGhuRm9tMXVoSUtiWUp6bGN2b0JWSW9mVFRLbnlWMlVvM0MybGktT2pvODFfRVZHcF85NE11UjhuVUNzNXZPcVNUNmxybEtIMGxXLXVmUTNTNDhBQTZ1YUVMWUo4RHNucDNZVGN0T25RY28xWmlGLWNsQ0RPY0NlQktORXhCaVp4NUhHWVNhWjRKbUxFZXFZWXN2VVJmWGc?oc=5",
+        "title": "US Energy Department Proposes Rule to Restrict Foreign Equipment on Power Grid - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcG5sQW1zcGhWQVdFWmc5YzI5VUZRMHMyc2lHOFJQVTFxN0hIcjR6bVRsTEpwa2lSdXVKU0ExbDlzVTNxY1J2THBEOHdVc0ZRME00OEpBc2ZmQlNveklOMjdMYW9OZV95dkxqcDR3ckxudDNoNHlTRWJ6YzB4blpyQWNxNGFYU1U5SHRuMHQ4QU5hbWp2bXdEU2pRcWJHOUdxU3VEME51ZVQ4Wm5sRDlZZTRqN3Z0cTFJNWdtRkxOS0l5WGFTWFlETmhJa3BhVjFk?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Wed, 23 Dec 2026 18:52:00 GMT"
+        "pubDate": "Wed, 23 Dec 2026 21:42:00 GMT"
       },
       {
-        "title": "UN Set to Give Final Approval to Catherine Pollard as Caretaker Secretary-General - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZTI1eW41V2Fja1NSZTlhOTFWcGFadDFkb1hNdk1uRVpZTWRCWlNZT01JY1BpNnh6bWhTa0dMZzBxei12czFUVDlERXBVdzRVc01tem9PNTh5ZzVSUl9IZlpSQWxmaFJMMVJPamdlQ1h4aEMyUzRtZU1EOVByVkxWWk94VDJ2ckQ1OXVwNkVvV01GNXVnd3hucjFRVTFNejVxb1NmY2pZdndZV3N0ZTZ3em42bXhYWmdfd3lhVk4yYkw2cDFiZS1FamFBZmY4dl9j?oc=5",
+        "title": "Brazil's Rio Issues Highest-Level Heat Alert as Temperatures Soar - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMW1WSmc2Z0hyVGIzT2wteE0tbnFuUl90OWltWE5xOGtLczVhenpDTVZhbkp4d1BDWkRFeXRzZ1NUeHI0WnpKclV1R0d1LTlaMXo3X2txM192ejdwOWdOSWlucWtJTG5SdDRiUUVFMXJXUmdFVnk1bWYtWmdIV2pMVXhBbVhxR3pwMlh1eHF4MURKdjVuSkpmOXRzMURCN1lGaVFGc242dmVyTHF2M2YwM0hxWjZHUQ?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Wed, 23 Dec 2026 19:17:00 GMT"
+        "pubDate": "Wed, 23 Dec 2026 23:03:07 GMT"
       },
       {
-        "title": "Mexico Prosecutors Move to Drop Case Against Novelist Accused of Inspiring Killing - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEo1aHhsLW5aaWFLb3htbDRqQlZtdFZqenp2dTdleTJLX0hNWnQyT3h2X3NDVHgyb1ZSc1ZxU1d6NVhnVHd0VlNvamxHSmlwVVc3anV2V1lBVGxFQjU3LUxQdjQ4dzZkUWp0QlNSMWVOOE90c3dDUnNaMkU1bTV3dzR5SlJYV1duemk0clhpZ3FaYWdkTXNLeXNiQlFWd2l1S2ZONGZ5dzFPSU9QUHhwNU91bG5YMmJGMUNJTHczbUNQX1d3akx3Tlc5b3ZxQnVSWlE?oc=5",
+        "title": "A 5-Year Farm Bill to Expand Ethanol in Gasoline and Delay SNAP Changes Becomes Law - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTXpXSFFqM3F3eExmeEItYWFGNDMtTGVoeGVfQmM5TERaR0QwbUI1eEk0RG4waXBCYTE2Q0EyS1RkQm1ZR0dxbWEyb3NMQmJTNVc3QUtVMDRmYzdIOEpFMDhLRTM2ODdDb1lWYlFYdWlIUTFTWDlYLXlBUVBWYmhDX0pSeGVtZDhNWVdqRTdtclZ4V0ttb0Y2WU5LRmd5SkZMMno0S0hQYm1EREduYUJvU19QVFR1b2wxQmZqR05HZFVYOUhQNXVYMkt1cEJ0T3FBWGd0NXBvTy1wVktVa0EyempIY1E?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Wed, 23 Dec 2026 18:32:58 GMT"
+        "pubDate": "Wed, 23 Dec 2026 23:11:08 GMT"
       }
     ],
     "local": [
       {
-        "title": "Lions OT Penei Sewell has season-ending knee surgery scheduled 'if needed' - Detroit Free Press",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0tvTURtRmQ1N3hfNXFQSkt5S3hRTTZQSVFuSGZKdkxwUzMxVDBSeXlSVGFobDVJbU93dV9SMzR1MDE1TThDd09jR3d6U0pBdnUwSnBIc0JmXy1Za0d1Y0kxOENrR3EyZE9vWk1jZzh1d2JSMmkwVVA4UThmeXR5ak4yaHZWMjkxUzI0emJld01qRHJQdTlNNnhTVDh0b2xvd0VTZ1VhWEMxXzRnWnJiVUlmMFR0SExYT0RxUGdvcm5SS1ZJLXZRUA?oc=5",
-        "source": "Detroit Free Press",
-        "pubDate": "Wed, 23 Dec 2026 18:29:00 GMT"
+        "title": "Former National Champion Michigan Running Back Announces Major Decision - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFRsU1l1WjJXU2FodjdNV3Z6V1VESDl6bXRxR0dsd0tHQ2tYQUExTnlkTlpkR2lQWjlqUzF1bklYVklCSmVNeHEzZFNabDhQRUdtXzFOcXlfYzduMGxMUWNzdWVvV2hhdHotcHRnYTFiZnpHWW5ub0hrWU5KUDdfN2xoRzNJeUJZemdMelNJbmlDUVdtYkFRSTB1ZVd3c24xWDRQMGcxZktkNHc?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Wed, 23 Dec 2026 19:01:52 GMT"
       },
       {
-        "title": "Detroit Lions Give Penei Sewell Update, Unfortunate Cade Mays News - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1habkdWalFtQ3dkX29uaU9jQ3NEZzAxWXhfbTZacmJwTTZpeXRDTkJIU1lqT2ktRWt3SThqWEd1aGNnbHFRZWNNcEg1U01OTmk4Y01TSlRjc0xJRm0tS3V5eXNSc3AyVk5RVVNGMGl3MEZKVGt6QmYzOFBZa2tjU3BhT1lfY0NtUW5OYjJWYjhIMFhyLUNJYmNURVl2Slo5?oc=5",
+        "title": "Jocelyn Benson chooses new leader for Michigan State Police - The Detroit News",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOekw3Ymo0QUVoX0tCTkFyQUJFMjZiNzRzX1FBaXh3TC1UeFhpejdIRTVEX2hWemVzRDhGbzV6am0yWWhPYlBKREJhS3g3NmJZZU0xR3JBcVZ4Y0ZYem04S1pLT3B5dmFzNFZjazNHQ2dLVmZPX0lDamkxc1FIeHg5V3ZCdzJxb0VXTUh1Wm05bGdxLW5RdTBvZU5oTUpYMlVYbzY4QVFUYXY1ajAwdldrLWN1MmNYeWhoallkTFlSbWtibzVfMm5HZGloMEY?oc=5",
+        "source": "The Detroit News",
+        "pubDate": "Wed, 23 Dec 2026 20:55:00 GMT"
+      },
+      {
+        "title": "Winter Storm Warning issued for parts of Michigan: ‘Significant travel impacts are expected’ - MLive.com",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc1UwVWJIT08td3B1aUNGaFRuYWhGWk02cERiR2w1WmpvQWJEb25EelpmRjdMUkZJVnpDSV91VEpLbncwdFpMWVJWR0NmbXkzYjBJZkZ2YS1yVWl2ZFZ4RVNlcHd2d3ZHdGRMRTNNZE9BVVl1OXRuOUlRZDlkWlJhamIyc2djVDVhLWF5VC10U0tJUnQ1d09iSTBBem9KNm5ldlFVLUtVb2h4WHhTcS02R3JtVFJ1WGtPcDZSOElYUGlrUFRaU2VDdTV3SljSAeABQVVfeXFMTmZOZDNTSHdCbld4c1NVVy0tNjdseVQ4RUFuVGRXMTBIdlh1ZEh3Q2ZpdzVBbVd6aVZHUmpGRTlXdXNvT0ZDTjBwUXN6Y2VxNlpaM0IxZjFkYWxVX0lJZDlQaWxuMUJGb3gwcWkyNWVSR0hockUyZXpOWUNpU25VenVaSVZ6V1JCYmVRc19haDhZaTZQLXBlVEs1T2xSa3NmdnIxM0pDNFAwMVgteUlRYllEaVJlQk1fdnFvczlCQzgwQjVIVmtSWFhwTHQ2RDhmeTdlU2xfS0JGeFI2d0Roa3Q?oc=5",
+        "source": "MLive.com",
+        "pubDate": "Wed, 23 Dec 2026 21:56:00 GMT"
+      },
+      {
+        "title": "Lions OT Penei Sewell has a season-ending knee surgery scheduled 'if needed' - Detroit Free Press",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0tvTURtRmQ1N3hfNXFQSkt5S3hRTTZQSVFuSGZKdkxwUzMxVDBSeXlSVGFobDVJbU93dV9SMzR1MDE1TThDd09jR3d6U0pBdnUwSnBIc0JmXy1Za0d1Y0kxOENrR3EyZE9vWk1jZzh1d2JSMmkwVVA4UThmeXR5ak4yaHZWMjkxUzI0emJld01qRHJQdTlNNnhTVDh0b2xvd0VTZ1VhWEMxXzRnWnJiVUlmMFR0SExYT0RxUGdvcm5SS1ZJLXZRUA?oc=5",
+        "source": "Detroit Free Press",
+        "pubDate": "Wed, 23 Dec 2026 18:53:00 GMT"
+      },
+      {
+        "title": "Hudson Hollenbeck Shares Emotional Goodbye to Michigan Football After Entering Transfer Portal - Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM01lSW03bWs1NWMyR0pFZ0ExTnBoVTZuSUNYZzdDLU8xVDFVRFRKQlhEdDJoVGhUZzFRY2tIRlVUNzFCYXQyX1VsUWNwVUk3R3pocHY3OXRPeHJqbkswNW5WNXZSUnFIbUcxdjBYWmxKdVI3aklmRF9TUk5BY25oamZORkp5N25iQmttcDBOTDhnS3RCdk5nenpoWURVYlprUzZYUkl1X3BrWEl3dkw1eXhlMTU?oc=5",
         "source": "Sports Illustrated",
-        "pubDate": "Wed, 23 Dec 2026 18:04:18 GMT"
+        "pubDate": "Wed, 23 Dec 2026 20:00:00 GMT"
+      },
+      {
+        "title": "Gov.-elect Jocelyn Benson selects new Michigan State Police director - CBS News",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLV91eUlXbzVNYnVLWUJNUmpENFVicDJCTmlDdFJpTTR0ajhHOFhJRzlPTWlfeWtPOWtRSkVlYzlMdlREbnVhd0JnWXFxRk4xZ0ZUYV9sT24xSWpHbm1fNHEtR3lSdjY5OVlyNDF0RUxGcWY3N2pLZVZXWGs5MW1tSllPYWhGVXh2VVhNSFg1eEEzQkpCcVFHcQ?oc=5",
+        "source": "CBS News",
+        "pubDate": "Wed, 23 Dec 2026 21:15:00 GMT"
       },
       {
         "title": "NFC NORTH: Where all four teams stand heading into Week 16 - Detroit Lions",
@@ -71,34 +95,10 @@
         "pubDate": "Wed, 23 Dec 2026 12:03:34 GMT"
       },
       {
-        "title": "Giants’ J.J. McCarthy And Running Game Test Detroit Lions - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcjVCcXV4cTYzQS1hS19ZdHZvR3VNSVNFNjVUUWtSaVJQRVhQSnhFUjIyYWxYWUExUzFmUUtTLUZkUXBvVjlYQWdoTFdFS3R4SmExZUVRT2tRQ0NGSExwYmFhVzhSS0JGWFpsQWJlYXNrenJpaE9qZFphM2tpbU5JWEJtOExvaUk?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Wed, 23 Dec 2026 15:51:49 GMT"
-      },
-      {
-        "title": "Western Michigan softball announces 2027 schedule - Western Michigan University Athletics",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3ZJUkJUTF90V2ZvUE53SDk3QmVncHpEMFdkVGFudHJadHEwSUFVQmZ5eF90eGtCZkx1RXpiZmJYV1FIYm9UeEI4a3JNWUMxc1A1SDB5azctVTU2VDF3WXZ5THN1YmpnMjZiMGZyeGlSaGlZc2lfNkhOUEJhRWdNUWdFeW5vVS1aTF9TNjZKN3ljMFgzV0FneXFUZXh4UFhPQTNqMQ?oc=5",
-        "source": "Western Michigan University Athletics",
-        "pubDate": "Wed, 23 Dec 2026 16:55:33 GMT"
-      },
-      {
-        "title": "High winds, winter storm threaten Michigan holiday plans - The Detroit News",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNEdvNm00TFM2M1JhVlZuazdmby0xVnBiTHl3ajJVT2tWY0pRRzZiVHdVa3Y2XzZzVHF2Zkw0bmtDbko1Y0pGMGIzclNGOGJnakNMb3NIZzR2QXV2OWhIdnAwQW00MUFKVDJrTWtWLUNrSTdNQ292RVpsTGlkcUhESHdNQTVocVRxRjBnR0p1RVUtTUNtS3M1VjhHR1RpLUdNYVlMVVgwSk5sUERsN0JzYWRQRl8wQzB1S1NyRXVRcw?oc=5",
-        "source": "The Detroit News",
-        "pubDate": "Wed, 23 Dec 2026 18:26:00 GMT"
-      },
-      {
-        "title": "Michigan Weather: Tornado threat, 60-degree temps and snow all before Christmas - MLive.com",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdlNHckZGcW5IQkkwVjhXR2g5ZGZkMWYxeTdmeG5ybTEyTlNfaUhDV1RScjdKUFZGUnBUbExBQ2E1MktUOE1OdXhtbVBFR09zMkdzb3c5X1JPbzlmbXE3dW1qc2RwblBMLVJieXFBZFRUeENwb0ctY2h1QnhzSVhnNzdpY0FWbEJwb2J1SDNxLW1EOFNGRnVEZjdJTW5adWlKWWV0TXpSWmVqZXVBQnB2YkplalNzY0xZVlNXWNIB0AFBVV95cUxOYXFUT0FNMHgxQ25EYm5BU1RfQk1wNnhSWE1YOFc4aUJWd1U1Rl9UdUgwbS14Z2F0MnVpZnZJZUxZdVBqVV9ZeFZ6bEZaVERLbGF3a01KeUNLM1BNUERkRVB5YVRMRl9WcmV6TEFxZnV5RlJ5ZlM2OGw5TENVVWVITVU4Rlk0SFMtcWIzSDk1M0JBd2VseTFlS3FqUmxfQnIxbllZSU83ZzVKLVctUFgxMmtGZ0JhU1FaRGlRY3FLWkFDZ0xDM3h1cWE1RmozZ3M1?oc=5",
-        "source": "MLive.com",
-        "pubDate": "Wed, 23 Dec 2026 12:00:00 GMT"
-      },
-      {
-        "title": "Film study: Ahmed Hassanein’s improvement, Trevor Nowaski’s role - Pride Of Detroit",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaG54N2dIT2dQTTgxRTBtYkxxd3NwM1JLQjVubHRxbDdnOHpiNjdLZlEzLUdwcEM3X1FaZG1kNWhoenl6aENvb1pQZVNvRk1MTzhudjA4bXVuSjg2U01DU3ZGRTd5MzZhSnJQYTR5VnBJWEhKc3poaTJWaXd0ajBtTlBFZm4tSF9saDNDa3kyYXRZRE9lRV8yb0VJV0pUZEJMUDl0MmZaVkZVUW92Znpqa0xfbWxWc2lMMlpQWGlTWUVGRHJaWEtoU1FhN19zUGM?oc=5",
-        "source": "Pride Of Detroit",
-        "pubDate": "Wed, 23 Dec 2026 15:40:15 GMT"
+        "title": "Nightly Flashlight Show Brightens Holiday Season for Pediatric Patients at Detroit-area Hospital - Cancer Health",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjBQRTNtckt2OWRBMVBVUkZNU2MxcHptREc5NFl6Y3BKZkZVMmNkN1R1M3hJelhLZ1lQeUg2Z0JuSEVqTW5EZzNMUm9DTVgtd2JuOGlSMDljREVsMXBpTmtjUmxlNnVDb2RFT0p4TVVXY0JfZTZTdGFZRWlwYlpsaFFZZnh2UGNiN1hMM1lsRk90Qkd2czl0S21qcUtJZm9NTnZBSW9rOWpSUkpYcEItdXV1VmpPeEZRa3NQbGdVQTFES2c?oc=5",
+        "source": "Cancer Health",
+        "pubDate": "Wed, 23 Dec 2026 23:04:16 GMT"
       }
     ]
   }
