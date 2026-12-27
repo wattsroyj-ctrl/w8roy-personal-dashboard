@@ -1,12 +1,18 @@
 {
-  "updated": "2026-12-27T01:48:12.456266+00:00",
+  "updated": "2026-12-27T08:30:25.580358+00:00",
   "feeds": {
     "world": [
       {
-        "title": "How Does Washington and Lee University Rank Among America's Best Colleges? - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wM25yZWNRdXV4NGJSQTl4Mmg2X2VsMl93WFJhakRkTXBWMEJmNXdGWkRNdkRHNWdIb1prLTlWTzdGbjlzRUxabi1Qbl91RnZqc19JN1lSQ2syYTB4MXdSMDBBNlBpZXg4bURVMw?oc=5",
+        "title": "Israeli Military Kills Hezbollah Commander, Group Says - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFY5N1Uydi1LSHI3cnFGWVJLUjdfNFlUbGNSSWVfUTB1cnBMWXZWel94VXEyUVJISW5KaEVoQmtHQTBTYWNIVHdUc0NJdHh3UUkyUjRCR1YybW9aV1ExUG9yWXhoY0ZGa2lNLTg3eGgybFpBXy1sTmxhX0w2dElRT1VPZl9tNzBlUmxaZlE5cHRkbFdjcXFhUUdiRHN2QzJkRkhtb3ZHNlFKc0FtRWc?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sat, 26 Dec 2026 10:08:32 GMT"
+        "pubDate": "Sun, 27 Dec 2026 06:51:58 GMT"
+      },
+      {
+        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aTXN1RjRXX19CS1M2amhlNF9jLXRtNzhnOGFZRHpZNlBsZ1J5X2VEV290Q0hOV282RnZTb1h1cWxhYTBrSWo2RG53V292ZENkcDVNMGo4b1RYYVk?oc=5",
+        "source": "BBC",
+        "pubDate": "Sun, 27 Dec 2026 02:07:06 GMT"
       },
       {
         "title": "Wave of US military aircraft positioning near Cuba: AFP analysis - AFP.com",
@@ -15,60 +21,48 @@
         "pubDate": "Sat, 26 Dec 2026 23:02:32 GMT"
       },
       {
+        "title": "Dec. 26: Storms threaten post-holiday travel, Cuba on alert - NBC News",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSHE0R1MzaExzanlXcVVUcW1EOTA2NkxORTg3dklIZnl4enNWQmtoeXdHRnVUNTVka2xKdnJIdHZXb0I5MGlKV29IbURCOUhjbmpVNnFqdEhIcmJOV2xoQnNMMllpb1RtdVFLVUN4bG1ranBhY2JTcHVaUEhEbEhjbmhPN2htV1JOLUhWOVlaNmNFY2N0NHNjdXVLNFFPZkV0Q3c?oc=5",
+        "source": "NBC News",
+        "pubDate": "Sun, 27 Dec 2026 02:38:26 GMT"
+      },
+      {
+        "title": "The official news source of the worldwide Bahá’í community - Bahá’í World News Service",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oMDdoU3BnNFllMG9lbHBYSGRhU0haSXR0LXEzN1FvSDMtazVZTXlSTDNTSHBmeWt3QWlXaklzX2taY1ZVNEh1Y0V5ZjNmMnhENVJFTUlLVzN6QU1NOWRWTVAtc2VtaDBMZnBxdTdnNUJ1aF9a?oc=5",
+        "source": "Bahá’í World News Service",
+        "pubDate": "Sun, 27 Dec 2026 07:05:01 GMT"
+      },
+      {
         "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa - The Guardian",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMGJiNlpCeUVURlZDVEh1WUgwY2hNWmxkUTZqTDdpQWpBMEdRWEw3YXlwc2M3Mmg2dFk5NjNrWWhNdVpwU09ZR1ZZRDJTUG5zcGpnMW1wdWVZWDdQTmxId0RTaGVqTWJjRzJWUXh3aXUtdVZreFJ6TmtHN3dGbjZmZ2ZYZ2FjZDlKVkxldg?oc=5",
         "source": "The Guardian",
         "pubDate": "Sat, 26 Dec 2026 23:44:00 GMT"
       },
       {
-        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aTXN1RjRXX19CS1M2amhlNF9jLXRtNzhnOGFZRHpZNlBsZ1J5X2VEV290Q0hOV282RnZTb1h1cWxhYTBrSWo2RG53V292ZENkcDVNMGo4b1RYYVk?oc=5",
-        "source": "BBC",
-        "pubDate": "Sat, 26 Dec 2026 21:21:45 GMT"
-      },
-      {
-        "title": "U.S. warship spotted near Cuba as Trump weighs military action - NBC News",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1Rlby1iS1lJLVVmbTlpUkhjaUNOOGV6SjdzaEVrT0dhbmY0aWVGWkMwLWd0dkRTUDhxRVVVLWVwbEczTjBISHZtMlZPcW04cVdPWU4tTDh1V1p5ajMxNXJkeW8wWlBIOTIyZnItY3dvSnFvR2dLbjFsNTYzNWt3ejZOWXIwa0NWTDVmMzNmZGlHY3I4d2ZUbXNlYVREQ0U?oc=5",
-        "source": "NBC News",
-        "pubDate": "Sat, 26 Dec 2026 20:58:34 GMT"
-      },
-      {
-        "title": "Local 10 World News @6:30 PM - WPLG Local 10",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkRDT05nNXhPdjYtOXBLNk5NVEtlWmxaOHA5MHVENEFvN2ZybHdjY2wxVnhKckJZTjg0WTJJdkJ3MWFiUzdhWnMwaW0tMFR2djViTjRCa2tHRVptbkJoUFpDR3NSY2RjRXR2RUxQazREeEg5X2VQM2FfTmlXNWdMeGY5eG9TZw?oc=5",
-        "source": "WPLG Local 10",
-        "pubDate": "Sun, 27 Dec 2026 00:17:17 GMT"
-      },
-      {
-        "title": "Perine's Strong Running Gives AFC North-Leading Bengals Boost in Crucial 41-23 Victory Over Colts - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdEkxUEZzNENmUzk5ZkZpb3RkUE1lQkVObjBNWDJvSVZ5T2lxMUJocUY2b1hvRWZOY01vWThjMHd4Y0dlV2owWTRTY296c2lnX3RmV3lxdThYT2NuSnpKZTgyck9DemJfNFRyU05IR21SdEttMzdoWmYyRVhSSG81cWRKUGo2QzZnUkJNVTI0djB3WDdqclBiU09MOWdpS3FxRTBUWnRVZHg0ZnptdF9LUlJKOWpvdVZTM2Vhcjk1eWJQTEU2VGtYVmE4NWtTZGtickZiYUVMUFFiSEV6WEpFTHRqbFhyUQ?oc=5",
+        "title": "Pro-Netanyahu Protesters Clash With Israeli Police, Set Fires - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjcyam1XM1RlZV91ZG9fUGJzbTBDRm15N0VVTno3QnhWZ3JJQUJORlBhc2JQSkdWRXFKMlJPVkl6VGowdjAxRm45QjRkNXR1WmVVckw4ZXo4Y3R4SHNVZE5JTTRpOW1fbHJnS3FSQ1o2eXQ5MWNEdm9jbUx2ejkyb0ZNcC11V2pibDVJWFRjaThpOE5kNWNHbHBrNzNCZno3b0k0VklNekp1MkJWc1pyRGRKejY?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Sun, 27 Dec 2026 00:53:00 GMT"
+        "pubDate": "Sun, 27 Dec 2026 06:51:58 GMT"
       },
       {
-        "title": "Serbia to Choose a President in Vote Overshadowed by Deadly Munitions Plant Explosion - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVi1kN0JvRm9MS1c1ZGZHWkUzY01VblJsME1xLXZEektraS1UOE5UTVBTQlZUajBITkwyakw2WE1YNG52YzlNZlZpVURqeDBVVmhEMG5RclM2WkVyWmFRNmJ5THdUM1JNQW9QMW9XYjdIbDRjYnljejU3SUR1dkF0SXpDY1Q0UEF0akxBbEpnQUtuN3cta002NHE2SmhBWHNqNjlaS01EY3E0WHB2czFtY0dMZTNsQ2dJajI2SEd1N3ZFcEZLQkRIZDNXYVY4clg5T3FidzFR?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Sat, 26 Dec 2026 23:06:00 GMT"
+        "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGFwa3dEQ01kcmsyZkhXTjI3WVpaampnVkl4aFIzUmR5M1J5aDhzSXJvVEN0OXFRWW1HQTBqUXZINmdTYWhhaWM1OWFTUUN1Y3JWSjdWeHdGeUdhaHVZZ2JmWHNSZ2FYWGtXRE5fYU0yUDZYNVNEckpHMm1LT1JlYlhCN3U?oc=5",
+        "source": "The Guardian",
+        "pubDate": "Sun, 27 Dec 2026 04:51:00 GMT"
       }
     ],
     "local": [
       {
-        "title": "Updated NFC playoff picture: Detroit clinches spot for 3rd time in 4 years - Detroit Lions",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcXB3WHV0Wjh2a1JRZlU4UHo2dEpoN0U2YkxtZGFYdjA4cEF0QlMyOFF5cE1JclZ6Q2ZCMDIxSW1McWE5MEJXMHgtRXBLTWZobDQtRVNPSVl5cEZod3hFdEdLLUQ4UV82aV9VSWxfbER1NHpmdVprZl9PMFVHa1pIa25PeU5Od0NFRHZVSzJTTVdGUFFVbUZxSmhmT2ZfQklHd3UyYTIzN25xWElpcnZZWGw5UVhBVWJlOE5Z?oc=5",
+        "title": "NOTEBOOK: St. Brown questionable for Lions-Giants - Detroit Lions",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFBDMHliX1NQQVZ1cUpBUkFZVFktTE0wTk1HaFpJNUVNY0p3QmZPZ1YzMmRYWlNQb3VjY0lLTjJJM2tMZWh1b01abmpUay1mRUlVNUtxTmdxeFBqUVpsVXNyTHBMM2s5cU8wem5pT1pROTZIV2x4WlFnbWplanJ5ZUpDV1BKU2ktWUpDbE5tUlFNMi1fU3c?oc=5",
         "source": "Detroit Lions",
-        "pubDate": "Sat, 26 Dec 2026 16:43:17 GMT"
+        "pubDate": "Sat, 26 Dec 2026 20:53:17 GMT"
       },
       {
-        "title": "What Monday Night Football Game Means For Detroit Lions Playoff Seeding - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORENSdFZBdDY2MExLdU1tNml1dnhQdHJyUjFXZDlSU1ZBS3kzYlN5dHpiNFdEdEhKcEttNkNQRnhFemNZX1RzeVZYYW9ZNFJhRlQ1MUItVHJaSndvMTB0UExtOHZsZXlOb1NIRlVvaXlyUl84a09EXzl1dzBQLVJtVkxGV241c1RYSk9FejdlQVN2M2RuNThCV0xjYThheGxDQmM0?oc=5",
-        "source": "Sports Illustrated",
-        "pubDate": "Sat, 26 Dec 2026 22:41:24 GMT"
-      },
-      {
-        "title": "Detroit Lions Get 3 Massive Breaks vs. New York Giants - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaU9CVFRJVTk3aEY3UGtOcm4zYjFyYmhVcWM1XzItUmMxdzVzVEpfVi1xclItZ2l1OS1vQ0p4Y3h2Mng3U1I4aDE2MnJaSHIyeWRUeVpHbjlOMWUzanhrSzV3SnI3S3BUZGpYaXozRldtV01PVHRGckE2em8yc2RZX1Y5cGhMZV9nSzlB?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Sat, 26 Dec 2026 21:11:24 GMT"
+        "title": "Central Michigan Falls to Marshall in 68 Ventures Bowl - Mid-American Conference",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkhRLXktNVhiUWdEeHFBd1dVbmpDNXNqNW92NDQ1Y2xySm8xTzFYUEM0V0tLbFZvbVZXOWdxZlBaNnlzcWliMkFEN1l3M3ZWMmxqVWhaWGhxRVpnNWlid3lfZUQxaVEyam0zOE1XVGN3VnpUaTRWM2pEQVdpZW9XZndzaURhMjFFcVUwZUdBWVFJTzlObWNuQXZ4M3VweTE5dUw3OThPNmw1Uy04T09Ydg?oc=5",
+        "source": "Mid-American Conference",
+        "pubDate": "Sun, 27 Dec 2026 02:12:41 GMT"
       },
       {
         "title": "Kwanzaa marks 60 years as Detroit, New York and other cities host public celebrations - PBS",
@@ -77,28 +71,34 @@
         "pubDate": "Sat, 26 Dec 2026 22:35:30 GMT"
       },
       {
-        "title": "Chance of wintry mix across Metro Detroit Sunday - ClickOnDetroit | WDIV Local 4",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEZfaE9SSnRfb2I5ZC1JVC1td2xIMVpPbmF6dUlacHhha0JEVDFhZlAzTnUwRjNpUG5fYWFNOVE3bU5qcmw4T2R3NjVTQW5GZmlYME9YV2Z0SERBQVNKYW9rNUZvN0dLQlZGbm91QmNaeGdrTm9oNFNYY3dQOHhwWTBsQkRqYnJLSWFKT3Nqc0x2cG1BRzI5bVZjUS1IdkZS?oc=5",
-        "source": "ClickOnDetroit | WDIV Local 4",
-        "pubDate": "Sun, 27 Dec 2026 01:15:39 GMT"
+        "title": "Marshall Football Earns 68 Ventures Bowl Win Over Central Michigan, 41-24 - Marshall University Athletics",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXFEcnZ3NmYzaUhQdWx4MUZadDRCd1JORkRQczh4NkliMUpMR3FmSzZvalpsWVdZenBpZW14Y3Q3ZGpsZVBkZkh6RGRsTkpVYkc1LTNiLTJjVFpnU2swNVZSdTJBRl92eHhQRURmaTh1U0VOTkQ0VkJwYy1NbzlfNWg0eC1oQWE4dXhTUGxxcGZXNEloT1NhRXBheC1YeTVMcmJUOHRaWi05LUhCVGc?oc=5",
+        "source": "Marshall University Athletics",
+        "pubDate": "Sun, 27 Dec 2026 03:27:53 GMT"
       },
       {
-        "title": "DE Tyler Lacy is expected to return vs. the Giants, while the Lions have not activated Gio Manu from NFI or Thomas Harper from injured reserve See link below ⬇️\n\n📸 Junfu Han, Detroit Free Press - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQlBrT1lEUi1mSGtHVGZHd3RwNkwwS2lES3U3R3ZhOWZXazZ0eGdoX0h3bnNVX29PbVd0UEF4aTlJandPZTdkWkVsN1RpSE1xQnFwY09xT3N2TUJ2QjZwNkpIZDg1UjVrd3YtczZDMUlfVjEzMXhWUTR0MktTTjYyeDRVQV9aQnJ1ZzBPYThYdUhoYWFmbVlIZUxscFpMeFBJSGN4dmluN0lhbThPZGYxeEF3eDVueGRrWV9NLVgxWThQdXRKdXlSY1BuMnVZbGhNMkhkUkt2VkxyMkVCeE9R?oc=5",
-        "source": "Facebook",
-        "pubDate": "Sat, 26 Dec 2026 22:00:06 GMT"
+        "title": "Chippewas Fall to Marshall in 68 Ventures Bowl - Central Michigan University Athletics",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYWd5VnBBWURfNUhicFZwSmlBUkdEVnZwcnZxSFVsVngzUXUxLU43OTllTnNwWnJ3MEJpNzF1QXlyQnJfZGticTB4RDltNnJCYkYxMHVVVVljNWRyYk50RVE0eXpMeVNoOVJRa2R3cV9YVDVVSFpRLWRNTDJzOU9ENDg0RUpPbU9qZW4ybG1uR0lTSHdWWmNOY2hNWi0?oc=5",
+        "source": "Central Michigan University Athletics",
+        "pubDate": "Sun, 27 Dec 2026 04:01:44 GMT"
       },
       {
-        "title": "Detroit Lions downplay playoff clinching with bigger goals in mind - Detroit Free Press",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRFJWN0JFeTRDSnkxQ25ZZVlTaU5Ybm1MZ0JoX0hmSWtscGtOUnVMLW1ocDVFcXYwU0xMZHVKaGRxR0o1MVFyN1BUQ3luSm9iR3JwVTJpVEVKVEoxdC1rLWRpUzJDNGNXSVVRMWh0OFltTEhXTHpXVGM5TTZyRldTSjB2Z0pwM2dnWFZYUEtZQXBSdXZxUHllYTBvYlJKWXV1bU0tc21CVVo?oc=5",
-        "source": "Detroit Free Press",
-        "pubDate": "Sat, 26 Dec 2026 19:29:00 GMT"
+        "title": "Former Detroit Tigers Player Abruptly Signs With Athletics During Offseason - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazlralZFNUt1VEVfTm1JOTF2b1QtTmZVd2hYVjd4czBoZTFxSTVrdnlkb3BkWlQ4bzV6bzNfdjZNSU1RUElGeXVacGlCWTYxcnR5enEzNk1EeGxLVUE5NUFGQWhnSTR5WXZoQ3ZOUkNNVktTZjFldWNBUFBqLWctMmhXb3Y1VVlMQmpYdlplRURpWFpW?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Sat, 26 Dec 2026 23:02:52 GMT"
       },
       {
-        "title": "Clean surgery led to surprise early return for Detroit Lions OT - MLive.com",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2N2OVhoeS05OVJKdFZzUlhYVWNUMnFuSVc0RlNJeG12Y0xtRFlEWGtCdU8yRktsOWg3ZnV6ZUJSSU1mWGxjeF81RDdBci1pekd5bkpoZXJpczl1N2dnd29aQmdzNUVWVWpWT21HcjlyMS05cjRjWlN1RmJYd0tFcFV6NWQ3N0loRXhWTHVBYS01d3dMLW1hWko4X2Y3VDZiUGYxVGtZMA?oc=5",
-        "source": "MLive.com",
-        "pubDate": "Sat, 26 Dec 2026 17:48:00 GMT"
+        "title": "3 Tigers Hitters Who Could Take Gleyber Torres' Spot in Detroit's Lineup - Sports Illustrated",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUDNBdVlWVXloWDJNTF9aWXhOamN1VEZfbGxNQzJxNHlZdHk0aDV5UV9XbzZJWTB6dzVpMm02MGd1b1pCOHF5T1VucEw5RVoxRXlvZFZkVDlvSnlHYjg2Y1V2V2hib2RWZGs2Z19Ra2tZUUUzeFd0Wk5oRExHVDNqeHBGTExMX25GbmxackdyU21fTHJUNWZJSDZLcGpZQTlkWEpGUlZIVQ?oc=5",
+        "source": "Sports Illustrated",
+        "pubDate": "Sat, 26 Dec 2026 22:00:00 GMT"
+      },
+      {
+        "title": "Detroit Lions 2026 NFL Playoff Simulator - The Athletic - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnNaX2FlMkRjTGhPLTFqcUNSUW5XYU9uTC1EUTdXT3U5SWpPRGlPY2VsdllFWmlxQmk3WnVoWElUZmNHcG5CcDVoWmh5eGh0NlJVbnBMNWF5VlFkb1NoNUZGSkYtb1YyVTBSaHRYNk9vNFkwcHBaUVA5MmkxZzNuRXZBd001ZkI2MHhIMl81LTY5aHR3bmZNYWZyVnZnSUZtMlFHcWZXVzBLTDIyNlEtZ0ZETQ?oc=5",
+        "source": "The New York Times",
+        "pubDate": "Sun, 27 Dec 2026 04:06:48 GMT"
       }
     ]
   }
