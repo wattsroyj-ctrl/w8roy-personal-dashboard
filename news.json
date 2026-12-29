@@ -1,37 +1,7 @@
 {
-  "updated": "2026-12-29T00:45:07.603679+00:00",
+  "updated": "2026-12-29T07:44:58.138705+00:00",
   "feeds": {
     "world": [
-      {
-        "title": "First Thing: Trump says US has attacked Cuba - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSDY0RGxZYnREQkdDU3Zwa3Roa2t3NExST242SkxhOURIYmctUFN2a2RYOGItaUVPaDZiQTJBbEw1dVpqc3ZyU0I0dGdfR2FHVEhES1ZxTk9DRk1aem44R3Q0eDZjNEszcF9vVzA4NTJJQVZVa0dvZy1WY01MOTJ5dFFpMUF2b0VPZDRDTHF1SVVUaDlQYkE?oc=5",
-        "source": "The Guardian",
-        "pubDate": "Mon, 28 Dec 2026 14:44:00 GMT"
-      },
-      {
-        "title": "Trump Calls Cuba 'Direct Threat' to US After Ordering Overnight Attacks on Havana - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0NpSGVjamNnalFEaVBOazNTOUFBcGszeWFXeEkyTjBUS0RYSjRoT0VQWkpBVjJRcUszYmVuUzViNkIzcFJEVU5vRWxka2EwSVR2QzRFVUx0cXpBN3RvdnEycGRQV2hMa216X2lpYkZ1a2JtSnp3LXhOU29ZZWF6Z0gwWmIyb0VpbkloNHRQSXQyRDd3TUlFYjFMYUhXLURyNXhlYlc3Nkw4ZVRwLVQ3b1dscXVxZw?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Mon, 28 Dec 2026 10:31:41 GMT"
-      },
-      {
-        "title": "Cuban leaders vow no surrender after US bombing - AFP.com",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fS3BzNXJ1MnB6eVB0eUkwSk9iSWs2ZlBEempYNXJ1UnBrM1NGUDhlQ3VGSWxqOGhSUU9kZlBRYm9wRHpneHlzdDBVYm1DSXVHOUNyOEl4dDAxUHFtOV9NNl9HVXJ3NXVNODN5MldLb0ZCTkhyOU5uZnNR?oc=5",
-        "source": "AFP.com",
-        "pubDate": "Mon, 28 Dec 2026 23:02:52 GMT"
-      },
-      {
-        "title": "U.S. launches military strike on Cuba - NBC News",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORENyWm9TRjVON0laeDV6U3pwSkRGSHhLczFNUWkwTUJRaHRXOHk1am40M3FMUzZ2blAteHk3Q1JpUlUtWXlHUC1jU0Q1cmx3T0hUcnM1QnFGd1U3YkhoYlFJakJsYUF6TWNESUNYM21ZOXJ5M251eUVzRXMzY1dkQTdLNlpJTVZPZ3dEci0zbjg?oc=5",
-        "source": "NBC News",
-        "pubDate": "Mon, 28 Dec 2026 22:28:00 GMT"
-      },
-      {
-        "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-        "source": "Reuters",
-        "pubDate": "Tue, 29 Dec 2026 00:09:57 GMT"
-      },
       {
         "title": "2026: A Year of Outbreaks, Outages and Outrage | U.S. News Decision Points | U.S. News - U.S. News & World Report",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUQ1OXdtb18xMzhTNlBUMUhCb2dKV0tHcjFWeVFnVU1JYklqU2hsZWU3cEhpWlJOUXV1aTRtWGk0Wll6cUhhaV91NERnQmJCOXNDY2pFVFJTaUFoZ0NkTjZCMVNodVhSWm5TRkNXOTdaVDliLXZEZDZpR0NUZVY5aTdwMEJ4UG80MHBqVXVzcjU3UEdlVldhX0c3N0dSdkR6LURaR0ZVbXQ5Z0FkdHp4S0lsdHNxUEZY?oc=5",
@@ -39,66 +9,96 @@
         "pubDate": "Mon, 28 Dec 2026 21:02:18 GMT"
       },
       {
-        "title": "US strikes cross 'Rubicon' in Cuba pressure as uncertainty grows - AFP.com",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYm5vd1FPZklCd2FFZW1JS0N1c2p1RHNIc3c3UmJXX0w2U3MtdzUxcXlIWlBieXRhNzBOTmoxaGQ3UHhhODAzbGVUZWNYZzlJdm95TnZGd1Ftd05fV3VBWEY5cEY0VEpMZGp4WFJUbC1xQ05VeUFWTFBwVUVDR3I5WXItdnpudw?oc=5",
-        "source": "AFP.com",
-        "pubDate": "Mon, 28 Dec 2026 18:20:09 GMT"
+        "title": "Why has the US struck Cuba and what do we know so far? - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
+        "source": "BBC",
+        "pubDate": "Tue, 29 Dec 2026 05:18:53 GMT"
       },
       {
-        "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSWVUa081TXZFTWg1anQteWpYYVVPZERqV0wxd0kwMVEzZm1uSjhzdkRfZXkzM2pLdWZLSlRjeTNmdkp4SXNDWGJPcXY1UWVab3dTVjVZWG9iZkZKWHFBUWhydEZFR2pyU3ZfV05aak9EYkszTTZPRkxKY0VDc3NLYQ?oc=5",
+        "title": "U.S. launches military strike on Cuba - NBC News",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORENyWm9TRjVON0laeDV6U3pwSkRGSHhLczFNUWkwTUJRaHRXOHk1am40M3FMUzZ2blAteHk3Q1JpUlUtWXlHUC1jU0Q1cmx3T0hUcnM1QnFGd1U3YkhoYlFJakJsYUF6TWNESUNYM21ZOXJ5M251eUVzRXMzY1dkQTdLNlpJTVZPZ3dEci0zbjg?oc=5",
+        "source": "NBC News",
+        "pubDate": "Tue, 29 Dec 2026 07:35:00 GMT"
+      },
+      {
+        "title": "First Thing: Trump says US has attacked Cuba - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSDY0RGxZYnREQkdDU3Zwa3Roa2t3NExST242SkxhOURIYmctUFN2a2RYOGItaUVPaDZiQTJBbEw1dVpqc3ZyU0I0dGdfR2FHVEhES1ZxTk9DRk1aem44R3Q0eDZjNEszcF9vVzA4NTJJQVZVa0dvZy1WY01MOTJ5dFFpMUF2b0VPZDRDTHF1SVVUaDlQYkE?oc=5",
         "source": "The Guardian",
-        "pubDate": "Mon, 28 Dec 2026 16:52:00 GMT"
+        "pubDate": "Mon, 28 Dec 2026 14:44:00 GMT"
+      },
+      {
+        "title": "Cuba defiant as Trump threatens more US attacks - AFP.com",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vTFpLMk1qQjM3N3FUUmx4c0RCSV94TDdLWjBocGJMdm5GRGlrTWpDQVp4QlRyNzJvU2lCYnZEaV9mZlFDcUE0RFF0Sk1MT1RTMElWNkxmMV8yNy0yZG1TS2NaOUVodVpnd29UeEhhQ1RfSEdFY2c?oc=5",
+        "source": "AFP.com",
+        "pubDate": "Tue, 29 Dec 2026 04:03:57 GMT"
+      },
+      {
+        "title": "Trump Faces Mounting Questions Over Cuba Strikes as US Weighs Next Steps - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUFmbWNTZFY5NS1jUktIMVM2UEpnVkZzVlJMU3NkUHkxck55ak0tX3oyQm1VWnNDWHpRY2hMR25QOGhVQVVnbWYtWHJtZUg3N2VoZUJSako3NE5VM3JCWmptdnBkS0RMV25laFU2SWloc3o4M3BuUHlIMHR1Z0dZZGVBTjB0cnVNdXBTLVF3djNVSEhSY2NNWEVMc0ZQQ3hDaHVLSnFZOUsySk9DajZFb1VlQVZYQXF0dnBESlhROVFuMF9C?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Tue, 29 Dec 2026 06:20:50 GMT"
+      },
+      {
+        "title": "Trump's Taiwan Remarks Raise Concerns Over US Policy Shift - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQU5QbzlvQ3BGSzZPM3NscDNGRWpPaGpYM0RHUVVxRkh3bFIyVUdtaFBaUXNvZ1FqamdINmNLMFMtYTBBT2FITUtwakV3TTdLMDZLZi1ZcVhsN2tidW1sT0cyWUUxNm1vczNFWmlnMTBrWGUzR3NKUjNqR2JTRmpBLWxoODQ1REhTVzMzT2tVQjY4a24zbkx2Yk5PcDBKNFFJMVlSSElYX08zU2pNVXlZeA?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Tue, 29 Dec 2026 03:28:00 GMT"
+      },
+      {
+        "title": "Shanghai's Weekend Getaway Appeal Drives Record Tourism - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXBBb1dJWG5WQ1d6UWdEYkU5TGx5R2VsSk1wSE52MUJjZFJrRENKckZGS3dtSHl3UWJfckw1d0plQmJteUcwd1JZYlJmMXpWUEhXVGhXX0M0ZDRSOVBmUGNqWm5uRWMzWFpxWU5KMHQ1UUVkWXEtQnVNdWFNMEtMTHhYa0owYnh4b2M3V0stOTF2dVc5VmdqYTNBRkN5N01HeGhQdjR0Q2pBZ0NG?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Tue, 29 Dec 2026 05:13:00 GMT"
       }
     ],
     "local": [
       {
-        "title": "LIONS DAILY: Former Giants coach Mike Kafka has become Lions' secret weapon - Detroit Lions",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0VhYktKS1RtYldXTE4xeHBpT2xHRFZmTWJvb2Q2NVQ2UDYwZDNBajZteWdLa05sMWg1OTRiNnBCYXRxd2J4di1UOFhvX3c5aHBTVXhVYVNzMEZHanRCbnRFdWpxTzZBOFRBN0ZVOFk1dkRCRlBCaU5Jd1EwWE90TWctZGx6dXQ4UW1PUmdOeUVzZlJaSVlCNUkyaWxtelFSUUlheWZmTkhQbDA?oc=5",
+        "title": "INACTIVES: Lions vs. Giants - Detroit Lions",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYlAySTBmcDhZNXpiM18zZ0lMR1FJVVp0a1gyalN4TktlS1hGYVdlcGpOUDQ3Rmt0TGRkOUJCT0JrVkc0UUd6czJnczhfU283Sk9za1pmTHJzTHJjTm1ObGE4WThsS3BzT3IyYkxtODFVanZDTGd6Tmd3VG5GbjFOc1hUY0liZw?oc=5",
         "source": "Detroit Lions",
-        "pubDate": "Mon, 28 Dec 2026 22:48:40 GMT"
+        "pubDate": "Mon, 28 Dec 2026 23:48:40 GMT"
       },
       {
-        "title": "Detroit Lions hike season ticket prices on average 4% for 2027 - Detroit Free Press",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWRXM3AyWksxTXFtODNGMXN3UFZiN1R2ajJfYS1MR1NvdVdoeUZLUzIyNGxNNVJMbUZGcUY3MUZzUzVyQzRqSFlramNzTWVETEltQ2ZRdGlmaE5Eb1cwdFBQU0hmOUg4NVhzVXRlQ1paSG9RQ25Rd203NXYwR2RGeXJGak1vUFFEOEtaZXEwaUJUODdpVFpCZ3UxVnZLNkZUZGtTQmtKS2NTQzlybkhEakNlYUVqQQ?oc=5",
+        "title": "Goff's 15-yard strike to Jameson Williams gets Lions to the cusp of red zone - NFL.com",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSi1vLTd2cEx3SnFjak5oUmlHUjExdmJ5Y1VvS3M2THVwV1ZYMUlxZ01JVEswWmpScUM5N1BzTkR5bVBBREhfM2NSMllBNHlfZDNkemxGcVdCSlVoLThodUFmWmozNmU3aFNtdlFXdUN2YlVRV3RBOEdxdE1rQ0Q4ZWtfWE9xMnlaNUdyX2JNNDdFbTRRTk95RDY0MTlScVFhT2dnWW1B?oc=5",
+        "source": "NFL.com",
+        "pubDate": "Tue, 29 Dec 2026 02:45:33 GMT"
+      },
+      {
+        "title": "Lions hold off Giants as defense fuels fourth straight win - ESPN",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenJKUWhpR1ptR0dVTjlqdEhfNDBHZ083UGVveFRDSUs2RU16aGNmQWFiR1dJdTBoSnV3ZUVfbmgzVTVJT3IxY2dVS2dtYnl0Q3k1YURydk9vUzNraUtfS1h5Wjk2OWRSMDFSXzNtMUFlYURMdW1QNmFQamdJZk44QW83aTNMaTQ4dHo1d0thQ0ZuZmlyUnc?oc=5",
+        "source": "ESPN",
+        "pubDate": "Tue, 29 Dec 2026 04:35:00 GMT"
+      },
+      {
+        "title": "CBS Detroit's chief meteorologist is leaving the station for a communications role with Michigan Medicine. See link below ⬇️\n\n📸 Mandi Wright, Detroit Free Press - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0tJOGFIeGtQQklaclRaX0NwaXYwMm5EVkxzSndlWUVkcEZnM1FINWp4ZzlISnRvblY5dGlJSHZtRXFhYm1ORGJScDNMLXNDY1VDak1yanZEM1dLTEpaYVJNVFNsS1dqdFkxcDlsM3A1bkdIc1kxSU5mUXJLVHNZLTJ2UWVYN2toZXIzdHpOWnVaS0hDd1pzVDZwVEdXazJnWjdtLThrbUpMOHZoNmxXMjBwTmJjdml2MWp5SUd4WGRRUDh1N3Voc1lZbXoyZzU2ZW9VbDQ1bU5aZ0pNYWEw?oc=5",
+        "source": "Facebook",
+        "pubDate": "Tue, 29 Dec 2026 06:46:04 GMT"
+      },
+      {
+        "title": "Detroit Clutch turn defense into offense for 3rd straight home victory - Detroit Free Press",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZkZ6YS03cUJaeHBreGVyNjhNcEcxckxYTTRkYXM4WlRWU1lfOFlabTA3S1JjMmN4QW9ZRUx4VGxVemdMa1hPTWc4bmktOTlSbWxRTVdOd1l3NnhZQktQOVVJUkVMN1N4V1diLV9YRDlQNmJaV3I0S2V4WURRbjA1akRnN2lwa0RSUnZJclAxT1oyTGp3Szc0OWJvcUE3OV84OU5HRS1OMzVmLVVoWVVXbHlBT2J1dGJqcFlsRmNVNXdrMEZJM3pCTkVnMUprQQ?oc=5",
         "source": "Detroit Free Press",
-        "pubDate": "Mon, 28 Dec 2026 23:01:00 GMT"
+        "pubDate": "Tue, 29 Dec 2026 03:49:00 GMT"
       },
       {
-        "title": "#12/12 Hockey Meets #15/15 Michigan Tech in GLI Semifinal - Western Michigan University Athletics",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM0c3OGEyV2twOGNqNXpMdm0xLU9UZDkzektaekZ3WUc0VmxJZ3FKYnB5dFJRTXRkeTd1d2NrRXJ5eENBeEVjT0FCbFRkWDlQVy0zNU95QjZqQjRpdGptcDNXaFNqTzkwNDZIdENTV19odHh1N0J3UXJSYWpUdkhJU2Nad3dWSGZ5aU1LSk1wbGgtekM5TjZqaUM4UF9oYXFMLUdYMGZmNFhkQmlwN3dIazFjQUxodw?oc=5",
-        "source": "Western Michigan University Athletics",
-        "pubDate": "Mon, 28 Dec 2026 21:50:51 GMT"
+        "title": "Detroit Lions Release Unfortunate Branch Injury Update - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORE1DekU5THdFZlQ3cUNHQml4Yjd6dC04Q0xlUFlvM2xxZkJRMm1JNGlXMU1OVDN2R1YtSnhNdGV1cmJId1dNN1UzNm5pRW56SnBCSDU4RVliY1E1Z1BaWGpsd3pvQWRPcmpyMG04Vkg4S2pfWmpJcElSbUZhRnE4QWVhRUh3VGN3UTh5c1RQRGdpR2Zkc3pEeQ?oc=5",
+        "source": "Yahoo Sports",
+        "pubDate": "Tue, 29 Dec 2026 03:17:00 GMT"
       },
       {
-        "title": "Partial building collapse causes road closure on Detroit’s west side - ClickOnDetroit | WDIV Local 4",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkRzTkF5QnpKYV9HaUV5cW1KV24zMXZ6eGdjb0lBQUs0QzByVEt3TGtNVzRfZTRjb3dVaUt2d2ZlUWFMT0R0Skw1VGZMdVlTMVdRVVlhZnRnSW0wZE1XcU1qZDR6TmNqYVlkY2J0NWFsd010Yzh5WVJBTExCbW90UVhqMnk4bGtoaVdMZjFWWnRtdE1vdjNXU0xyaExNcnQwdFduWDgzMDNwVHc3VzZkVUJwX2VIVEk0aTVCZnd3?oc=5",
-        "source": "ClickOnDetroit | WDIV Local 4",
-        "pubDate": "Mon, 28 Dec 2026 19:37:37 GMT"
+        "title": "Presser Points: Postgame quotes and takeaways from Detroit - Giants.com",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOenNrT092VFdIZFlUVEFaVDd6a2NHR2JFODBsSU9LTGp0SWljR1FRbGtIajBNcUp4Mk9ROUh2bk0yeWo4MHJKU1BISmJJSGc1VUM2UUNyMUJESXFLWU5UQ3pIN19tRUVfWXN4amNIUkt1LWxndTgxcnhTVUEyTkl1clpNRFRDLWR6YUdpQWtfenc1X0VmbUxWYkFvMm9LZw?oc=5",
+        "source": "Giants.com",
+        "pubDate": "Tue, 29 Dec 2026 06:57:34 GMT"
       },
       {
-        "title": "4 Players Michigan Football Must Retain After Dom Nichols Entered Transfer Portal - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYnRTeXRaQnA4R3RwYXhHTFFZM3FRNDVqNHlYenBsLXlPZEdqZWNQMENYQndFYlRQV2JmYUJMYWIzek9DbTlpOUc0VmhmM1ZCQTROYnBqakhacXlUY2U2OXVZemswbTMxUGxVc1h1RGpNQXF3RUt2b0dwZUx3WVVkanNWSlBBWm1fTDB1UlZ4aW5yZnNtNFY3blRtYS04dDd6cTJLdmJqLTk?oc=5",
-        "source": "Sports Illustrated",
-        "pubDate": "Mon, 28 Dec 2026 23:30:00 GMT"
-      },
-      {
-        "title": "Lions inactives: Amon-Ra St. Brown IN, Isaac TeSlaa OUT vs. Giants - Pride Of Detroit",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMTZ4bHNXcXMwck1aMEpvbVh3WEJSM1lhbFBFVlpjR2Y0N1hlcUJDZVpHMlRaZHRWZzdrSW1NdlI5WW1CMmJaZnpPQmhVcmtqNl9UQ3VMdXgyUFdlRnZ6WVNWS3N3dHRSVjRUOEtxZ05GMy1LaXFfZEVjRVJXRkpDNE9ZR2l2ZDJKVnR1dGh4TG1VUndyM3pYWktqLVRQaEdQMWxSWXpSMUhhQzJaTzkxcVRDb0liM2pfblJjMUs5YUJfUTQ?oc=5",
-        "source": "Pride Of Detroit",
-        "pubDate": "Mon, 28 Dec 2026 23:49:09 GMT"
-      },
-      {
-        "title": "Detroit Lions announce inactives vs. New York Giants - Lions Wire",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVktc1RqMUxfMy1XcHBDZS1FNk12YThzdlk3eUJac0JtZkM5T1NLT3JUdGNiUlRCTHpFdG13VzRObHlvWnN1cWFsMFRScGdidU1iNjMyUmRXc2dCVTJKS1BFR05ic2lXdTZTVDF5LWhYZUt2b2dtRklNdEVMSkxLeG5sXzNwekZRVm93RkxnM0tzY1RwODBxN3VMTUhxUkZDdUZQQ2RUSlpRaTVFbjVWdnIxQUVBUUR3VEFSNA?oc=5",
-        "source": "Lions Wire",
-        "pubDate": "Mon, 28 Dec 2026 23:50:00 GMT"
-      },
-      {
-        "title": "Aaron Bell Out As Associate Head Coach At Michigan - SwimSwam",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MU1FHcDlRNUNpc0dOdFNBaE1uRnJFcTJfOVFOUlR2Q3d4OEJWM0FteUhjSzViWHRhRnhJSzUydnY1eW9IU3hZZllHQjEtd2k3QmpqSkFZajhDV2FWajJjSHFFOUc3SXVDbjM3MDk4Y2JuWDU0TFdDVklfcDE?oc=5",
-        "source": "SwimSwam",
-        "pubDate": "Mon, 28 Dec 2026 22:42:33 GMT"
+        "title": "Chuck Bullough Returns to Eastern Michigan Football as Assistant Coach - Eastern Michigan University Athletics",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEZKclNYTFZBaHNOQkhBZWpuTHBCTGlreXJkS1ZjMUU1RXNZRERDYjRTM04wUUpSVlFpZm1TaFFmcncyRzhoWmJibkJPNWJZcjlqOW1IY3FVcGRNc2l6REo5cUs0WDdEVXlHZTh0RjBnNVJtYUQ1Q2lMUG9nZHVJX2tqS1lzWnpBejVraGZjYWRPc0FCYmMzNlZ3QTAwWGhrZXdxS2pRalg0WVZK?oc=5",
+        "source": "Eastern Michigan University Athletics",
+        "pubDate": "Tue, 29 Dec 2026 01:52:30 GMT"
       }
     ]
   }
