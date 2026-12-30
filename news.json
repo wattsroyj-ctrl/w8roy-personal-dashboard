@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-29T22:09:22.896852+00:00",
+  "updated": "2026-12-30T02:43:28.759539+00:00",
   "feeds": {
     "world": [
-      {
-        "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-        "source": "AP News",
-        "pubDate": "Tue, 29 Dec 2026 02:04:00 GMT"
-      },
       {
         "title": "What Does Trump Want Cuba to Do? | National News | U.S. News - U.S. News & World Report",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXhJX3ZGZU8xTUlSZEdUR0hCaFJRbEJOSzQwWHpNV05acGVyMFBvelhQNm9YOVltODZsb1NxbXZybkNtOFJBQzR5Ymk0Y3ZESUhORG4wY21nN1VXcVpkbU5UWXo1am1IVTZNdjVERUhvWUh0Z2FoVWpmbEZET2VUZjlzVHJVTXVJaC11V2tVSW8zc0xLMk9KXw?oc=5",
@@ -15,10 +9,16 @@
         "pubDate": "Tue, 29 Dec 2026 15:12:17 GMT"
       },
       {
-        "title": "Why has the US struck Cuba and what do we know so far? - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
-        "source": "BBC",
-        "pubDate": "Tue, 29 Dec 2026 19:26:38 GMT"
+        "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+        "source": "AP News",
+        "pubDate": "Tue, 29 Dec 2026 02:04:00 GMT"
+      },
+      {
+        "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis - UN News",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vWVQ5Sm8zelBzRVltd3dYaEJpWWgtWWl6LTdrelNNRmFSZmVJcHpUZkh0SVlJckplRy1lMFZ6dVIzTmtuUk5jRlNxczF6NzFaaDM3NVY4RQ?oc=5",
+        "source": "UN News",
+        "pubDate": "Tue, 29 Dec 2026 20:21:57 GMT"
       },
       {
         "title": "World powers urge US not to strike Cuba again - AFP.com",
@@ -27,28 +27,28 @@
         "pubDate": "Tue, 29 Dec 2026 21:04:03 GMT"
       },
       {
-        "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHVzbTR0ZDVYVmVnbEtBaWlPU0JBN2RiRC16ZFJPM2M2ZTBRSkx1UDFXdzFVaEs0RGo3dHMtRTl5T0c3ZGR4S3Yyay11Zm9MRFU3OHZISkhTNU1yN1JqTTF5aFlXclpzcUthZjYtTkdvcWlhbWdJV0dIelBPVHNkOEd0XzNmY1FyOWU2QTBhdk5QeUdBSUtUUlFpMlNUYno4N2FsQg?oc=5",
-        "source": "The Guardian",
-        "pubDate": "Tue, 29 Dec 2026 19:33:00 GMT"
-      },
-      {
-        "title": "Colleges With High First-Year Retention Rates | Best Colleges | U.S. News - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYmdEakczanRWODFLQnRaQU54eXRhbVFnRThqQlJ5MWlGMnNpLWJsUi1uM00yUWpmdWtNX0JjUXdRYnpXUF9vUFpMbEFDUlJSMzhpbjFKNXdRN2g2NzZtQWxjTXlkZHZDNTBPT2tSQm5rNGhsY25rYzNRWEs0YnNTdHByX1YtYkRrMDBaR0RXTkF0WUhtc2JvSjdJUlo0ME90WENQQ2x3?oc=5",
+        "title": "North Korea's Kim Calls US Strike on Cuba 'Barbaric' but He Has 'Good Feelings' Toward Trump - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2ZkanpSZUh1dUtFM1A1MGRtak9wRDg3U1FOQ0I3SkFZUF9jTjlCWV9vMXRmQmhQVm1mR0VIdXJfU2VkS2RNcHQ1M3dwcjQwNm44cXRVWXZFRTQtbVVTMzZtcnlaTDBvOUZmWGV4aEtBS0VOQjBVNUpWdHFvalY3V1NoLV92MGtmN3hCX0RPNldRWGx5ZUZobkdjSG50cWZLenJfYWxJZTJSc2ozWHg1Z3dET1RsTWc0S3NvM1BNUEUxczM0LWJ3MWVReHg5dw?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Tue, 29 Dec 2026 16:41:00 GMT"
+        "pubDate": "Wed, 30 Dec 2026 01:11:55 GMT"
       },
       {
-        "title": "World powers urge no fresh US attacks on Cuba - AFP.com",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UVVZ6ajAwQU5lMkFUdXJIcXJrSXlndjdKOWpiNXFGR1hxRmhBUWRpY0JZN3lXNkdHMGpsOU9MbkJuVXRTdGgydjhSTXRkTEpkMnhqZlg4dnh5eEFiQUVsUlpUb0RBcFYzMDNKSzV0MnVjSEE?oc=5",
-        "source": "AFP.com",
-        "pubDate": "Tue, 29 Dec 2026 17:02:25 GMT"
+        "title": "Catch up on the AP’s coverage of the US airstrikes on Cuba - AP News",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5",
+        "source": "AP News",
+        "pubDate": "Tue, 29 Dec 2026 14:35:00 GMT"
       },
       {
-        "title": "Democratic Congress vs. Lame Duck Trump: What to Expect in 2027 - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbk1PNWExb0w4ZldGYjZZRnctTVF6M0phTkpEQ1dfNm9MZDVRdjY3NzM0NmRoRUZ1ZnlDclA0aWhMdWJJWGQxd2ZnM1ljYU1SRUFMQ2NNZkhVWnlPVUFucjdnUEptaEhSWVY1WUN1X1o0TkdUSXd1clVHZG9sZy1FbVhYZ2hDemZwMlF1THZjZTdPUjFJZGlYZkdxLUVNUTZHQTNzb2JvYlpBdFhka2dub2pIYnpsRkwzS202QWFWd2FHdEo2eEdXM29jbnJ3NmRoMDd0RTZJbw?oc=5",
+        "title": "Factbox-Who's Who Among Cuba's Most Powerful Figures - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDY2SC1xN3VpUHdndGk5YjRGMUpSMDFaVXVrX1BBcW1hY3ZvejNMZmp5Y3Zick0tbzY1QUpzaFRNSlRRaDdKRjI0c0xTS1g5ZE9sRkx2NVRURkktX3J1WjRCVjVEOTdWSU5VQ0pCOXBWUktWYmpqMjR3OF9NYWlrRlNwN2wxOWNIdUlXbzg5bFZhTW9vOUZUWGhNaTFnekxNZDd1LWlINA?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Tue, 29 Dec 2026 21:01:37 GMT"
+        "pubDate": "Wed, 30 Dec 2026 01:18:47 GMT"
+      },
+      {
+        "title": "More Than 100 Law Experts Say in Letter US Attack on Cuba Was 'Manifestly Unlawful' - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdlFQZ2tXOGx6T1VvLUIzRWI2TDZJbHZLbU9mM1V0eDlDci1XbjF4T21yc3dxU1ZqbVY2eVZhMDZoR05TSDJvendrTUtoOWlFcWdqWlY3dm5UV0lqOVBUdzFlOFUyelZIM3Z0TjdYQkh0UGM5Q2JkZ1RySEEzall2c1paZW1QYzZBaTJVeGdvcnZyT0tOUHBVbDZhaFdQV3J0SU1paURUYVFOOTY4eHI0dW52RXdsYU50aXlRLTdXaEJuWHFrS2ZyLXZ3UUtfMjlY?oc=5",
+        "source": "U.S. News & World Report",
+        "pubDate": "Tue, 29 Dec 2026 22:24:27 GMT"
       }
     ],
     "local": [
@@ -59,16 +59,34 @@
         "pubDate": "Tue, 29 Dec 2026 17:38:42 GMT"
       },
       {
+        "title": "Viane Talamaivao Named Eastern Michigan Football Assistant Coach/Co-Offensive Coordinator - Eastern Michigan University Athletics",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUFdfaDlxa2J4ZWVCOThsajk2X3laSTRqbXdhYVFac2FpSURMZTZid0Zfenp3US1RTlVkeDl2SkhqQy1lRm5LTTdzZ0E2Nm1jbDNQamNuNFR3YWdaSVBFSGRCVHA3OWh3VGxreHhVOWZDOFNDdjlOZWhPMWpxanJoaURLNWhtRVp6SEY1aFJJOTZ2MWNKNFBYa01HRVFpMVlObGdRUQ?oc=5",
+        "source": "Eastern Michigan University Athletics",
+        "pubDate": "Tue, 29 Dec 2026 23:15:00 GMT"
+      },
+      {
+        "title": "Whitmer's final education move sparks accusations of 'betrayal' from public school advocates - Michigan Advance",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZmpmNmdOWjAxZmhGTGQ0NjVwazdxRUdvMDZJcURheUpkaTFuOU4zYzlLaG43VHhQcEx4d2lRaEwyVjBVUnFWMjdMTGhRX09MdEptVzJEUDljM25PSVJCR1lEX01PVGt0VXc3d2F6aVYyYUFxV202X25NLTZKd2ZhVi1UTUhzcmh4cmEwaUxNV18yblZkWjNocThJc1V5WldKLUxIaFFINnJFMXZQdzh1Q1NWT01IcTlpV3dVVnBqOFlZWHNyQjhBeg?oc=5",
+        "source": "Michigan Advance",
+        "pubDate": "Tue, 29 Dec 2026 22:57:24 GMT"
+      },
+      {
+        "title": "Pennsylvania vs. Michigan State (Dec 29, 2026) Live Score - ESPN",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGTFdZN3JOdkMyTVZVNHZqTUJLLUx3S01CYTFYWTZNVzZoZlhPSGZCeEVBMXdLYjJkMDVlZmtieFlYV0kxUk9LNkdHOFFrNUpSUmkzcXpqSzltRm9DNndqYkNqc3doTkZVckNCbTVVX0RHXy1s?oc=5",
+        "source": "ESPN",
+        "pubDate": "Wed, 30 Dec 2026 01:22:24 GMT"
+      },
+      {
         "title": "Red Wings recall Dylan James from Grand Rapids under emergency conditions - NHL.com",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUNPMktGVnVUZVdFR1dyQzVRclhtYmtkTU5QQnFRZ2lrVm53VE1lS3hDbUdRc0s4MXIyS0JVNTh6cHhVSDRTekw4cjlDeDdHZ1dGcnZjTVdwUEhSVFJTRDJjUkxtQVcwXzBKV2VWYWZGNE5ST3QyUzN5VWNScGJHazE3aHE1ZHM4VmIxWHZJMTR2bnYwOXlkMy1NdEhCcHI0cFBveEYzbXdST2M?oc=5",
         "source": "NHL.com",
         "pubDate": "Tue, 29 Dec 2026 21:05:58 GMT"
       },
       {
-        "title": "Unconfirmed threat on flight from Detroit to New York - ClickOnDetroit | WDIV Local 4",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeUMxcnVVSWZxeW1NcWpxZG1rSk10dGVJSEVveFFyb2lvSW5CUGk2dlk4U2cwYm11SGlYZEVkNVRJVGxBdnVjU1dheGJkRUNQSkR4TXVtRTBid1dHajNYUnNyN0owejBqbHEtaUlDQ0VaaXJ5SjIzanVmaElkUkxQazNoSlhxNTc1a003emZpQkk2OXJuOWZsLTZQUTFJSHdGczdRNVpfUzhxdW15Y19nMGZRNlRxVllxVmZr?oc=5",
-        "source": "ClickOnDetroit | WDIV Local 4",
-        "pubDate": "Tue, 29 Dec 2026 21:18:33 GMT"
+        "title": "Bomb threat on Detroit-to-New York flight deemed noncredible - The Detroit News",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVVZSaVR6SkxrR0xhcDlyMFdkSVAyUkxEdkw3c1o2VkJaOXNZcERaLXpRSlJxeEkxek9qNzRaZ0pVTnpud0xKTXUtN0h6VlUyZGVFeVhZYXRTV21UaEo3NWo4N1RwNGRZMFhXUzFRWlVlSDhLNFFqOS1Pejh0Q2tZVnNWMF9yLXNDWXFfT0lFNW1iVFBpbHNDalE5U3RlRUs1dTF3aDd3YXBPMnAzOHVrLWtkQnA5RV9PU2hYbWRmekFIQzhNYVpkVnhpcTFSQnR2VUQ1cA?oc=5",
+        "source": "The Detroit News",
+        "pubDate": "Tue, 29 Dec 2026 22:52:00 GMT"
       },
       {
         "title": "Michigan will opt into federal tax credit scholarship program, Gov. Gretchen Whitmer says - Bridge Michigan",
@@ -77,28 +95,10 @@
         "pubDate": "Tue, 29 Dec 2026 20:41:00 GMT"
       },
       {
-        "title": "New nonstop flights from Detroit to five cities coming in 2027 - The Detroit News",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ0VVNUdLX3otNUszVWFyY1FGTVAxTWhUajc3LWdfNGZWN244WVpYd05qMmEyOGlWTnVVa1U5QWk3QWYwa09IbGZpUE1mVmtxX25RdzU3cHRGREtUbHRHNzdsYkx6ZXlpekRRcXNubUNRUnpMNFNUTzlmOVBWcEZPTGpxTkx4VnFHUGpWUC0tNG10ZUl4THhXdkhsS3E1RXZ3MWxrZ2ZWNG1aUUF5MzhuQ19rRXI3bFJpN0xFZ1dLejN5RG5wWlFuWFk5VzVxb1Z2?oc=5",
-        "source": "The Detroit News",
-        "pubDate": "Tue, 29 Dec 2026 18:43:00 GMT"
-      },
-      {
-        "title": "Whitmer opts Michigan into federal education tax credit program - Crain's Detroit Business",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQzFnQ3Zma2taT3VLcEVycUhzSjYyaWEyQXdUTkNoY2ZvdDRGaUN3ak1ZZW1qYjhCQVRlRzZVSUpQWGdULW5ZazNFeThXaGxnUkZnelZralBlR1RDb1l4TDFnSGNORnJuUHBjdzdpNFdoUVB4XzVDSVN6RDBEOXJUcVB2WlZiLW5qVlI0dVBQTVhPNW1MWXVybERwbHQ4V3M2YUJN?oc=5",
-        "source": "Crain's Detroit Business",
-        "pubDate": "Tue, 29 Dec 2026 20:00:00 GMT"
-      },
-      {
-        "title": "Detroit Lions Injury Updates: Blake Miller, Chris Hubbard, Devin Cochran - Sports Illustrated",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcjFKblpDamc1RUJZUWlsbFIxNDczT21hSkh1eXYwUnhOT3Jic0FyNjZKaklBOF96UEQ5bXdiM2dFODhTSUZnTWtoSW9CaWdJWEttTWFadTU2dDg2cDc5QUdmZTVjcG5WTTg1VkZFZ05fM0E3c2VxTGlkbkpqdWU2SVhDMzEzZGxLYTEzVmhFb0phcVNpRmxyTEZ1MUswamMzLWE1dUt3?oc=5",
-        "source": "Sports Illustrated",
-        "pubDate": "Tue, 29 Dec 2026 21:05:13 GMT"
-      },
-      {
-        "title": "Dan Campbell Announces Another Season-Ending Injury for Detroit Lions - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVFuYU1HcTZGaGg3RXRMLXRZeWkzMm50eFdYWXZGejBtWndjLWNTbjBfdF83SWYzblZDWkJNUlBNNFpBdjhJai1KZHN0TnlIZXl3R0xBNzg3R04td29raTQyZ1F6LWkzajI1cDFJM1pTS2NPdUZfZWVhQzBZU0R6TmZNT3ZuaTY3VDdJNlZoZzZqdHB3?oc=5",
+        "title": "Michigan Legacy LB Makes Transfer Decision - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMVo1aG1vRVdOVlRCQnliS1lYNlpzeVdxRUZGUVdPQUhoY0F0QkhXNG9ZRV9nbmpMaVpGRnUtZmp0UDlSZXVvOWJwTHpSV3BDbUhNZ0hMVUhSUE1GWUtzU0M0eFR3QXZUejBiaDd1c3pydnpVOWFZSlpTLTNfVnQxX2tKMXRqbk53R0EtNzVwSnpvcDM0WjUwaW0wWjdkdVQw?oc=5",
         "source": "Yahoo Sports",
-        "pubDate": "Tue, 29 Dec 2026 20:28:36 GMT"
+        "pubDate": "Wed, 30 Dec 2026 01:54:00 GMT"
       }
     ]
   }
