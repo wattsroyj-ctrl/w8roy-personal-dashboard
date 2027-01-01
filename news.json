@@ -1,24 +1,12 @@
 {
-  "updated": "2027-01-01T00:41:48.509890+00:00",
+  "updated": "2027-01-01T07:41:52.100317+00:00",
   "feeds": {
     "world": [
       {
-        "title": "Iran Says It Is Ready for Renewed War as Trump Weighs Resuming Strikes - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUltZVZBMlFhUGhxNHZvcWVYZlFDQlJ1N1FRdGVHXzN5bDFNS3dHOEZiOHp0elljalVtTm54TGsyblBLbzVlVTNWaU9LLV9Lb2dSTENqSnhmNE1CNkl3ZlUyRmxsSXVWRDFLZkM3UUM3ZUxLNF96THpvX1VXV0lrV2tUU0JRa090c1ZHcDR6cFNvRFhXVjlpYU9fT0t1czZxY0dPYXl6d1d5eWtsb3c?oc=5",
+        "title": "China Calls for Strict Controls on AI to Curb 'Extreme Risks' in New Draft Law - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQanJwS19HUlVIajAwaUw2ZXBLdDB3RkdKZnpOOVd3RXVuSUhGbXVOZTRZajRLVVF6bVdHdW1Zek93VzRIbjJkcTJ4TlY2a3E5NVpWNkxTUU91Nk9CaHdqWVpGTXp3bkdJcGtxVmN6UHNuVEd4eUdBVHdwNUxhTGVfZW00YkJNeHppU0RPNjdiTjFjUmE0dGtGZGY2SFNlYzN1MFA2elNBREZVYUhJNi1LRXFYaWVmakdLeW5JWkloa1dvZkZVeS1BMHpRWjdLZw?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Thu, 31 Dec 2026 16:11:32 GMT"
-      },
-      {
-        "title": "With Cuba strikes, Trump shows he wants return to spheres of influence - AFP.com",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzJPTi1uUlhqTmJESDFTTjhyeHc1STByb1NnR05uZWdEYTZhS1h2VGZLdnBVZ1lUTzEyYVFSbFBtbi1mNE9DWVJYSTdVOEs4VVhjX3B0QXRFMVNwTlhuaGQtVFU5YmItQTdUV09vM0Z1U0Y0VkhYNzdPTTI3aUhYOThvQzluMzJE?oc=5",
-        "source": "AFP.com",
-        "pubDate": "Thu, 31 Dec 2026 23:02:53 GMT"
-      },
-      {
-        "title": "Sister Golden Featured On “World News Tonight With David Muir” - Door County Pulse",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3AxeEE2NDJVMVJMUFdqU1F1aFEwM01MNGF4UFVQRWJKTE91QnlidGc0dlc3OTdnTTE5cVA5SFdPTGN0bktqa3JJX1pia3U5TGRrSXZ3UmNvSWJ6WFd4cGRrbFg5OWFiZnp5WDdON3R6QlRSSVZmWTBtbFlsb3l3S19sWXVWVzJYaHVYdzhoSGZhOVU?oc=5",
-        "source": "Door County Pulse",
-        "pubDate": "Thu, 31 Dec 2026 18:00:00 GMT"
+        "pubDate": "Fri, 01 Jan 2027 07:03:00 GMT"
       },
       {
         "title": "Trump says US working to get stranded Americans out of Cuba - The Guardian",
@@ -27,10 +15,10 @@
         "pubDate": "Thu, 31 Dec 2026 22:51:00 GMT"
       },
       {
-        "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal - UN News",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAweFBhMXB5TDIyYng2aGtINjJIS3REYk10NTBKX3JXZ0VqRHRqWUVmbUt6NkRKOHdLbGx0azJaLWdPME9TTFppcFNGNVFoempieEg0YjUxQQ?oc=5",
-        "source": "UN News",
-        "pubDate": "Thu, 31 Dec 2026 19:58:57 GMT"
+        "title": "With Cuba strikes, Trump shows he wants return to spheres of influence - AFP.com",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzJPTi1uUlhqTmJESDFTTjhyeHc1STByb1NnR05uZWdEYTZhS1h2VGZLdnBVZ1lUTzEyYVFSbFBtbi1mNE9DWVJYSTdVOEs4VVhjX3B0QXRFMVNwTlhuaGQtVFU5YmItQTdUV09vM0Z1U0Y0VkhYNzdPTTI3aUhYOThvQzluMzJE?oc=5",
+        "source": "AFP.com",
+        "pubDate": "Thu, 31 Dec 2026 23:02:53 GMT"
       },
       {
         "title": "Trump says US working to get stranded Americans out of Cuba - BBC",
@@ -39,66 +27,78 @@
         "pubDate": "Thu, 31 Dec 2026 21:46:27 GMT"
       },
       {
-        "title": "Trump-Backed Golf Course Wins Approval as Allies Rush to Reshape Washington - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVlhY0lHMHpQcnVYcFJwYVBFMmFYamM4QVo0aEdTTV9tOHdFZWxlaGlyakEybVBqVHc3Z1F0eGhqLWdxd3QtQkJCX25OS2hlN282Mk5GWm1vS0JxZ3V4RmNac2ZhQnhpajJSYlRhU1pZby1hcVBnUEdkNF9qdThIOHJpaXl4aEFNVUhvWjdwTFk2dTR3N1dzT1AtaVdGdXVBWEJmYjJCanBHMnk0TS1YNHh3?oc=5",
-        "source": "U.S. News & World Report",
-        "pubDate": "Thu, 31 Dec 2026 23:35:13 GMT"
+        "title": "Sister Golden Featured On “World News Tonight With David Muir” - Door County Pulse",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3AxeEE2NDJVMVJMUFdqU1F1aFEwM01MNGF4UFVQRWJKTE91QnlidGc0dlc3OTdnTTE5cVA5SFdPTGN0bktqa3JJX1pia3U5TGRrSXZ3UmNvSWJ6WFd4cGRrbFg5OWFiZnp5WDdON3R6QlRSSVZmWTBtbFlsb3l3S19sWXVWVzJYaHVYdzhoSGZhOVU?oc=5",
+        "source": "Door County Pulse",
+        "pubDate": "Thu, 31 Dec 2026 18:00:00 GMT"
       },
       {
-        "title": "What to Know About College Rolling Admissions | Applying to College | U.S. News - U.S. News & World Report",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODVnb09IR05RZHB4MjBkNEFlOE9aYjJOc2pfQlZTbW1uV3pSZmVvNGgtYUJGb3RvVTNreV9KNEdKeHJDZnVKa2NRR19nZWM4WFBtRkR6bDhnZE8yeklRMmVVbXhGdlp2cGhJc1lBQVgzeWVVZ1hTZVhFem02M3hDR093VTJVS2l0V2tsSlIwdkpjNUlqZFlpZ2dOajlKREFyaDFNdWZ3OHpFUUtSVVBN?oc=5",
+        "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal - UN News",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAweFBhMXB5TDIyYng2aGtINjJIS3REYk10NTBKX3JXZ0VqRHRqWUVmbUt6NkRKOHdLbGx0azJaLWdPME9TTFppcFNGNVFoempieEg0YjUxQQ?oc=5",
+        "source": "UN News",
+        "pubDate": "Thu, 31 Dec 2026 19:58:57 GMT"
+      },
+      {
+        "title": "News of the day & New Year's Eve around the world 2027 - Central Oregon Daily",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWHp1YmlXenYtWURIbXhEeDlFZ2NoNE9iWm1tRmZjc2pRaUFicjBlRlF0b0lrTU1aTXpEakxsbkZ6bVd6anZrMjNUcVotbXRfdnEzSTZJY0RPYmNKd2FvN01za2k0MjZQZTM3Rjl5UnFBVm1PU2VvRENvdUZkMDR3bHREUDZ6VjROX1dMWVoyQzNQVkxtRzJ5cWJWeE4ydGRnLU5jcWViTjRFaWhfYVRsdFRvZVpfNFJyWVNoSlZ6c3lMOW5FWFBndnRXXy1HTUo1WlVjdDlfRVJyUjkwcENqbjZTNlJrODQ?oc=5",
+        "source": "Central Oregon Daily",
+        "pubDate": "Fri, 01 Jan 2027 06:22:51 GMT"
+      },
+      {
+        "title": "Taiwan President Says 'Taiwan Is Taiwan, China Is China' After Trump Remark - U.S. News & World Report",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGZPWklYbVZRdGVJTDkxVGRaWDV0RGF2ZXFVelU1T2dGRHl6Y2E1Q2tNRUpBcEY4MzVqQVQzZDZUZk9EMUdzS3ZOZjktVkY4RDZiX21zWkF6TmZPVTdtdmJyQWY1NzRRYU1rR1VEaE1KMnVaZERrd212YVNFd091d0pwQWxoZ2RsenNTR1g2OGxPSUE4cTRRUVA4cWduUXZVM0JTVHQtOTNtd0NaemNBMWVLYi0zdlRLOFYzRXRrZGh6V1JM?oc=5",
         "source": "U.S. News & World Report",
-        "pubDate": "Thu, 31 Dec 2026 20:31:32 GMT"
+        "pubDate": "Fri, 01 Jan 2027 02:05:00 GMT"
       }
     ],
     "local": [
       {
-        "title": "Lions at Bears practice report: Dec. 31 - Detroit Lions",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzZETTB6NFdEajNtS2o2ZTMtTGZFZzRTYjBnT3NDYlhZbFV2Zlo0cnk3Z3FSbWtKUzBjT0JzXzBvLW1CRmJGSTJLNjBvbndsN1pISmNuajZlN3lfRHdkaG5SenJmdUxWRE13VENQVnZja1NMN2RJOS1HR2Y0S2FQQzlmWXZNU1JCSkpudGx0LVFWSHZES0E?oc=5",
+        "title": "The gas tax is dying. Michigan thinks a per-mile charge could save its roads - ClickOnDetroit | WDIV Local 4",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcWhsQl83SERJVldRYjlZcnloRE5uME80WlYwcFk4bkg3bWNxekRDa2J1OGFCTXAtWk0xSGpJZXlvcWVlYldpTzZYUWdhb3h2WXMzb3FpcFlOcTNRSDdkbWNxN2duM0hpV2puSVlSRk9RWGR5UUtTSVduNDEwM3U0cGl6aVo1WTlDM2N5c1dzeWc1RUtmdUV1ZUpaS1JUaTI3b2ItOHh4bFpmNHdPc000Mnc1RXpVRjlRUEtZaEYzbVRHM2lrUVdTTw?oc=5",
+        "source": "ClickOnDetroit | WDIV Local 4",
+        "pubDate": "Thu, 31 Dec 2026 22:45:43 GMT"
+      },
+      {
+        "title": "Toledo to Open New Year with Saturday Matchup at Central Michigan - University of Toledo Athletics - University of Toledo Athletics",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2djQm9DMHNkVXU0U2hqUmptWmFWUzRZQnBZVWctTUdpaU1rWjRjc0tzMHJ2R0tQaG9OUzdoQVFLVEpsTXQtUGtIaDk4cEZIbk9mOG9SX1FXT05Uc05PWm8ydU5YX0FZLV9IUlFaRWRrU1BFNVpBMEN1YlduRDkzbVNfN3hOaFVVRmZPeEcyRURjcEFBMTE2NVVGdnVOVHhLckFYU1hRUlYxWk13U3V4V0E3Y1NCSVYzUkJz?oc=5",
+        "source": "University of Toledo Athletics",
+        "pubDate": "Fri, 01 Jan 2027 01:15:00 GMT"
+      },
+      {
+        "title": "NOTEBOOK: How Lions' defense is 'totally different' heading into Bears rematch - Detroit Lions",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOG1oT1VfaU0xcmZMTGxKZmZ0czdhY0NIbUxGQnhvVFVxTkNyTldLYXdjdU1sY1ZxLWlpNkc4djE0cEgxUXNGY2gxRExETnVYVUdsYl9mMEItQlQ4WEh2VGVkakZPS3BBOFRKU2JUOEJRcjlLMFZVa1AwTVFwUzNoZFBsS19ON3BLTUJIYmM4UnZTSHMxa2NRRVg5MllYaFZnTjVPZjJmbURvbzZwbnVNRE1IZUVnM1VHek5Yal8zNFdOM2RpMWc?oc=5",
         "source": "Detroit Lions",
-        "pubDate": "Thu, 31 Dec 2026 22:03:22 GMT"
+        "pubDate": "Thu, 31 Dec 2026 21:58:42 GMT"
+      },
+      {
+        "title": "4 Lions entering their final year in Detroit - Detroit Jock City",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFNHR0FDMGlWQlJyUmFxZU5aLVFDekpoMmxWQjZ2OTUyWVBkXzZ5TGlucEtrSlRkRm5fUDBaSzZzRFdRQXVhTlc1QjZQS2FvWjdiejdiemxYMUs0a2MzZDI3UlNBcGh5dlVtMFNHYkw0dmVha1JiRHhaV3BxUXdpYXBR?oc=5",
+        "source": "Detroit Jock City",
+        "pubDate": "Fri, 01 Jan 2027 03:00:00 GMT"
+      },
+      {
+        "title": "Michigan's gas tax set to increase in 2027. Here's how much you'll pay. - CBS News",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EeXhIVVphUFo1a2RrVWtHeGJ0WXZzLWtHd1ljSnl1NjNWSnpnZnhrVzkwMGdIZ0ZRWGtHYmpuSHNQb3otWlJiT1BLQ2djWHdDLXRoT2dQVk1SQ1JvdGlkQXZQVElqN1RKYm1NbVU4Yy0zZXRKSGJGdk9R?oc=5",
+        "source": "CBS News",
+        "pubDate": "Thu, 31 Dec 2026 21:43:05 GMT"
+      },
+      {
+        "title": "Detroit Lions wide receiver Amon-Ra St. Brown said that Detroit's upcoming game against the Bears is the biggest of the season. - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMkN5aVpzZ3NtM2tPWTRxNDRxZjlpWVlXYmt4cUtZRW1Oa1FKRHNUOFpCbEdKaTlZZWVVU1dETy12cjRoOWlpTTZlV3hybWJiUTNXSVQ2WXNQQ1JLWXp5T09oMUxXd2dRd2FoV1BNS1JPX2xNY1VwZnREOHFfZzZyeUxHb2sxb1FHNEtlYVA4NG1xN25saXlRTHFOcElKLU03UkVqR0ptRkpKTkt1U2YyTk9nYmptMHZad2VfaWE5eC1WMG9md3V5ZXJCUXZ5WktHZlEybWt3d2J1eFlDZjZv?oc=5",
+        "source": "Facebook",
+        "pubDate": "Fri, 01 Jan 2027 06:00:48 GMT"
       },
       {
         "title": "FBI Detroit Releases 2026 Year-End Video Highlighting Public Safety Accomplishments Across Michigan - FBI (.gov)",
         "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMTVsdWZfMjV2OWZELTFVaXhoV3FiV28xYmREYlhlejVhVTdhbGZYcDRfdTNpbk5MWmtTN2Rqc09VQUd0eDNrQWxBQ3A2QUEtamtjcFBLcFJCMDJ1ZEhmRElfR2VLbXZ5MmI4akNVU0tOOUFCTVJCcm1raFZ0WVVQbEdMXzFUb1pFdExlNVVPUE41Wkg3dmFGQzFSanduWURaSG96Q1VUWTJZZHRXQVVfeUVaOUViVVFDekNpQnJZeWtNTVNoWlhfUTFpUlFDeEpRYUZIMDhadG9SUlZQdThZQmhCYk9nTWJJOXpNUTN3?oc=5",
         "source": "FBI (.gov)",
-        "pubDate": "Thu, 31 Dec 2026 19:20:36 GMT"
+        "pubDate": "Thu, 31 Dec 2026 19:20:50 GMT"
       },
       {
-        "title": "The Detroit Lions had five Pro Bowl selections this year, but Kelvin Sheppard couldn't believe one player who didn't make the list. See link below ⬇️\n\n📸 Junfu Han, Detroit Free Press - Facebook",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaldRWFlETi1YaGxfTFBMU3JwVE1DNWp4NnpRaVRjWVhaSzdOOTlaQ2tqelBRNVJ0MzNTWnY3Ri1iYlZpSUlMUXBfVjM5Qlh0UnRpYl9IRG5pWktmWC01TjI4LXdHM3R6UlF4bk5QRC00SUoyaERkLUtDV0pCUXFzRmlOclMzWXpsY1c4Y083ZG00cDhGTDJ6MnJyMVEzQkdTYnJyc0R6Ri10Mk9aUi03S01lUExsZkl1TmpuZHppUHl5YThXZDZBdEk5WlpoWW1LaXNGM1dvT00tZURoUUJv?oc=5",
-        "source": "Facebook",
-        "pubDate": "Thu, 31 Dec 2026 22:00:17 GMT"
-      },
-      {
-        "title": "Detroit Lions Receive Scary News on Amon-Ra St. Brown - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWHowbEFPR1BXMDhKeDlQNGswdWd1MTBZSUNzNU9QQzFONDRnNWpHNVhLWWFLNUo4SXdmT3R3S19wTHluMnIzRkFTbm5WMU9VSmpYNU9RVXk1ZW5EbHJFa3doVU9EWUFFZXE3TDZCa1BveEI4VlcyTEZTQXpzLTNmd1BJZDNtWC1nRU1jWEtn?oc=5",
-        "source": "Yahoo Sports",
-        "pubDate": "Thu, 31 Dec 2026 23:47:10 GMT"
-      },
-      {
-        "title": "Detroit Lions RB Jahmyr Gibbs sits with ankle injury; Amon-Ra St. Brown has 2 broken ribs - Detroit Free Press",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTDF6ZHVZWnNyQmZqeXFWNEZyVHZ2R2dJREhiVU9wT24yRlVPcDNEckJ6Qll1VEk5VmprRDhqMWJZSU9INjhmb1c0bGZqTGtaTTBGRlhUY0JYRkkxWDlPMS0yeVV6Qmducmh3NDdQT2tBX3h3NnZJMF9CYlREQ01mdlBRQmJxQUxodXMyZE44dHRxTm1lSFZaYUN5YVdnR1JNZEVVcThBX1BsVmR0dWJVZktqWENEOG9LZExMOE02c0cwdHhq?oc=5",
-        "source": "Detroit Free Press",
-        "pubDate": "Thu, 31 Dec 2026 22:42:00 GMT"
-      },
-      {
-        "title": "Three Lions Players that Deserve More Flowers - ClickOnDetroit | WDIV Local 4",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTlvcUhXMUNmS3EyZENuVHhXZE9uLTl1aVdHN2FlcmNiRzJfN2s3U2QtRXZEbDU0ZnlYODhEWXhxUEZuTDR4TXVVRlJCa21qamJoczNxRVUtaWdYNHc3UVFpNUVERVJEMEFCVFFIMmNILXBOQ3RIcl9xVTktb0ZMVnZ0N1d1a0pQNE1iWW50X2NyNWJSeWI5MGx2UQ?oc=5",
-        "source": "ClickOnDetroit | WDIV Local 4",
-        "pubDate": "Thu, 31 Dec 2026 21:03:13 GMT"
-      },
-      {
-        "title": "Eagles Open 2027 and MAC Play at Western Michigan Saturday Afternoon - Eastern Michigan University Athletics",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHNGVmFESU5mYmk0ZTVaRzdpcVZnM2ZXaDNvZ0ZLeTB3b2gwWlVmNzlwSHRYZ3BkYk84UVBjT0dCMEhkbTNpMGhVZkxIS0UyVnBLQ3hFdG5UQnA3a2VrRnFzOHNYSzA2ZDQwN0lzNkFqNFhTN21yMElaeTVudzVjS1QxcEFlblVUOURDaUlkTV81UVhVTUlVczhJTjdZbHgxTjJhMTUtZ0RQZWQ1RlNLbEtab2JGclBWcF85Z2VZbUlsQQ?oc=5",
-        "source": "Eastern Michigan University Athletics",
-        "pubDate": "Thu, 31 Dec 2026 20:15:00 GMT"
-      },
-      {
-        "title": "Jahmyr Gibbs misses Lions practice with ankle injury - The Detroit News",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZVBlMU5pSTd6WFJWVUZnN3g1ODZVZjdTdElObEFGdGY2Q0l2QVdpRHl0RmY2N2F3Wjh3N2R2ODJaN2RZbzFBLU9NeUR3eWZjQTZOUmVYVjgxVWYzX3phcG1YX3BNdk5ya0tjTEFlSldPay0wR0ZwV2l4WEZ5emU4U3JFNDJIVm5mSEdjbHZ6Y3gwVHZKa2d5U0QteGlQR1VGdjFxc2hpeWJEQlFwSlVaQWZhU3VYa3VBZ1RxRDZrWDVwZXh2SzFwdWl2N0x1RUd1cWpxRUNVbmZ5bml2WlltQVYzeE5xUQ?oc=5",
-        "source": "The Detroit News",
-        "pubDate": "Thu, 31 Dec 2026 23:28:00 GMT"
+        "title": "Hundreds of Metro Detroit auto workers lose jobs as Dakkota Integrated Systems prepares to close - WXYZ 7 News Detroit",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc2JwNVppU1hKSkZnTDhMX21aU0VHdTI2ZTFCLUFicWd1WWY2UFpkM1dUZVlscEJUVU9reGYzZ3BBUjg2cVFqeHhtZlBHZmFXWnVNRnhfUlJfVHRyejRQYVprWXlCTUVIRmlJUGVhaU9wWDRFODhoenNhOWkza3lSa2pFTWFvRDVhQ0RhY3M2Uk5KOGtxVkhxcDJhTzEyZ3JtZVhsdFRjUnV6TzB6N2U2cnp6Rm80cmZrODg1QUpCWQ?oc=5",
+        "source": "WXYZ 7 News Detroit",
+        "pubDate": "Fri, 01 Jan 2027 06:14:09 GMT"
       }
     ]
   }
